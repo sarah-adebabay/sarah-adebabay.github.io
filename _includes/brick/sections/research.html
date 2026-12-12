@@ -1,4 +1,4 @@
-{% assign projects = site.portfolio | sort: "order" %}
+{% assign projects = site.data.projects %}
 <h3 class="sub"{% if include.full %} id="research-experience"{% endif %}>Research experience</h3>
 {% include brick/timeline.html items=site.data.research.experience full=include.full %}
 {% include brick/see-more.html full=include.full anchor="research-experience" count=site.data.research.experience.size noun="experiences" %}
@@ -7,7 +7,7 @@
 {% include brick/see-more.html full=include.full anchor="research-programs" count=site.data.research.programs.size noun="programs" %}
 <h3 class="sub"{% if include.full %} id="research-projects"{% endif %}>{% if include.full %}Research projects{% else %}Selected research projects{% endif %}</h3>
 {% if include.full %}<div class="projects">
-  {% for item in projects %}{% if item.tab == 'research' %}{% if include.full or item.top %}{% include brick/project-card.html item=item %}{% endif %}{% endif %}{% endfor %}
+  {% for item in projects %}{% if item.tab == 'research' %}{% if include.full or item.top %}{% include brick/project.html item=item %}{% endif %}{% endif %}{% endfor %}
 </div>
 {% else %}{% include brick/project-carousel.html tab="research" anchor="research-projects" label="Selected research projects" %}
 {% endif %}

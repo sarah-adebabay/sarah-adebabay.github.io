@@ -1,4 +1,4 @@
-{% assign projects = site.portfolio | sort: "order" %}
+{% assign projects = site.data.projects %}
 <h3 class="sub"{% if include.full %} id="leadership"{% endif %}>Leadership</h3>
 {% include brick/timeline.html items=site.data.leadership.leadership full=include.full %}
 {% assign lead_top = site.data.leadership.leadership | where: "top", true %}{% if lead_top.size < site.data.leadership.leadership.size %}{% include brick/see-more.html full=include.full anchor="leadership" count=site.data.leadership.leadership.size noun="roles" %}{% endif %}
@@ -8,7 +8,7 @@
   {% endif %}{% endfor %}
 </ul>
 <div class="projects one">
-  {% for item in projects %}{% if item.tab == 'service' %}{% if include.full or item.top %}{% include brick/project-card.html item=item %}{% endif %}{% endif %}{% endfor %}
+  {% for item in projects %}{% if item.tab == 'service' %}{% if include.full or item.top %}{% include brick/project.html item=item %}{% endif %}{% endif %}{% endfor %}
 </div>
 {% assign n = projects | where: "tab", "service" | size %}{% assign n = site.data.leadership.other.size | plus: n %}{% include brick/see-more.html full=include.full anchor="other-leadership" count=n noun="roles" %}
 {% if include.full %}<span class="anchor" id="speaking"></span>{% comment %} old anchor, kept so earlier links still land here {% endcomment %}{% else %}<span class="anchor" id="talks"></span>{% endif %}

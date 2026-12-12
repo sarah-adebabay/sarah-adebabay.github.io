@@ -1,0 +1,208 @@
+# Every project on the site, newest first (by end date). This list order is the order on the CV.
+# The home page carousels, the CV project grids, each project's own page (/portfolio/<slug>/) and the
+# alt portfolio page all read from here. slug matches the stub file in _portfolio/ and the page URL.
+#
+# tab: research or work (which section and carousel it belongs to).
+# carousel: a number pins it to the front of its home carousel (1, 2, 3...); false leaves it out of the carousel.
+# summary: the short text on cards. story: the project page text (Markdown).
+# highlights: bullet list on the project page, after story (and under highlights_title, if set).
+#   Timeline entries in research.yml / experience.yml can show the same bullets with "project: <slug>".
+# story_end: Markdown after the highlights.
+
+- slug: resume-to-profile
+  title: "Resume to Profile"
+  tab: work
+  top: true
+  color: blue
+  role: "Software Engineer, LinkedIn"
+  when: "2022 - 2026"
+  summary: "An LLM-based feature that extracts skills from uploaded resumes to help members build their profiles, later expanded to more parts of the site."
+  topics: ["Generative AI", "Backend", "A/B testing"]
+  story: |
+    At LinkedIn I worked on Resume to Profile, an LLM-based feature that extracts skills from a member's uploaded resume so they can build out their profile faster. I then expanded it to more parts of the site.
+
+    The work combined backend API development with experimentation: I evaluated LLM-powered features through A/B experiments and used SQL to analyze the results. It is where I learned how generative AI behaves at scale, and what it takes to make it trustworthy for real people.
+
+- slug: third-party-profile-integration
+  title: "First third-party profile integration"
+  tab: work
+  top: true
+  color: green
+  role: "Software Engineer, LinkedIn"
+  when: "2022 - 2026"
+  summary: "Delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, plus a data takeout service for the new partner data."
+  topics: ["Backend", "APIs", "Privacy and compliance"]
+  story: |
+    I delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, and worked on expanding integrations to more partners.
+
+    Because the integration brought new partner data onto member profiles, I also built a data takeout service for that third-party data, handled PII and sensitive data, and kept GDPR and data compliance standards current.
+
+- slug: stem-edtech-hesitancy
+  title: "YedTech: STEM edtech hesitancy"
+  tab: research
+  top: true
+  carousel: 3
+  color: blue
+  role: "Educational Data Science and Learning Engineering Fellowship capstone, team of three"
+  when: "January 2021 - August 2021"
+  summary: "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, drawing on interviews with K-12 teachers and administrators."
+  topics: ["EdTech adoption", "Research", "Pitch"]
+  story: |
+    As one of 30 undergraduate fellows in the UC Berkeley Computational Approaches to Human Learning Lab x Schmidt Futures Educational Data Science and Learning Engineering Fellowship, I worked with two teammates on why K-12 teachers and administrators hesitate to adopt STEM edtech.
+  highlights:
+    - "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, on a team of three"
+    - "Built market strategy and competitive analysis drawing on user interviews with K-12 teachers and administrators on STEM edtech hesitancy"
+
+- slug: data-science-day
+  title: "Data Science Day"
+  tab: research
+  carousel: 1
+  color: yellow
+  badge: "co-founded!"
+  role: "Co-Lead Organizer and Curriculum Designer"
+  when: "November 2020 - May 2021"
+  summary: "An ethics-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
+  facts:
+    - label: "98 students"
+      text: "Black K-12 students taught data science and machine learning"
+    - label: "Pre/post study"
+      text: "Survey design and a formal findings report"
+    - label: "$36,000+ raised"
+      text: "Grants and sponsorships for Chromebooks, hotspots, and care packages"
+  topics: ["Curriculum design", "Participatory design", "Data ethics", "K-12"]
+  story: |
+    Data Science Day grew out of a question I kept coming back to: what happens when young people get the tools to test their own hypotheses about the world, and to ask whether the data behind a claim is fair?
+
+    **What we built.** An ethics-centered data science curriculum, run as an edition of the All About STEM outreach program through the Black Engineering and Science Student Association (BESSA) at UC Berkeley. Students worked with real data, formed and tested hypotheses, and reasoned about the ethical questions behind the numbers.
+
+    **How.** I co-designed the lessons with students as well as for them, using participatory design in lesson planning. The program was funded through grants and sponsorships I raised as NSBE External Vice President.
+
+    **What we learned.** I measured impact with pre and post surveys across 98 K-12 students and wrote a formal findings report. The project was my Education minor senior capstone, and it shaped my research focus on epistemic agency in STEM.
+  highlights_title: "Highlights"
+  highlights:
+    - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
+    - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
+    - "Co-designed with two high school students prior to the event: an original activity using US Census data to visualize income inequalities faced by marginalized communities"
+    - "Surveyed students before and after the event: many did not know what STEM stood for beforehand, and higher percentages reported excitement about pursuing STEM careers and higher education; parents shared it was the first time their children were exposed to people who looked like them in STEM"
+    - "Raised over $36,000 in grants and sponsorships for Chromebooks, hotspots, and care packages, with over $10,000 left to fund two future events"
+    - "Recruited, trained, and managed 16 volunteers to facilitate workshops"
+  story_end: |
+    Advisor: Professor Erin Murphy-Graham
+
+    <!-- TODO: link the findings report, slides, or photos, e.g. [Read the findings report](/files/data-science-day-report.pdf) -->
+
+- slug: aep-research
+  title: "Equity-oriented pedagogy in CS classrooms"
+  tab: research
+  top: true
+  carousel: false
+  color: red
+  role: "Adaptive Equity-Oriented Pedagogy (AEP) Researcher and Consultant, Design for Equity (D4E) Lab, UC Berkeley"
+  when: "August 2018 - May 2019"
+  summary: "Mixed-methods research on Adaptive Equity-Oriented Pedagogy (AEP) in computer science courses, from classroom field notes to significance testing in Stata."
+  topics: ["Learning sciences", "Mixed methods", "Equity"]
+  story: |
+    With UC Berkeley's Design for Equity (D4E) Lab, I studied Adaptive Equity-Oriented Pedagogy (AEP) in computer science classrooms.
+  highlights:
+    - "Researched AEP’s effectiveness in reducing stereotype threat and boosting academic achievement in undergraduate STEM courses; advised EECS faculty on applying AEP"
+    - "Recorded qualitative field notes in classes and coded them for student-instructor interactions and student engagement"
+    - "Conducted statistical analyses in Stata comparing AEP and control classroom test scores"
+    - "Translated mixed-methods findings, including student surveys, into weekly feedback to adapt instruction"
+
+- slug: camp-figma
+  title: "Camp Figma"
+  tab: work
+  top: true
+  color: red
+  role: "Inaugural Student Fellow, Figma for Education Team"
+  when: "July 2020 - September 2020"
+  summary: "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with 260 attendees from 8+ countries."
+  topics: ["Design education", "Community", "Events"]
+  story: |
+    I was invited as one of five undergraduate students to build the foundation of Figma’s education presence.
+  highlights:
+    - "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with 260 attendees from 8+ countries, growing Virtual Campus by 20% to 1,195 members"
+    - "Co-led hackathon partnerships; compiled a CRM of 100 North American hackathons and created principles, strategy, and budget allocation for the upcoming cycle"
+
+- slug: fundamentals
+  title: "FUNdamentals"
+  tab: work
+  top: true
+  role: "Google Software Product Sprint (SPS), team project"
+  when: "Summer 2020"
+  summary: "A web app that teaches early learners the alphabet, colors, and numbers through interactive pages, games, and quizzes."
+  topics: ["Web app", "Early learning"]
+  story: |
+    During Google's Software Product Sprint, my team built FUNdamentals, a web app that teaches early education concepts. Learners explore the alphabet, colors, and numbers, then practice with games and quizzes.
+
+    **What I built**
+
+    - The alphabet page, linked from the colors section
+    - Sounds that play each letter aloud when a learner clicks it
+
+    **Built with** HTML, CSS, and JavaScript, deployed on Google App Engine.
+
+    [View the code on GitHub](https://github.com/sarah-adebabay/educationplatform)
+
+- slug: penny
+  title: "Penny: financial planning for kids"
+  tab: work
+  top: true
+  role: "Facebook University (FBU) Software Engineering Intern, team project"
+  when: "June 2019 - August 2019"
+  summary: "An Android app that helps young people set realistic savings goals, with a parent portal for approvals and allowances."
+  topics: ["Android", "Financial literacy", "Youth learning"]
+  story: |
+    Penny is an Android app that teaches financial literacy by helping young people, from middle school through college, save toward real goals: a phone, a car, or college. Kids set goals, deposit money toward them, and earn badges for good money habits. Parents can monitor their child's progress and approve transactions.
+
+    **What I built**
+
+    - The parent allowance system: adding, editing, and deleting a child's allowance, and showing it on the child's profile and the parent's detail view
+    - Automatic payment setup, with confirmation steps that feed into each goal's detail page
+    - Deposits toward goals and goal cancellation
+    - A cleaner layout for the goal detail page
+
+    **Built with** Java, Android, Parse, and Firebase Cloud Messaging.
+
+    [View the code on GitHub](https://github.com/ejsfbu/penny)
+
+- slug: name-recognition-audit
+  title: "Names Matter: An Audit of Name Recognition Technology"
+  tab: research
+  top: true
+  carousel: 4
+  color: black
+  role: "UC Berkeley CS 194-100, group project"
+  summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
+  topics: ["AI ethics", "Algorithmic auditing"]
+  story: |
+    For UC Berkeley's CS 194-100, my group audited name recognition technology.
+
+    - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
+
+    [Read the report](https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing)
+
+- slug: keats-redesign
+  title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
+  tab: research
+  carousel: 2
+  color: green
+  role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
+  summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
+  topics: ["UX research", "Learning platforms", "Prototyping"]
+  story: |
+    - Conducted student interviews, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study
+
+    [Read the report](https://drive.google.com/file/d/1mdh3AiwFK1PgOrATRRN27RW4j14KuZ0U/view)
+
+- slug: penpal
+  title: "Penpal"
+  tab: work
+  color: blue
+  role: "App design, high-fidelity prototype"
+  summary: "A high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers."
+  topics: ["Product design", "Prototyping", "AI translation"]
+  story: |
+    - Created a high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers
+
+    [View on Behance](https://www.behance.net/gallery/96606277/PenPal)

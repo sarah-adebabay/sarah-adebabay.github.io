@@ -7,33 +7,23 @@ experience:
     where: "Berkeley, California"
     when: "November 2020 - May 2021"
     note: "Advisor: Professor Erin Murphy-Graham"
-    bullets:
-      - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
-      - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
-      - "Co-designed with two high school students prior to the event: an original activity using US Census data to visualize income inequalities faced by marginalized communities"
-      - "Surveyed students before and after the event: many did not know what STEM stood for beforehand, and higher percentages reported excitement about pursuing STEM careers and higher education; parents shared it was the first time their children were exposed to people who looked like them in STEM"
-      - "Raised over $36,000 in grants and sponsorships for Chromebooks, hotspots, and care packages, with over $10,000 left to fund two future events"
-      - "Recruited, trained, and managed 16 volunteers to facilitate workshops"
+    project: data-science-day
   - title: "Adaptive Equity-Oriented Pedagogy (AEP) Researcher and Consultant"
     top: true
     org: "Design for Equity (D4E) Lab, UC Berkeley"
     where: "Berkeley, California"
     when: "August 2018 - May 2019"
-    bullets:
-      - "Researched AEP’s effectiveness in reducing stereotype threat and boosting academic achievement in undergraduate STEM courses; advised EECS faculty on applying AEP"
-      - "Recorded qualitative field notes in classes and coded them for student-instructor interactions and student engagement"
-      - "Conducted statistical analyses in Stata comparing AEP and control classroom test scores"
-      - "Translated mixed-methods findings, including student surveys, into weekly feedback to adapt instruction"
+    project: aep-research
 programs:
   - title: "Educational Data Science and Learning Engineering Fellow"
     top: true
     org: "UC Berkeley Computational Approaches to Human Learning Lab x Schmidt Futures"
     where: "Berkeley, California"
     when: "January 2021 - August 2021"
+    project: stem-edtech-hesitancy
+    project_lead: "Capstone: "
     bullets:
       - "One of 30 undergraduate students selected nationwide; participated in virtual cohort sessions on equitable AI, NLP and cognitive learning sciences, HCI, and intelligent tutoring systems"
-      - "Capstone: Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, on a team of three"
-      - "Built market strategy and competitive analysis drawing on user interviews with K-12 teachers and administrators on STEM edtech hesitancy"
   - title: "CS Research Mentorship Program (CSRMP)"
     top: true
     org: "Google"

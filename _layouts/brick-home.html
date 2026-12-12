@@ -108,7 +108,7 @@
 
   {% if navstyle == 'top' %}{% include brick/profile.html %}{% endif %}
   <main id="main">
-    {% assign projects = site.portfolio | sort: "order" %}
+    {% assign projects = site.data.projects %}
 
     {% comment %}
     ABOUT SECTION HIDDEN (2026-11-25) until Sarah rewrites her bio. See TODO.md.

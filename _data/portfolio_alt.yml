@@ -1,4 +1,4 @@
-# Content for the unlisted /mit/ page (MIT Media Lab application portfolio).
+# Page text for the alt portfolio page (_pages/portfolio-alt.md). Project titles, roles and dates come from _data/projects.yml.
 # Entries with draft: true were drafted by Claude from Sarah's CV and show a "Draft" label on the page.
 # Sarah: edit the wording, then delete the draft: true line so the label goes away.
 
@@ -27,7 +27,7 @@ groups:
     draft: true
     fit: "What happens to people when AI speaks for them or helps them connect. At LinkedIn I shipped an LLM feature that writes part of a member's professional identity, and I designed an app for AI-mediated friendships across languages."
 
-# Featured work, in the order it appears. slug is the file name in _portfolio/ (without .md).
+# Featured work, in the order it appears. slug matches an entry in _data/projects.yml.
 # groups lists which of the groups above it is relevant to.
 featured:
   - slug: data-science-day

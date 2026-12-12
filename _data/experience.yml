@@ -24,10 +24,9 @@
   org: "Figma, Figma for Education Team"
   where: "San Francisco, California"
   when: "July 2020 - September 2020"
+  project: camp-figma
   bullets:
     - "Invited as one of five undergraduate students to build the foundation of Figma’s education presence"
-    - "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with 260 attendees from 8+ countries, growing Virtual Campus by 20% to 1,195 members"
-    - "Co-led hackathon partnerships; compiled a CRM of 100 North American hackathons and created principles, strategy, and budget allocation for the upcoming cycle"
 - title: "Software Engineering Intern"
   top: true
   org: "SurveyMonkey, Machine Learning Engineering Team"
