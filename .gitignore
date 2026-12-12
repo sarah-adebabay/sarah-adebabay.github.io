@@ -26,3 +26,4 @@ package-lock.json
 assets/js/main.min.js
 .DS_Store
 layout-shots/
+CLAUDE.local.md
