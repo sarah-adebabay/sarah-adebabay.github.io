@@ -1,4 +1,6 @@
 {% comment %} One timeline list. include.items = entries with title (role), org, where (location), when (dates), note, bullets.
+project: <slug> adds that project's highlights from _data/projects.yml after the entry's own bullets, so the text lives in one place;
+project_lead: text put before the first of those highlights (e.g. "Capstone: ").
 On the home page (include.full not set) only entries marked top: true show, with all their details (note and every bullet). {% endcomment %}
 <ol class="timeline{% if include.dots_from %} dots-from-{{ include.dots_from }}{% endif %}">
   {% for job in include.items %}{% if include.full or job.top %}
@@ -17,7 +19,8 @@ On the home page (include.full not set) only entries marked top: true show, with
     <div class="tl-row tl-role"><p class="role">{{ job.title }}</p>{% if job.when %}<p class="when">{{ job.when }}</p>{% endif %}</div>
     {% else %}<div class="tl-row tl-org"><h3>{{ job.title }}</h3>{% if job.when %}<p class="when">{{ job.when }}</p>{% endif %}</div>{% endif %}</div>
     {% if job.note %}<p class="tl-note">{{ job.note }}</p>{% endif %}
-    {% if job.bullets %}<ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+    {% assign proj = nil %}{% if job.project %}{% assign proj = site.data.projects | where: "slug", job.project | first %}{% endif %}
+    {% if job.bullets or proj.highlights %}<ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}{% for b in proj.highlights %}<li>{% if forloop.first %}{{ job.project_lead }}{% endif %}{{ b }}</li>{% endfor %}</ul>{% endif %}
     {% endif %}
   </li>
   {% endif %}{% endfor %}

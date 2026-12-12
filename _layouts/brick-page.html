@@ -6,7 +6,7 @@
 <head>
 {% include brick/head.html %}
 </head>
-<body>
+<body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
