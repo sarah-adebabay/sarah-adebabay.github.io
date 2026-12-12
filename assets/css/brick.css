@@ -924,3 +924,8 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 @media (max-width: 640px) { .alt-notes { grid-template-columns: 1fr; gap: 14px; } }
 #leadership h2 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E"); }
 .alt-more { margin-top: 22px; }
+@media print {
+  /* Alt portfolio page: print or save as PDF without site navigation, Draft labels or placeholders. */
+  .portfolio-alt .topbar, .portfolio-alt .stud-strip, .portfolio-alt .alt-draft, .portfolio-alt .alt-todo { display: none; }
+  .portfolio-alt .alt-item, .portfolio-alt .alt-group { break-inside: avoid; }
+}
