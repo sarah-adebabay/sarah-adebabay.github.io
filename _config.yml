@@ -11,7 +11,6 @@ title_separator          : "-"
 name                     : &name "Sarah Adebabay"
 description              : &description "Sarah Adebabay designs learning technologies that help K-12 students in under-resourced communities build epistemic agency in STEM."
 url                      : https://sarah-adebabay.github.io
-                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sarah-adebabay/sarah-adebabay.github.io"
 
