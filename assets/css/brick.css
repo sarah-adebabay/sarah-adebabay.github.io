@@ -849,6 +849,10 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .car-slide:nth-child(even) > .card { transform: rotate(0.8deg); }
 .car-slide > .card:hover { transform: rotate(0) translate(-3px, -3px); box-shadow: 9px 9px 0 var(--line); }
 .car-slide > .card .stickers { justify-content: center; } /* home carousel cards: tags centered (Sarah) */
+.car-slide > .card .stickers { gap: 7px 6px; margin-top: 16px; }
+.car-slide > .card .stickers li { font-size: .72rem; font-weight: 600; padding: 2px 9px; border-width: 2px; box-shadow: 1.5px 1.5px 0 var(--line); }
+.car-slide > .card .stickers li:nth-child(odd) { transform: rotate(-1.2deg); }
+.car-slide > .card .stickers li:nth-child(even) { transform: rotate(1deg); }
 /* End card: a dashed "ghost brick" with four studs (red, yellow, blue, green) that links to the full list. */
 .car-end {
   display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 6px;
