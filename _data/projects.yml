@@ -15,7 +15,6 @@
   top: true
   color: blue
   role: "Software Engineer, LinkedIn"
-  when: "2022 - 2026"
   summary: "An LLM-based feature that extracts skills from uploaded resumes to help members build their profiles, later expanded to more parts of the site."
   topics: ["Generative AI", "Backend", "A/B testing"]
   story: |
