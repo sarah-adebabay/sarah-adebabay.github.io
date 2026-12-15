@@ -22,11 +22,13 @@ module ProjectPages
   end
 
   # The page text: story, then highlights (under highlights_title if set), then story_end.
+  # page_highlights: false keeps the highlights for the timeline but leaves them off the project page.
   def self.story(p)
     parts = []
     parts << p['story'].to_s.strip if p['story']
-    parts << "**#{p['highlights_title']}**" if p['highlights_title']
-    parts << p['highlights'].map { |h| "- #{h}" }.join("\n") if p['highlights']
+    show = p['highlights'] && p['page_highlights'] != false
+    parts << "**#{p['highlights_title']}**" if show && p['highlights_title']
+    parts << p['highlights'].map { |h| "- #{h}" }.join("\n") if show
     parts << p['story_end'].to_s.strip if p['story_end']
     parts.join("\n\n") + "\n"
   end
