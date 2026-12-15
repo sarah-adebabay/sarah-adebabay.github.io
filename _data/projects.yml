@@ -99,7 +99,7 @@
 
 - slug: aep-research
   title: "Equity-oriented pedagogy in CS classrooms"
-  tab: research
+  # No tab: not listed as a project. Its highlights feed the D4E Lab entry in the Research timeline.
   top: true
   carousel: false
   color: red
