@@ -951,10 +951,11 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .page-main > .proj-split { max-width: none; }
 @media (min-width: 1024px) {
   .proj-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); grid-template-areas: "text photos"; gap: 48px; align-items: start; margin-top: 26px; }
-  .proj-split > .prose { grid-area: text; margin-top: 0; }
+  .proj-split > .proj-text { grid-area: text; }
+  .proj-text > .prose { margin-top: 0; }
   .proj-split > .proj-media { grid-area: photos; position: sticky; top: 96px; }
   .proj-media > .photo-car { margin: 0; }
-  .page-main .proj-split > .prose > :first-child { margin-top: 0; }
+  .page-main .proj-text > .prose > :first-child { margin-top: 0; }
 }
 /* Key numbers on a project page ("stats:" in _data/projects.yml), drawn as Lego bricks: colored brick, two studs on top,
    black outline and offset shadow like the home page brick stack. Colors cycle red, blue, green, yellow.
@@ -993,7 +994,7 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 /* Report + prototype links on a project page ("resources:" in _data/projects.yml), under the photos.
    The prototype can also load live inside the page on desktop, only when the visitor asks for it. */
 .proj-res { margin: 22px 0 8px; display: grid; gap: 14px; }
-.proj-res-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.proj-res-btns { display: flex; flex-wrap: wrap; gap: 12px; }
 .proj-res .btn { text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
 .proj-res .btn .tag { font-size: .72rem; padding: 1px 6px; border: 2px solid currentColor; border-radius: 4px; letter-spacing: .04em; }
 .proj-proto { display: none; }
@@ -1005,3 +1006,16 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .proj-proto-load small { display: block; font: 400 .85rem var(--body, inherit); color: var(--muted); margin-top: 4px; }
   .proj-proto-frame { width: 100%; aspect-ratio: 4 / 3; border: 3px solid var(--line); border-radius: 10px; box-shadow: 6px 6px 0 var(--line); background: var(--soft); }
 }
+
+/* Process steps on a project page ("process:" in _data/projects.yml): small bricks joined by arrows,
+   colors cycling red, yellow, blue, green so neighbors never match. */
+.process { list-style: none; padding: 0; margin: 26px 0 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 30px; counter-reset: step; }
+.process li { position: relative; counter-increment: step; font: 700 .92rem/1.2 var(--display); color: #fff; background: #C91A09;
+  padding: 9px 13px 8px; border: 2.5px solid #05131D; border-radius: 5px; box-shadow: 3px 3px 0 #05131D; margin-top: 8px; }
+.process li::before { content: ""; position: absolute; top: -9px; left: 50%; transform: translateX(-50%); width: 34%; max-width: 30px; height: 7px;
+  background: inherit; border: 2.5px solid #05131D; border-bottom: 0; border-radius: 3px 3px 0 0; }
+.process li:not(:last-child)::after { content: "→"; position: absolute; right: -24px; top: 50%; transform: translateY(-50%); color: var(--ink); font-size: 1.05rem; }
+.process li:nth-child(4n+2) { background: #F2CD37; color: #05131D; }
+.process li:nth-child(4n+3) { background: #0055BF; }
+.process li:nth-child(4n+4) { background: #237841; }
+.proj-text > .proj-res { margin-top: 28px; }

@@ -39,14 +39,15 @@
   <div class="facts">{% for f in page.facts %}<div><strong>{{ f.label }}</strong><span>{{ f.text }}</span></div>{% endfor %}</div>
   {% endif %}
   {% endif %}
-  {% if page.photos.size > 0 or page.resources %}
+  {% if page.photos.size > 0 or page.resources or page.process %}
   <div class="proj-split">
-    <div class="proj-media">
-      {% if page.photos.size > 0 %}{% include brick/photo-carousel.html photos=page.photos %}{% endif %}
+    {% if page.photos.size > 0 %}<div class="proj-media">{% include brick/photo-carousel.html photos=page.photos %}</div>{% endif %}
+    <div class="proj-text">
+      <div class="prose">
+        {{ content }}
+      </div>
+      {% if page.process %}<ol class="process" aria-label="Process">{% for step in page.process %}<li>{{ step }}</li>{% endfor %}</ol>{% endif %}
       {% if page.resources %}{% include brick/project-resources.html r=page.resources %}{% endif %}
-    </div>
-    <div class="prose">
-      {{ content }}
     </div>
   </div>
   {% elsif page.section or page.full_width %}
