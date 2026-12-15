@@ -944,6 +944,9 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .photo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .photo-frame.contain { background: #fff; }
 .photo-frame.contain img { object-fit: contain; }
+/* fit: phone - a tall phone recording with its own phone frame: no box, shown whole and centered, kept within the screen height. */
+.photo-frame.phone { aspect-ratio: auto; border: 0; border-radius: 0; box-shadow: none; background: none; display: flex; justify-content: center; }
+.photo-frame.phone img { width: auto; height: auto; max-width: 100%; max-height: min(72vh, 640px); }
 .photo figcaption { margin: 12px 2px 0; color: var(--muted); font-size: .95rem; line-height: 1.4; text-align: center; }
 @media (max-width: 767px) {
   .photo-frame { border-width: 2px; box-shadow: 4px 4px 0 var(--line); }
