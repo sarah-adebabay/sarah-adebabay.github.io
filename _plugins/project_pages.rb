@@ -1,7 +1,7 @@
 # Fills each project page (_portfolio/<slug>.md, a stub with "project: <slug>") from its entry in
 # _data/projects.yml, so the text lives in one place. The page keeps its URL, /portfolio/<slug>/.
 module ProjectPages
-  FIELDS = %w[title tab color badge role when facts topics top carousel].freeze
+  FIELDS = %w[title tab color badge role when facts topics top carousel photos stats].freeze
 
   class Generator < Jekyll::Generator
     safe true
