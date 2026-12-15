@@ -85,11 +85,11 @@ body_class: portfolio-alt
   </ul>
   <h3 class="sub">Research experience</h3>
   {% include brick/timeline.html items=site.data.research.experience full=true %}
+  <h3 class="sub">Research programs</h3>
+  {% include brick/timeline.html items=site.data.research.programs full=true %}
   <h3 class="sub">Programs and work</h3>
   <ul class="plain">
     {% assign j = site.data.experience | first %}<li><strong>{{ j.title }}</strong><small>{{ j.org }}, {{ j.when }}</small></li>
-    {% for r in site.data.research.programs %}<li><strong>{{ r.title }}</strong><small>{{ r.org }}, {{ r.when }}</small></li>
-    {% endfor %}
     {% for b in alt.background %}<li><strong>{{ b.title }}</strong><small>{{ b.org }}{% if b.when != "" %}, {{ b.when }}{% endif %}</small>{% if b.detail %}<p class="li-about">{{ b.detail }}</p>{% endif %}</li>
     {% endfor %}
   </ul>
