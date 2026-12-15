@@ -1,12 +1,12 @@
 {% comment %} Photo carousel on a project page, from "photos:" in _data/projects.yml.
 One photo at a time; swipe, arrow keys, or the buttons move between photos. Uses the same script as the home carousels.
-Each photo: src (path under the site root), alt (what the photo shows, for screen readers), caption (optional, shown under it). {% endcomment %}{% include base_path %}
+Each photo: src (path under the site root), alt (what the photo shows, for screen readers), caption (optional, shown under it), fit: contain (optional: show the whole image, for screenshots, instead of cropping to fill). {% endcomment %}{% include base_path %}
 {% assign photos = include.photos %}{% assign total = photos.size %}
 <div class="carousel photo-car" role="region" aria-roledescription="carousel" aria-label="Photos">
   <ul class="car-track" id="car-photos" tabindex="0" aria-label="Photos, use the arrow keys or swipe to see more">
     {% for ph in photos %}<li class="car-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ total }}">
       <figure class="photo">
-        <div class="photo-frame"><img src="{{ base_path }}{{ ph.src }}" alt="{{ ph.alt | escape }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async"></div>
+        <div class="photo-frame{% if ph.fit == 'contain' %} contain{% endif %}"><img src="{{ base_path }}{{ ph.src }}" alt="{{ ph.alt | escape }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async"></div>
         {% if ph.caption %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}
       </figure>
     </li>

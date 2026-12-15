@@ -192,7 +192,36 @@
   color: green
   role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
   summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
-  topics: ["UX research", "Learning platforms", "Prototyping"]
+  topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
+  photos:
+    - src: /images/projects/keats-redesign/01.jpg
+      alt: "Prototype screen: My Courses page listing modules with progress bars, a timetable panel and an approaching deadlines panel"
+      caption: "My Courses screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/02.jpg
+      alt: "Prototype screen: Human Computer Interaction course page with week-by-week sections and checkable lecture materials"
+      caption: "Course Page screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/03.jpg
+      alt: "Prototype screen: Assignments page listing coursework with due dates, completion checkboxes, feedback buttons and filter tags"
+      caption: "Assignments screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/04.jpg
+      alt: "Prototype screen: monthly calendar for February 2021 with color-coded events and filter tags"
+      caption: "Calendar screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/05.jpg
+      alt: "Prototype screen: Forums page with a card for each module showing lecturers, discussions, users and last activity"
+      caption: "Forums screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/06.jpg
+      alt: "Prototype screen: Human Computer Interaction forum with student questions, tags, likes, replies and a filter tags panel"
+      caption: "Module Forum screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/07.jpg
+      alt: "Prototype screen: lecturer profile page with photo, role, send message and send email buttons, about section and publications"
+      caption: "Staff Profile screen"
+      fit: contain
   story: |
     - Conducted student interviews, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study
 

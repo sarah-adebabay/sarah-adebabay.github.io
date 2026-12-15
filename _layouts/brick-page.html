@@ -39,11 +39,14 @@
   <div class="facts">{% for f in page.facts %}<div><strong>{{ f.label }}</strong><span>{{ f.text }}</span></div>{% endfor %}</div>
   {% endif %}
   {% endif %}
-  {% if page.photos and page.photos.size > 0 %}
+  {% if page.photos.size > 0 or page.resources %}
   <div class="proj-split">
-    {% include brick/photo-carousel.html photos=page.photos %}
-    <div class="prose">
-      {{ content }}
+    {% if page.photos.size > 0 %}<div class="proj-media">{% include brick/photo-carousel.html photos=page.photos %}</div>{% endif %}
+    <div class="proj-text">
+      <div class="prose">
+        {{ content }}
+      </div>
+      {% if page.resources %}{% include brick/project-resources.html r=page.resources %}{% endif %}
     </div>
   </div>
   {% elsif page.section or page.full_width %}
