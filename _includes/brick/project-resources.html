@@ -1,0 +1,27 @@
+{% comment %} Report and prototype for a project page, from "resources:" in _data/projects.yml:
+  report: path to a PDF in /files/ (opens in the browser's PDF viewer)
+  prototype: Figma prototype link (file shared as "Anyone with the link can view")
+On desktop, a button swaps in the live Figma embed only when clicked, so the page stays fast. {% endcomment %}{% include base_path %}
+{% assign r = include.r %}
+<div class="proj-res">
+  <div class="proj-res-btns">
+    {% if r.report %}<a class="btn primary" href="{% if r.report contains '://' %}{{ r.report }}{% else %}{{ base_path }}{{ r.report }}{% endif %}" target="_blank" rel="noopener"><span class="tag">PDF</span> Read the report</a>{% endif %}
+    {% if r.prototype %}<a class="btn" href="{{ r.prototype }}" target="_blank" rel="noopener">Try the prototype <span aria-hidden="true">↗</span></a>{% endif %}
+  </div>
+  {% if r.prototype contains 'figma.com' %}
+  <div class="proj-proto" data-src="{{ r.prototype | replace: 'https://www.figma.com/', 'https://embed.figma.com/' | replace: 'https://figma.com/', 'https://embed.figma.com/' }}{% if r.prototype contains '?' %}&amp;{% else %}?{% endif %}embed-host=share">
+    <button type="button" class="proj-proto-load">Load the interactive prototype here<small>Opens the live Figma prototype on this page</small></button>
+  </div>
+  <script>
+    (function () {
+      var box = document.currentScript.previousElementSibling;
+      box.querySelector('button').addEventListener('click', function () {
+        var f = document.createElement('iframe');
+        f.className = 'proj-proto-frame'; f.src = box.getAttribute('data-src');
+        f.title = 'Interactive prototype'; f.setAttribute('allowfullscreen', ''); f.loading = 'lazy';
+        box.replaceChildren(f);
+      });
+    })();
+  </script>
+  {% endif %}
+</div>
