@@ -16,8 +16,11 @@ body_class: portfolio-alt
 <p class="alt-for">Prepared for the MIT Media Lab</p>
 
 <section class="record alt-intro" id="intro">
-  {% if alt.intro and alt.intro != "" %}
-  <p class="lede">{{ alt.intro }}</p>
+  {% if alt.intro and alt.intro != "" %}{% assign h = site.data.home %}
+  <div class="alt-intro-row">
+    <div class="me-brick"><span class="stud" aria-hidden="true"></span><span class="stud" aria-hidden="true"></span><img src="{{ base_path }}{{ h.photo }}" alt="{{ h.photo_alt }}"></div>
+    <p class="lede">{{ alt.intro }}</p>
+  </div>
   {% else %}
   <div class="alt-todo"><h3>Intro goes here</h3><p>Sarah to write: who you are and what you want to work on at the Media Lab. Set <code>intro</code> in <code>_data/portfolio_alt.yml</code> and this box is replaced.</p></div>
   {% endif %}

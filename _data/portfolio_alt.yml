@@ -3,7 +3,9 @@
 # Sarah: edit the wording, then delete the draft: true line so the label goes away.
 
 # Your intro, in your words. Leave empty to show the placeholder box.
-intro: ""
+# Starter: copied from the home page intro (thesis in _data/home.yml); edit freely, it no longer follows the home page.
+# Shown beside your headshot (photo in _data/home.yml).
+intro: "I'm a UC Berkeley Computer Science graduate (minor in Education) with four years of experience as a software engineer at LinkedIn, building backend APIs and LLM integrations, and a background in education research, user design, teaching, mentoring, and curriculum development."
 
 # The research groups you are applying to, in order of preference.
 # id is used in the project list below; color is the group's color on the page (keep neighbors different).
