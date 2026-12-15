@@ -30,8 +30,14 @@
   {% if page.facts %}
   <div class="facts">{% for f in page.facts %}<div><strong>{{ f.label }}</strong><span>{{ f.text }}</span></div>{% endfor %}</div>
   {% endif %}
-  {% if page.photos and page.photos.size > 0 %}{% include brick/photo-carousel.html photos=page.photos %}{% endif %}
-  {% if page.section or page.full_width %}
+  {% if page.photos and page.photos.size > 0 %}
+  <div class="proj-split">
+    {% include brick/photo-carousel.html photos=page.photos %}
+    <div class="prose">
+      {{ content }}
+    </div>
+  </div>
+  {% elsif page.section or page.full_width %}
   <div class="section-body">
     {{ content }}
   </div>
