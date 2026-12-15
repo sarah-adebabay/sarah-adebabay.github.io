@@ -69,7 +69,7 @@
       label: "volunteers trained"
     - number: "$36K+"
       label: "raised in grants"
-  topics: ["Curriculum design", "Participatory design", "Data ethics", "K-12"]
+  topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods", "Justice-Centered Computing", "Data Ethics"]
   photos:
     - src: /images/projects/data-science-day/01.jpg
       alt: "Placeholder photo 1"
