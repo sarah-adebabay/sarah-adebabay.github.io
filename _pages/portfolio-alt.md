@@ -36,7 +36,7 @@ hero_data: portfolio_alt
       <p class="meta">{{ g.pi }}</p>
       {% if g.draft %}<p class="alt-draft">Draft</p>{% endif %}
       <p>{{ g.fit }}</p>
-      <p class="alt-start">Start with:</p>
+      <p class="alt-start">Especially relevant:</p>
       <ul class="alt-links">
         {% for f in alt.featured %}{% if f.groups contains g.id %}{% assign item = site.data.projects | where: "slug", f.slug | first %}<li><a href="#work-{{ f.slug }}">{{ item.title }}</a></li>{% endif %}{% endfor %}
       </ul>
