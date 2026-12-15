@@ -80,6 +80,8 @@ body_class: portfolio-alt
     {% for e in site.data.home.education %}<li><strong>{{ e.school }}</strong><small>{{ e.degree }}, {{ e.dates }}</small></li>
     {% endfor %}
   </ul>
+  <h3 class="sub">Research experience</h3>
+  {% include brick/timeline.html items=site.data.research.experience full=true %}
   <h3 class="sub">Programs and work</h3>
   <ul class="plain">
     {% assign j = site.data.experience | first %}<li><strong>{{ j.title }}</strong><small>{{ j.org }}, {{ j.when }}</small></li>

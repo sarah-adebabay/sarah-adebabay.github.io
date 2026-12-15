@@ -50,11 +50,6 @@ featured:
     draft: true
     why: "The backend for LinkedIn Profile's first third-party integration, bringing members' Duolingo language learning onto their profiles, plus a data takeout service for that partner data. It sits where learning, identity and platform data meet: what a learning app knows about you becomes part of how employers see you, and members need control over that data."
     read: "Shipped industry work. The integration laid the groundwork for 25+ more partners; the takeout service and GDPR compliance are the privacy side of the same project."
-  - slug: aep-research
-    groups: [personal-robots, cyborg-psychology]
-    draft: true
-    why: "Mixed-methods research with UC Berkeley's Design for Equity Lab on whether Adaptive Equity-Oriented Pedagogy reduces stereotype threat in computer science classes. I coded classroom field notes and ran the statistical comparisons in Stata."
-    read: "This is where I learned to study learners' psychology in real classrooms, with both qualitative coding and statistics."
   - slug: stem-edtech-hesitancy
     groups: [personal-robots]
     draft: true
