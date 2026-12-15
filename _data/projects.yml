@@ -28,9 +28,9 @@
       fit: phone
   resources:
     links:
-      - label: "Read the press"
+      - label: "Read the launch announcement"
         href: "https://lnkd.in/p/gBFfgsUh"
-      - label: "More press"
+      - label: "See the designer's launch post"
         href: "https://lnkd.in/p/gZKHc-zt"
 
 - slug: third-party-profile-integration
