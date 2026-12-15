@@ -189,13 +189,26 @@
   role: "UC Berkeley CS 194-100, group project"
   summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
   topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
+  resources:
+    report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
+  photos:
+    - src: /images/projects/name-recognition-audit/01.jpg
+      alt: "Figure from the Names Matter report"
+      fit: contain
+      caption: "Report figure"
+    - src: /images/projects/name-recognition-audit/02.jpg
+      alt: "Co-design session"
+      caption: "Co-design session"
+    - src: /images/projects/name-recognition-audit/03.jpg
+      alt: "Figure from the Names Matter report"
+      fit: contain
+      caption: "Report figure"
+    - src: /images/projects/name-recognition-audit/04.jpg
+      alt: "Co-design session"
+      caption: "Co-design session"
   card_topics: 5 # show all tags on cards (fills the space), not just the first 4
   story: |
-    For UC Berkeley's CS 194-100, my group audited name recognition technology.
-
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
-
-    [Read the report](https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing)
 
 - slug: keats-redesign
   title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
