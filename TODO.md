@@ -14,6 +14,6 @@
   - Overwrite `images/projects/data-science-day/01.jpg` - `04.jpg` (landscape, about 1500px wide; add more as 05.jpg...), then update each `alt` and `caption` under `photos:` in `_data/projects.yml`. Check consent for any photo showing students' faces.
 - [ ] YedTech: upload the business proposal and pitch deck PDFs.
   - Put them in `/files/` (e.g. `files/yedtech-proposal.pdf` and `files/yedtech-pitch-deck.pdf`). Then add `resources.pdfs` to the YedTech entry in `_data/projects.yml`, each with a `label` ("Read the proposal", "View the pitch deck") and `src`.
-- [ ] YedTech: upload 4 to 6 key slides as images.
-  - Export the slides as images into `images/projects/stem-edtech-hesitancy/` as 01.jpg, 02.jpg..., then add them under `photos:` with `fit: contain`, `alt` and a short `caption`.
+- [ ] YedTech: upload one slide from the deck as an image.
+  - Save it as `images/projects/stem-edtech-hesitancy/01.jpg`, then add it under `photos:` with `fit: contain`, `alt` and a short `caption`. With one image, the arrows and dots don't show.
 - [ ] YedTech: send the numbers for the bricks (e.g. teachers interviewed, competitors analyzed) and the Title Case tags.
