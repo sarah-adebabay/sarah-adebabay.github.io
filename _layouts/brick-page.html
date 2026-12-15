@@ -20,7 +20,7 @@
 </header>
 <div class="stud-strip" aria-hidden="true"></div>
 {% endunless %}
-{% if page.hero %}{% capture contact %}{{ base_path }}/#contact{% endcapture %}{% assign hero_text = nil %}{% if page.hero_data %}{% assign hero_text = site.data[page.hero_data].intro %}{% endif %}{% include brick/hero.html thesis=hero_text contact=contact %}
+{% if page.hero %}{% capture contact %}{{ base_path }}/#contact{% endcapture %}{% assign hero_text = nil %}{% if page.hero_data %}{% assign hero_text = site.data[page.hero_data].intro %}{% endif %}{% include brick/hero.html thesis=hero_text contact=contact site_link=true %}
 <div class="stud-strip" aria-hidden="true"></div>{% endif %}
 
 <main id="main" class="page-main">

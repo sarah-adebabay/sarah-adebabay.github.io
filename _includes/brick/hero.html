@@ -1,6 +1,6 @@
 {% comment %} The home page hero: greeting, photo, name, tagline, intro, buttons and the brick stack.
 Used by the home page and, with hero: true in front matter, by other pages (brick-page layout).
-include.thesis = intro text (default: thesis in _data/home.yml); include.contact = Say hello link (default #contact). {% endcomment %}{% include base_path %}{% assign h = site.data.home %}
+include.thesis = intro text (default: thesis in _data/home.yml); include.contact = Say hello link (default #contact); include.site_link = true swaps Say hello for a link to the home page. {% endcomment %}{% include base_path %}{% assign h = site.data.home %}
 <header class="hero">
   <div class="hero-inner">
     <div>
@@ -33,7 +33,8 @@ include.thesis = intro text (default: thesis in _data/home.yml); include.contact
       <p class="role">{{ h.role }}</p>
       <div class="actions">
         <a class="btn primary" href="{{ base_path }}/files/Sarah-Adebabay-CV.pdf">Download CV</a>
-        <a class="btn say" href="{{ include.contact | default: '#contact' }}">Say hello <span class="w" aria-hidden="true">👋🏽</span></a>
+        {% if include.site_link %}<a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a>
+        {% else %}<a class="btn say" href="{{ include.contact | default: '#contact' }}">Say hello <span class="w" aria-hidden="true">👋🏽</span></a>{% endif %}
       </div>
     </div>
 
