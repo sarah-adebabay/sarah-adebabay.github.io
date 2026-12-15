@@ -17,3 +17,8 @@
 - [ ] YedTech: upload one slide from the deck as an image.
   - Save it as `images/projects/stem-edtech-hesitancy/01.jpg`, then add it under `photos:` with `fit: contain` and `alt` (no caption). With one image, the arrows and dots don't show.
 - [ ] YedTech (optional): send numbers for metric bricks (e.g. teachers interviewed, competitors analyzed).
+- [ ] Names Matter: upload the report PDF.
+  - Put it in `files/` (e.g. `files/names-matter-report.pdf`), then change `resources.report` on the Names Matter entry in `_data/projects.yml` from the Drive link to `/files/names-matter-report.pdf`.
+- [ ] Names Matter: upload images from the report and the co-design sessions.
+  - Save them as `images/projects/name-recognition-audit/01.jpg`, `02.jpg`... (landscape works best), then list them under `photos:` with `alt` and a short `caption`. Add `fit: contain` for charts or figures so they aren't cropped. Check consent for any photo showing participants' faces.
+- [ ] Names Matter: add dates (`when:`) and, if wanted, new page text.
