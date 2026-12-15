@@ -20,9 +20,11 @@ hero_data: portfolio_alt
 <p class="alt-for">Prepared for the MIT Media Lab</p>
 {% endcomment %}
 
-{% unless alt.intro and alt.intro != "" %}<section class="record alt-intro" id="intro">
-  <div class="alt-todo"><h3>Intro goes here</h3><p>Sarah to write: who you are and what you want to work on. Set <code>intro</code> in <code>_data/portfolio_alt.yml</code> and it replaces the home intro in the hero above.</p></div>
-</section>{% endunless %}
+<section class="record" id="about">
+  <h2>About me</h2>
+  {% if alt.about and alt.about != "" %}<div class="alt-about">{{ alt.about | markdownify }}</div>
+  {% else %}<div class="alt-todo"><h3>Your in-depth introduction goes here</h3><p>Sarah to write: a few paragraphs on your background and what draws you to this work. Set <code>about</code> in <code>_data/portfolio_alt.yml</code> (blank lines start new paragraphs) and this box is replaced.</p></div>{% endif %}
+</section>
 
 <section class="record" id="groups">
   <h2>Groups I'm applying to</h2>
