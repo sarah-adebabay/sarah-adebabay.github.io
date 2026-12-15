@@ -16,7 +16,9 @@ hero_data: portfolio_alt
 
 {% include base_path %}
 {% assign alt = site.data.portfolio_alt %}
+{% comment %} Hidden for now (Sarah); remove this comment wrapper to show it again.
 <p class="alt-for">Prepared for the MIT Media Lab</p>
+{% endcomment %}
 
 {% unless alt.intro and alt.intro != "" %}<section class="record alt-intro" id="intro">
   <div class="alt-todo"><h3>Intro goes here</h3><p>Sarah to write: who you are and what you want to work on. Set <code>intro</code> in <code>_data/portfolio_alt.yml</code> and it replaces the home intro in the hero above.</p></div>
