@@ -180,11 +180,6 @@
   color: black
   role: "UC Berkeley CS 194-100, group project"
   summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
-  stats:
-    - number: "5"
-      label: "companies audited"
-    - number: "101"
-      label: "people surveyed"
   topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
   resources:
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
