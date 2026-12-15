@@ -22,11 +22,11 @@
     At LinkedIn I worked on Resume to Profile, an LLM-based feature that extracts skills from a member's uploaded resume so they can build out their profile faster. I then expanded it to more parts of the site.
 
     The work combined backend API development with experimentation: I evaluated LLM-powered features through A/B experiments and used SQL to analyze the results. It is where I learned how generative AI behaves at scale, and what it takes to make it trustworthy for real people.
-  # To do (see TODO.md): upload the demo GIF, paste the post link, then uncomment these lines.
-  # photos:
-  #   - src: /images/projects/resume-to-profile/01.gif
-  #     alt: "Demo: skills extracted from an uploaded resume and added to a profile"
-  #     fit: contain
+  photos:
+    - src: /images/projects/resume-to-profile/01.gif
+      alt: "Phone screen recording: a member uploads their resume, reviews it, and gets suggested skills to add to their profile"
+      fit: phone
+  # To do (see TODO.md): paste the post link, then uncomment these lines.
   # resources:
   #   links:
   #     - label: "Read the press"
