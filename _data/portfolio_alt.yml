@@ -7,6 +7,10 @@
 # Shown beside your headshot (photo in _data/home.yml).
 intro: "I'm a UC Berkeley Computer Science graduate (minor in Education) with four years of experience as a software engineer at LinkedIn, building backend APIs and LLM integrations, and a background in education research, user design, teaching, mentoring, and curriculum development."
 
+# Your in-depth introduction under "About me", right below the hero. Markdown; leave a blank line between paragraphs.
+# Leave empty to show the placeholder box.
+about: ""
+
 # The research groups you are applying to, in order of preference.
 # id is used in the project list below; color is the group's color on the page (keep neighbors different).
 groups:

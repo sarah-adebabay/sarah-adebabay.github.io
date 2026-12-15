@@ -1009,9 +1009,3 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 }
 
 .proj-text > .proj-res { margin-top: 28px; }
-
-/* Alt portfolio page intro: headshot brick beside the intro text */
-.alt-intro-row { display: flex; align-items: center; gap: 28px; margin-top: 14px; }
-.alt-intro-row .me-brick { flex: 0 0 auto; width: clamp(96px, 12vw, 124px); }
-.alt-intro-row .lede { margin: 0; }
-@media (max-width: 480px) { .alt-intro-row { flex-direction: column; align-items: flex-start; gap: 22px; } .alt-intro-row .me-brick { width: 92px; } }

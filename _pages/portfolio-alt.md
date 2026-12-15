@@ -9,21 +9,21 @@ noindex: true
 sitemap: false
 full_width: true
 body_class: portfolio-alt
+# Show the home page hero (animations included) at the top, with intro from _data/portfolio_alt.yml.
+hero: true
+hero_data: portfolio_alt
 ---
 
 {% include base_path %}
 {% assign alt = site.data.portfolio_alt %}
+{% comment %} Hidden for now (Sarah); remove this comment wrapper to show it again.
 <p class="alt-for">Prepared for the MIT Media Lab</p>
+{% endcomment %}
 
-<section class="record alt-intro" id="intro">
-  {% if alt.intro and alt.intro != "" %}{% assign h = site.data.home %}
-  <div class="alt-intro-row">
-    <div class="me-brick"><span class="stud" aria-hidden="true"></span><span class="stud" aria-hidden="true"></span><img src="{{ base_path }}{{ h.photo }}" alt="{{ h.photo_alt }}"></div>
-    <p class="lede">{{ alt.intro }}</p>
-  </div>
-  {% else %}
-  <div class="alt-todo"><h3>Intro goes here</h3><p>Sarah to write: who you are and what you want to work on at the Media Lab. Set <code>intro</code> in <code>_data/portfolio_alt.yml</code> and this box is replaced.</p></div>
-  {% endif %}
+<section class="record" id="about">
+  <h2>About me</h2>
+  {% if alt.about and alt.about != "" %}<div class="alt-about">{{ alt.about | markdownify }}</div>
+  {% else %}<div class="alt-todo"><h3>Your in-depth introduction goes here</h3><p>Sarah to write: a few paragraphs on your background and what draws you to this work. Set <code>about</code> in <code>_data/portfolio_alt.yml</code> (blank lines start new paragraphs) and this box is replaced.</p></div>{% endif %}
 </section>
 
 <section class="record" id="groups">
@@ -36,7 +36,7 @@ body_class: portfolio-alt
       <p class="meta">{{ g.pi }}</p>
       {% if g.draft %}<p class="alt-draft">Draft</p>{% endif %}
       <p>{{ g.fit }}</p>
-      <p class="alt-start">Start with:</p>
+      <p class="alt-start">Most relevant work:</p>
       <ul class="alt-links">
         {% for f in alt.featured %}{% if f.groups contains g.id %}{% assign item = site.data.projects | where: "slug", f.slug | first %}<li><a href="#work-{{ f.slug }}">{{ item.title }}</a></li>{% endif %}{% endfor %}
       </ul>

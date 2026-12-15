@@ -1,0 +1,83 @@
+{% comment %} The home page hero: greeting, photo, name, tagline, intro, buttons and the brick stack.
+Used by the home page and, with hero: true in front matter, by other pages (brick-page layout).
+include.thesis = intro text (default: thesis in _data/home.yml); include.contact = Say hello link (default #contact); include.site_link = true swaps Say hello for a link to the home page. {% endcomment %}{% include base_path %}{% assign h = site.data.home %}
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hello-row">
+        <button class="hello" type="button" aria-label="{{ h.hero_greetings[0].label }}. Tap to change language">
+          {% for g in h.hero_greetings %}
+          <span class="variant" data-label="{{ g.label }}" aria-hidden="true"{% unless forloop.first %} hidden{% endunless %}>
+            {% if g.kind == 'asl' %}<span class="hands">{% for c in g.letters %}<img src="{{ base_path }}/assets/asl/{{ c }}.png" alt="" style="--n: {{ forloop.index0 }}">{% endfor %}</span>{{ g.after }}
+            {% elsif g.kind == 'amharic' %}<span class="am">{{ g.text }}</span>
+            {% else %}{{ g.text }}{% endif %}
+            {% if forloop.first %}<span class="wave">👋🏽</span>{% endif %}
+          </span>
+          {% endfor %}
+        </button>
+        <span class="tap-hint" aria-hidden="true">tap me!<svg width="40" height="30" viewBox="0 0 40 30"><path d="M28 2 C 28 16, 18 20, 4 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M8.8 21.7 L 4 14 L 12.8 12.1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+      {% if h.photo_spot == 'left' %}
+      <div class="name-row">
+        <div class="me-brick"><span class="stud" aria-hidden="true"></span><span class="stud" aria-hidden="true"></span><img src="{{ base_path }}{{ h.photo }}" alt="{{ h.photo_alt }}"></div>
+        <div class="name-block">
+          <h1><span>Sarah</span><span>Adebabay</span></h1>
+          {% if h.tagline %}<p class="tagline">{% for t in h.tagline %}<span>{{ t }}</span> {% endfor %}</p>{% endif %}
+        </div>
+      </div>
+      {% else %}
+      <h1><span>Sarah</span><span>Adebabay</span></h1>
+      {% if h.tagline %}<p class="tagline">{% for t in h.tagline %}<span>{{ t }}</span> {% endfor %}</p>{% endif %}
+      {% endif %}
+      <p class="thesis">{{ include.thesis | default: h.thesis }}</p>
+      <p class="role">{{ h.role }}</p>
+      <div class="actions">
+        <a class="btn primary" href="{{ base_path }}/files/Sarah-Adebabay-CV.pdf">Download CV</a>
+        {% if include.site_link %}<a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a>
+        {% else %}<a class="btn say" href="{{ include.contact | default: '#contact' }}">Say hello <span class="w" aria-hidden="true">👋🏽</span></a>{% endif %}
+      </div>
+    </div>
+
+    <div class="playground">
+      <div class="note" aria-hidden="true">
+        tap a brick!
+        <svg width="40" height="52" viewBox="0 0 40 52"><path d="M10 2 C 0 20, 14 32, 28 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M27 38 L 28 48 L 18.5 45.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="builder">
+        <div class="stack" role="group" aria-label="What I build with">
+          {% if h.photo_spot != 'left' %}
+          <button class="brick photo-brick" type="button" aria-pressed="false" aria-controls="brick-info-me" data-i="me" style="--d: 4" aria-label="Photo of Sarah. {{ h.me.label }}">
+            <span class="stud" aria-hidden="true"></span><span class="stud" aria-hidden="true"></span>
+            <img src="{{ base_path }}{{ h.photo }}" alt="">
+          </button>
+          {% endif %}
+          {% assign n = h.bricks | size %}
+          {% for b in h.bricks reversed %}
+          {% assign idx = n | minus: forloop.index %}
+          <button class="brick c-{{ b.color }}" type="button" aria-pressed="false" aria-controls="brick-info-{{ idx }}" data-i="{{ idx }}" style="--d: {{ idx }}">
+            <span class="stud" aria-hidden="true"></span><span class="stud" aria-hidden="true"></span>
+            <span class="label">{{ b.label }}</span>
+          </button>
+          {% endfor %}
+        </div>
+        <div class="brick-info" aria-live="polite">
+          <div class="brick-panel" data-panel="intro">
+            <p class="hand">{{ h.brick_caption | default: "Four pieces of my story. Clink one to learn more!" }}</p>
+          </div>
+          <div class="brick-panel" id="brick-info-me" data-panel="me" hidden>
+            <h3>{{ h.me.label }}</h3>
+            <p>{{ h.me.text }}</p>
+            <a href="{{ h.me.link }}">{{ h.me.link_text }}</a>
+          </div>
+          {% for b in h.bricks %}
+          <div class="brick-panel" id="brick-info-{{ forloop.index0 }}" data-panel="{{ forloop.index0 }}" hidden>
+            <h3>{{ b.label }}</h3>
+            <p>{{ b.text }}</p>
+            <a href="{{ b.link }}">{{ b.link_text }}</a>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
