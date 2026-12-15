@@ -915,9 +915,6 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   border: 2px dashed var(--line); border-radius: 999px; padding: 2px 10px; margin: 0 0 10px; color: var(--muted); }
 .alt-work { display: grid; gap: 26px; }
 .alt-item { scroll-margin-top: 90px; }
-.alt-chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 0 12px; }
-.alt-chips li { font: 700 .85rem var(--display); background: var(--g); color: var(--g-ink);
-  border: 2px solid var(--line); border-radius: 999px; padding: 3px 12px; }
 .alt-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .alt-notes strong { font-family: var(--display); display: block; margin-bottom: 4px; }
 .alt-notes p { margin: 0; line-height: 1.55; }
@@ -1012,3 +1009,14 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 }
 
 .proj-text > .proj-res { margin-top: 28px; }
+
+/* Hero pages with jump_nav: a bar of in-page section links that sticks to the top while scrolling. */
+.jumpbar { position: sticky; top: 0; z-index: 20; border-bottom: 3px solid var(--line); }
+.jumpbar .topbar-inner { padding-top: 10px; padding-bottom: 10px; }
+body:has(.jumpbar) .record { scroll-margin-top: 84px; }
+@media (max-width: 767px) {
+  .jumpbar .brand { display: none; }
+  .jumpbar .sectionnav { flex-wrap: nowrap; overflow-x: auto; width: 100%; }
+  .jumpbar .sectionnav .tabs { flex-wrap: nowrap; white-space: nowrap; }
+  body:has(.jumpbar) .record { scroll-margin-top: 64px; }
+}

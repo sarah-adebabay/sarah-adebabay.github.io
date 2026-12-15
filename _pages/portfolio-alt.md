@@ -12,6 +12,14 @@ body_class: portfolio-alt
 # Show the home page hero (animations included) at the top, with intro from _data/portfolio_alt.yml.
 hero: true
 hero_data: portfolio_alt
+# Sticky bar under the hero with links to each section (id and label).
+jump_nav:
+  - { id: about, label: "About" }
+  - { id: groups, label: "Groups" }
+  - { id: featured, label: "Featured work" }
+  - { id: leadership, label: "Leadership" }
+  - { id: talks, label: "Talks" }
+  - { id: background, label: "Background" }
 ---
 
 {% include base_path %}
@@ -55,9 +63,6 @@ hero_data: portfolio_alt
 
 <section class="record" id="leadership">
   <h2>Community leadership</h2>
-  <ul class="alt-chips" aria-label="Relevant to">
-    {% for gid in alt.leadership.groups %}{% assign g = alt.groups | where: "id", gid | first %}<li class="c-{{ g.color }}">{{ g.name }}</li>{% endfor %}
-  </ul>
   {% include brick/timeline.html items=site.data.leadership.leadership full=true %}
   <ul class="plain two-col alt-more">
     {% for r in site.data.leadership.other %}{% for key in alt.leadership.other %}{% if r.title contains key %}<li><strong>{{ r.title }}</strong>{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}</li>{% endif %}{% endfor %}{% endfor %}
@@ -66,9 +71,6 @@ hero_data: portfolio_alt
 
 <section class="record" id="talks">
   <h2>Talks</h2>
-  <ul class="alt-chips" aria-label="Relevant to">
-    {% for gid in alt.talks.groups %}{% assign g = alt.groups | where: "id", gid | first %}<li class="c-{{ g.color }}">{{ g.name }}</li>{% endfor %}
-  </ul>
   <ul class="plain">
     {% assign talks = site.talks | sort: "order" %}
     {% for t in talks %}<li><strong>{{ t.title }}</strong><small>{{ t.role }}, {{ t.when }}{% assign ex = t.excerpt | strip_html | strip %}{% if ex != "" %}. {{ ex }}{% endif %}</small></li>
