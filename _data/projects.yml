@@ -180,7 +180,7 @@
   color: black
   role: "UC Berkeley CS 194-100, group project"
   summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
-  topics: ["AI ethics", "Algorithmic auditing"]
+  topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
   story: |
     For UC Berkeley's CS 194-100, my group audited name recognition technology.
 
