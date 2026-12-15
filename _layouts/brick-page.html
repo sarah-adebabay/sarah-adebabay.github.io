@@ -31,7 +31,7 @@
   {% endcapture %}
   {% if page.stats %}
   <div class="proj-head">
-    <div class="proj-head-text"><span class="hb-studs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>{{ head }}</div>
+    <div class="proj-head-text">{{ head }}</div>
     <ul class="stats" aria-label="At a glance">{% for st in page.stats %}<li><strong>{{ st.number }}</strong><span>{{ st.label }}</span></li>{% endfor %}</ul>
   </div>
   {% else %}{{ head }}
