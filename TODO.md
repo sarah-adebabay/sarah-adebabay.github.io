@@ -15,5 +15,5 @@
 - [ ] YedTech: upload the business proposal and pitch deck PDFs.
   - Put them in `/files/` (e.g. `files/yedtech-proposal.pdf` and `files/yedtech-pitch-deck.pdf`). Then add `resources.pdfs` to the YedTech entry in `_data/projects.yml`, each with a `label` ("Read the proposal", "View the pitch deck") and `src`.
 - [ ] YedTech: upload one slide from the deck as an image.
-  - Save it as `images/projects/stem-edtech-hesitancy/01.jpg`, then add it under `photos:` with `fit: contain`, `alt` and a short `caption`. With one image, the arrows and dots don't show.
+  - Save it as `images/projects/stem-edtech-hesitancy/01.jpg`, then add it under `photos:` with `fit: contain` and `alt` (no caption). With one image, the arrows and dots don't show.
 - [ ] YedTech: send the numbers for the bricks (e.g. teachers interviewed, competitors analyzed) and the Title Case tags.
