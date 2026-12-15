@@ -16,7 +16,7 @@
   color: blue
   role: "Software Engineer, LinkedIn"
   summary: "An LLM-based feature that extracts skills from uploaded resumes to help members build their profiles, later expanded to more parts of the site."
-  topics: ["Generative AI", "Backend", "A/B testing"]
+  topics: ["Generative AI", "Large Language Models", "A/B Testing", "Backend Engineering"]
   story: |
     At LinkedIn I worked on Resume to Profile, an LLM-based feature that extracts skills from a member's uploaded resume so they can build out their profile faster. I then expanded it to more parts of the site.
 
