@@ -82,7 +82,6 @@
       caption: "Caption for photo 3."
     - src: /images/projects/data-science-day/04.jpg
       alt: "Placeholder photo 4"
-  highlights_title: "Highlights"
   highlights:
     - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
     - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
