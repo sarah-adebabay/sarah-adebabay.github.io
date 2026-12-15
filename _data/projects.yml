@@ -46,7 +46,7 @@
   role: "Educational Data Science and Learning Engineering Fellowship capstone"
   when: "January 2021 - August 2021"
   summary: "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, drawing on interviews with K-12 teachers and administrators."
-  topics: ["EdTech adoption", "Research", "Pitch"]
+  topics: ["EdTech Adoption", "Teacher-Centered Design", "Stakeholder Research", "Learning Engineering"]
   story: |
     I was one of 30 undergraduate students selected nationwide for UC Berkeley's Educational Data Science and Learning Engineering Fellowship program, hosted by the Computational Approaches to Human Learning Lab and Schmidt Futures. I participated in virtual cohort sessions on equitable AI, NLP and cognitive learning sciences, HCI, and intelligent tutoring systems.
 
