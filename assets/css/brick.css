@@ -1007,19 +1007,4 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .proj-proto-frame { width: 100%; aspect-ratio: 4 / 3; border: 3px solid var(--line); border-radius: 10px; box-shadow: 6px 6px 0 var(--line); background: var(--soft); }
 }
 
-/* Process steps on a project page ("process:" in _data/projects.yml), drawn as a staggered brick stack like the
-   home page hero, step 1 on top, numbered. Colors cycle red, yellow, blue, green so neighbors never match. */
-.process { list-style: none; padding: 0; margin: 30px 0 6px; display: grid; justify-items: start; gap: 0; counter-reset: step; max-width: 420px; }
-.process li { position: relative; counter-increment: step; display: flex; align-items: center; gap: 12px; width: 78%;
-  font: 700 1rem/1.2 var(--display); color: #fff; background: #C91A09;
-  padding: 12px 16px; margin-top: 12px; border: 3px solid #05131D; border-radius: 6px; box-shadow: 4px 4px 0 #05131D; }
-.process li::before { content: counter(step); flex: 0 0 auto; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
-  font-size: .85rem; background: rgba(255,255,255,.92); color: #05131D; border: 2px solid #05131D; }
-.process li::after { content: ""; position: absolute; top: -12px; left: 22%; width: 32px; height: 9px; background: inherit;
-  border: 3px solid #05131D; border-bottom: 0; border-radius: 4px 4px 0 0; box-shadow: calc(var(--stud-gap, 9rem)) 0 0 -3px transparent; }
-.process li:nth-child(4n+1) { transform: translateX(0); }
-.process li:nth-child(4n+2) { background: #F2CD37; color: #05131D; transform: translateX(14%); }
-.process li:nth-child(4n+3) { background: #0055BF; transform: translateX(5%); }
-.process li:nth-child(4n+4) { background: #237841; transform: translateX(18%); }
-.process li:nth-child(5n) { transform: translateX(8%); }
 .proj-text > .proj-res { margin-top: 28px; }
