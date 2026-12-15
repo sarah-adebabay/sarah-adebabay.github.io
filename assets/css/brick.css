@@ -983,7 +983,26 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .stats span { font-size: .8rem; }
 }
 .page-main > .proj-head { max-width: none; }
+/* The title block is one big yellow brick (studs along the top, outline, offset shadow), with the number bricks in a
+   row under it. Yellow so it never matches the red / blue / green bricks below. */
+.proj-head-text {
+  position: relative; margin-top: 18px; padding: 30px 32px 28px;
+  background: #F2CD37; color: #05131D; border: 3px solid #05131D; border-radius: 8px; box-shadow: 7px 7px 0 #05131D;
+}
+.hb-studs { position: absolute; left: 0; right: 0; top: -15px; display: flex; justify-content: space-around; padding: 0 3%; pointer-events: none; }
+.hb-studs i { width: 46px; height: 13px; background: #F2CD37; border: 3px solid #05131D; border-bottom: 0; border-radius: 5px 5px 0 0; }
+.proj-head-text .page-title { color: #05131D; margin-bottom: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23C91A09' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%23C91A09' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E"); }
+.proj-head-text .meta, .proj-head-text .when { color: #05131D; opacity: .82; }
+.proj-head-text .stickers li:nth-child(6n+1) { background: #fff; }
+.proj-head > .stats { margin: 40px 0 22px; }
 @media (min-width: 1024px) {
-  .proj-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 48px; align-items: center; margin-bottom: 18px; }
-  .proj-head > .stats { margin: 14px 0 0; }
+  .proj-head-text { padding: 36px 40px 32px; }
+  .proj-head-text .page-title { font-size: 3.6rem; }
+  .proj-head > .stats { gap: 26px 28px; }
+}
+@media (max-width: 600px) {
+  .proj-head-text { padding: 24px 18px 20px; }
+  .hb-studs i { width: 30px; height: 11px; }
+  .hb-studs i:nth-child(n+5) { display: none; }
 }
