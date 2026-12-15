@@ -15,13 +15,20 @@
   top: true
   color: blue
   role: "Software Engineer, LinkedIn"
-  when: "2022 - 2026"
   summary: "An LLM-based feature that extracts skills from uploaded resumes to help members build their profiles, later expanded to more parts of the site."
-  topics: ["Generative AI", "Backend", "A/B testing"]
+  topics: ["Generative AI", "Large Language Models", "A/B Testing", "Backend Engineering"]
   story: |
     At LinkedIn I worked on Resume to Profile, an LLM-based feature that extracts skills from a member's uploaded resume so they can build out their profile faster. I then expanded it to more parts of the site.
 
     The work combined backend API development with experimentation: I evaluated LLM-powered features through A/B experiments and used SQL to analyze the results. It is where I learned how generative AI behaves at scale, and what it takes to make it trustworthy for real people.
+  photos:
+    - src: /images/projects/resume-to-profile/01.gif
+      alt: "Phone screen recording: a member uploads their resume, reviews it, and gets suggested skills to add to their profile"
+      fit: phone
+  resources:
+    links:
+      - label: "Read the launch announcement"
+        href: "https://www.linkedin.com/feed/update/urn:li:activity:7178429131611680771/"
 
 - slug: third-party-profile-integration
   title: "First third-party profile integration"
@@ -41,7 +48,7 @@
   title: "YedTech: STEM EdTech Hesitancy in K-12 Schools"
   tab: research
   top: true
-  carousel: 3
+  carousel: 4
   color: blue
   role: "Educational Data Science and Learning Engineering Fellowship capstone"
   when: "January 2021 - August 2021"
@@ -73,6 +80,7 @@
     - number: "$36K+"
       label: "raised in grants"
   topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
+  card_topics: 6 # show all tags on cards (fills the space), not just the first 4
   photos:
     - src: /images/projects/data-science-day/01.jpg
       alt: "Placeholder photo 1"
@@ -99,7 +107,7 @@
 
 - slug: aep-research
   title: "Equity-oriented pedagogy in CS classrooms"
-  tab: research
+  # No tab: not listed as a project. Its highlights feed the D4E Lab entry in the Research timeline.
   top: true
   carousel: false
   color: red
@@ -176,7 +184,7 @@
   title: "Names Matter: An Audit of Name Recognition Technology"
   tab: research
   top: true
-  carousel: 4
+  carousel: 3
   color: black
   role: "UC Berkeley CS 194-100, group project"
   summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
@@ -198,6 +206,7 @@
     - src: /images/projects/name-recognition-audit/04.jpg
       alt: "Co-design session"
       caption: "Co-design session"
+  card_topics: 5 # show all tags on cards (fills the space), not just the first 4
   story: |
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
 
