@@ -954,3 +954,20 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .proj-split > .photo-car { grid-area: photos; margin: 0; position: sticky; top: 96px; }
   .page-main .proj-split > .prose > :first-child { margin-top: 0; }
 }
+/* Big numbers on a project page ("stats:" in _data/projects.yml): no boxes, a short colored bar above each number,
+   cycling red, blue, green (yellow is too light for a thin bar on the light theme). */
+.stats { list-style: none; padding: 0; margin: 30px 0 6px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 40px; }
+.page-main > .stats { max-width: 860px; }
+.stats li { display: flex; flex-direction: column; gap: 6px; }
+.stats li::before { content: ""; width: 36px; height: 6px; border-radius: 3px; background: #C91A09; margin-bottom: 6px; }
+.stats li:nth-child(3n+2)::before { background: #0055BF; }
+.stats li:nth-child(3n)::before { background: #237841; }
+.stats strong { font: 800 clamp(2.4rem, 4.5vw, 3.4rem)/1 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+.stats span { color: var(--muted); font-size: .98rem; line-height: 1.4; max-width: 24ch; }
+@media (max-width: 600px) {
+  .stats { grid-template-columns: 1fr; gap: 18px; }
+  .stats li { display: grid; grid-template-columns: 7.4rem 1fr; align-items: center; gap: 0 12px; }
+  .stats li::before { grid-column: 1 / -1; margin-bottom: 0; }
+  .stats strong { font-size: 2.2rem; }
+  .stats span { max-width: none; }
+}

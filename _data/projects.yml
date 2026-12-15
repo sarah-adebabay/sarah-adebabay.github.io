@@ -62,13 +62,13 @@
   role: "Co-Lead Organizer and Curriculum Designer"
   when: "November 2020 - May 2021"
   summary: "An ethics-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
-  facts:
-    - label: "98 students"
-      text: "Black K-12 students taught data science and machine learning"
-    - label: "Pre/post study"
-      text: "Survey design and a formal findings report"
-    - label: "$36,000+ raised"
-      text: "Grants and sponsorships for Chromebooks, hotspots, and care packages"
+  stats:
+    - number: "98"
+      label: "Black K-12 students taught data science and machine learning"
+    - number: "16"
+      label: "volunteers recruited and trained to run the workshops"
+    - number: "$36K+"
+      label: "raised for Chromebooks, hotspots, and care packages"
   topics: ["Curriculum design", "Participatory design", "Data ethics", "K-12"]
   photos:
     - src: /images/projects/data-science-day/01.jpg
