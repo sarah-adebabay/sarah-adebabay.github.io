@@ -41,7 +41,7 @@
   title: "YedTech: STEM EdTech Hesitancy in K-12 Schools"
   tab: research
   top: true
-  carousel: 3
+  carousel: 4
   color: blue
   role: "Educational Data Science and Learning Engineering Fellowship capstone"
   when: "January 2021 - August 2021"
@@ -176,7 +176,7 @@
   title: "Names Matter: An Audit of Name Recognition Technology"
   tab: research
   top: true
-  carousel: 4
+  carousel: 3
   color: black
   role: "UC Berkeley CS 194-100, group project"
   summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
