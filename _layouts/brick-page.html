@@ -30,6 +30,7 @@
   {% if page.facts %}
   <div class="facts">{% for f in page.facts %}<div><strong>{{ f.label }}</strong><span>{{ f.text }}</span></div>{% endfor %}</div>
   {% endif %}
+  {% if page.photos and page.photos.size > 0 %}{% include brick/photo-carousel.html photos=page.photos %}{% endif %}
   {% if page.section or page.full_width %}
   <div class="section-body">
     {{ content }}
@@ -42,5 +43,6 @@
 </main>
 
 {% include brick/footer.html %}
+{% if page.photos and page.photos.size > 0 %}<script src="{{ base_path }}/assets/js/brick-site.js?v={{ site.time | date: "%s" }}" defer></script>{% endif %}
 </body>
 </html>

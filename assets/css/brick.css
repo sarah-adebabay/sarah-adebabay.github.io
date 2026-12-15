@@ -929,3 +929,19 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .portfolio-alt .topbar, .portfolio-alt .stud-strip, .portfolio-alt .alt-draft, .portfolio-alt .alt-todo { display: none; }
   .portfolio-alt .alt-item, .portfolio-alt .alt-group { break-inside: avoid; }
 }
+
+/* ----- Photo carousel on project pages (_includes/brick/photo-carousel.html) -----
+   One photo per view at every width, in a 3:2 frame (photos are cropped to fill it), caption underneath.
+   Reuses the .carousel track, buttons and dots above. */
+.photo-car { margin: 26px 0 8px; }
+.photo-car .car-slide { flex: 0 0 100%; }
+.photo { margin: 0; width: 100%; }
+.photo-frame {
+  aspect-ratio: 3 / 2; overflow: hidden; background: var(--soft);
+  border: 3px solid var(--line); border-radius: 10px; box-shadow: 6px 6px 0 var(--line);
+}
+.photo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.photo figcaption { margin: 12px 2px 0; color: var(--muted); font-size: .95rem; line-height: 1.4; text-align: center; }
+@media (max-width: 767px) {
+  .photo-frame { border-width: 2px; box-shadow: 4px 4px 0 var(--line); }
+}
