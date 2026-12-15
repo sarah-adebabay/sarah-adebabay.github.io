@@ -848,7 +848,7 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .car-slide:nth-child(odd) > .card { transform: rotate(-0.8deg); }
 .car-slide:nth-child(even) > .card { transform: rotate(0.8deg); }
 .car-slide > .card:hover { transform: rotate(0) translate(-3px, -3px); box-shadow: 9px 9px 0 var(--line); }
-.car-slide > .card .stickers { justify-content: center; } /* home carousel cards: tags centered (Sarah) */
+.car-slide > .card .stickers, .projects > .card .stickers { justify-content: center; } /* project cards on home and CV: tags centered (Sarah) */
 /* End card: a dashed "ghost brick" with four studs (red, yellow, blue, green) that links to the full list. */
 .car-end {
   display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 6px;
