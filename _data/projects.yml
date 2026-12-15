@@ -38,7 +38,7 @@
     Because the integration brought new partner data onto member profiles, I also built a data takeout service for that third-party data, handled PII and sensitive data, and kept GDPR and data compliance standards current.
 
 - slug: stem-edtech-hesitancy
-  title: "YedTech: STEM edtech hesitancy"
+  title: "YedTech: Addressing Hesitancy towards STEM EdTech Tools in K-12 Teachers and Administration"
   tab: research
   top: true
   carousel: 3
