@@ -977,4 +977,14 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 @media (min-width: 1024px) {
   .proj-head > .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 48px; }
   .proj-head > .stats span { max-width: 34ch; }
+  /* Centered, larger title block so it holds the full width; numbers centered under it to match. */
+  .proj-head-text { text-align: center; }
+  .proj-head .page-title { font-size: clamp(3.2rem, 5vw, 4.4rem); background-position: center bottom; background-size: 120px 19px; padding-bottom: 30px; }
+  .proj-head .meta { font-size: 1.2rem; }
+  .proj-head .when { font-size: 1.7rem; }
+  .proj-head .stickers.small { justify-content: center; margin-top: 18px; }
+  .proj-head .stickers.small li { font-size: 0.95rem; padding: 4px 13px; }
+  .proj-head > .stats { margin: 44px 0 22px; }
+  .proj-head > .stats li { align-items: center; text-align: center; }
+  .proj-head > .stats span { margin: 0 auto; }
 }
