@@ -21,7 +21,15 @@
 <div class="stud-strip" aria-hidden="true"></div>
 {% endunless %}
 {% if page.hero %}{% capture contact %}{{ base_path }}/#contact{% endcapture %}{% assign hero_text = nil %}{% if page.hero_data %}{% assign hero_text = site.data[page.hero_data].intro %}{% endif %}{% include brick/hero.html thesis=hero_text contact=contact site_link=true %}
-<div class="stud-strip" aria-hidden="true"></div>{% endif %}
+<div class="stud-strip" aria-hidden="true"></div>
+{% if page.jump_nav %}<header class="topbar jumpbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top">Sarah Adebabay</a>
+    <nav class="sectionnav" aria-label="On this page">
+      <ul class="tabs">{% for j in page.jump_nav %}<li><a href="#{{ j.id }}">{{ j.label }}</a></li>{% endfor %}</ul>
+    </nav>
+  </div>
+</header>{% endif %}{% endif %}
 
 <main id="main" class="page-main">
   {% if page.section %}<p class="crumb"><a href="{{ base_path }}/{% if page.section != 'cv' %}#{{ page.section }}{% endif %}">Back to home</a></p>{% endif %}

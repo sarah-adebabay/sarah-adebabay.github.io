@@ -17,9 +17,6 @@ For style alt: include.note = the page's note for this project (groups, why, rea
 </article>
 {% elsif include.style == "alt" %}{% assign n = include.note %}
 <article class="card alt-item" id="work-{{ item.slug }}">
-  <ul class="alt-chips" aria-label="Relevant to">
-    {% for gid in n.groups %}{% assign g = include.groups | where: "id", gid | first %}<li class="c-{{ g.color }}">{{ g.name }}</li>{% endfor %}
-  </ul>
   <h3><a class="card-link" href="{{ url }}">{{ item.title }}</a></h3>
   <p class="meta">{{ item.role }}{% if item.when %}, {{ item.when }}{% endif %}</p>
   {% if n.draft %}<p class="alt-draft">Draft</p>{% endif %}
