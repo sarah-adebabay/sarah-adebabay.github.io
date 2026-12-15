@@ -189,8 +189,6 @@
   resources:
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
   story: |
-    For UC Berkeley's CS 194-100, my group audited name recognition technology.
-
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
 
 - slug: keats-redesign
