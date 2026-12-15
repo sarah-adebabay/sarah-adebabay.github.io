@@ -73,6 +73,7 @@
     - number: "$36K+"
       label: "raised in grants"
   topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
+  card_topics: 6 # show all tags on cards (fills the space), not just the first 4
   photos:
     - src: /images/projects/data-science-day/01.jpg
       alt: "Placeholder photo 1"
@@ -181,6 +182,7 @@
   role: "UC Berkeley CS 194-100, group project"
   summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
   topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
+  card_topics: 5 # show all tags on cards (fills the space), not just the first 4
   story: |
     For UC Berkeley's CS 194-100, my group audited name recognition technology.
 
