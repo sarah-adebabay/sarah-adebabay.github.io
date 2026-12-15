@@ -17,5 +17,3 @@
 - [ ] YedTech: upload one slide from the deck as an image.
   - Save it as `images/projects/stem-edtech-hesitancy/01.jpg`, then add it under `photos:` with `fit: contain` and `alt` (no caption). With one image, the arrows and dots don't show.
 - [ ] YedTech (optional): send numbers for metric bricks (e.g. teachers interviewed, competitors analyzed).
-- [ ] Resume to Profile: add the LinkedIn post link.
-  - Uncomment the `resources:` lines on its entry in `_data/projects.yml` and paste the post URL as `href`. The button reads "Read the press" and opens in a new tab.

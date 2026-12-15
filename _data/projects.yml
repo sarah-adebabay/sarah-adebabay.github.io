@@ -26,11 +26,12 @@
     - src: /images/projects/resume-to-profile/01.gif
       alt: "Phone screen recording: a member uploads their resume, reviews it, and gets suggested skills to add to their profile"
       fit: phone
-  # To do (see TODO.md): paste the post link, then uncomment these lines.
-  # resources:
-  #   links:
-  #     - label: "Read the press"
-  #       href: "PASTE THE POST LINK HERE"
+  resources:
+    links:
+      - label: "Read the press"
+        href: "https://lnkd.in/p/gBFfgsUh"
+      - label: "More press"
+        href: "https://lnkd.in/p/gZKHc-zt"
 
 - slug: third-party-profile-integration
   title: "First third-party profile integration"
