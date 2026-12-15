@@ -5,7 +5,7 @@
 {% include brick/see-more.html full=include.full anchor="industry-roles" count=site.data.experience.size noun="experiences" %}
 <h3 class="sub"{% if include.full %} id="projects"{% endif %}>Projects</h3>
 {% if include.full %}<div class="projects">
-  {% for item in projects %}{% if item.tab == 'work' %}{% if include.full or item.top %}{% include brick/project.html item=item %}{% endif %}{% endif %}{% endfor %}
+  {% for item in projects %}{% if item.tab == 'work' %}{% if include.full or item.top %}{% include brick/project.html item=item max_topics=4 %}{% endif %}{% endif %}{% endfor %}
 </div>
 {% else %}{% include brick/project-carousel.html tab="work" anchor="projects" label="Projects" %}
 {% endif %}
