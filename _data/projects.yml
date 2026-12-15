@@ -192,7 +192,7 @@
   color: green
   role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
   summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
-  topics: ["UX research", "Learning platforms", "Prototyping"]
+  topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
   photos:
     - src: /images/projects/keats-redesign/01.jpg
       alt: "Prototype screen: My Courses page listing modules with progress bars, a timetable panel and an approaching deadlines panel"
