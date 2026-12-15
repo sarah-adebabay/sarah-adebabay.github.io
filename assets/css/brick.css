@@ -954,37 +954,36 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .proj-split > .photo-car { grid-area: photos; margin: 0; position: sticky; top: 96px; }
   .page-main .proj-split > .prose > :first-child { margin-top: 0; }
 }
-/* Big numbers on a project page ("stats:" in _data/projects.yml): no boxes, a short colored bar above each number,
-   cycling red, blue, green (yellow is too light for a thin bar on the light theme). */
-.stats { list-style: none; padding: 0; margin: 30px 0 6px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 40px; }
-.page-main > .stats { max-width: 860px; }
-.stats li { display: flex; flex-direction: column; gap: 6px; }
-.stats li::before { content: ""; width: 36px; height: 6px; border-radius: 3px; background: #C91A09; margin-bottom: 6px; }
-.stats li:nth-child(3n+2)::before { background: #0055BF; }
-.stats li:nth-child(3n)::before { background: #237841; }
-.stats strong { font: 800 clamp(2.4rem, 4.5vw, 3.4rem)/1 var(--display); letter-spacing: -0.02em; color: var(--ink); }
-.stats span { color: var(--muted); font-size: .98rem; line-height: 1.4; max-width: 24ch; }
-@media (max-width: 600px) {
-  .stats { grid-template-columns: 1fr; gap: 18px; }
-  .stats li { display: grid; grid-template-columns: 7.4rem 1fr; align-items: center; gap: 0 12px; }
-  .stats li::before { grid-column: 1 / -1; margin-bottom: 0; }
-  .stats strong { font-size: 2.2rem; }
-  .stats span { max-width: none; }
+/* Key numbers on a project page ("stats:" in _data/projects.yml), drawn as Lego bricks: colored brick, two studs on top,
+   black outline and offset shadow like the home page brick stack. Colors cycle red, blue, green, yellow.
+   From 1024px they sit in a row to the right of the title block (like the name + brick stack on the home page). */
+.stats { list-style: none; padding: 0; margin: 34px 0 6px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 18px; }
+.stats li {
+  --c: #C91A09; --t: #fff; position: relative; display: flex; flex-direction: column; justify-content: center; gap: 4px;
+  min-height: 112px; padding: 14px 14px 12px; background: var(--c); color: var(--t);
+  border: 3px solid #05131D; border-radius: 6px; box-shadow: 5px 5px 0 #05131D;
+  transition: transform .2s cubic-bezier(.3,1.6,.5,1), box-shadow .2s ease;
 }
-/* Project header with stats: the title block, then the numbers in one row across the full page width. */
+.stats li::before, .stats li::after {
+  content: ""; position: absolute; top: -13px; width: 30px; height: 11px;
+  background: var(--c); border: 3px solid #05131D; border-bottom: 0; border-radius: 4px 4px 0 0;
+}
+.stats li::before { left: 18%; } .stats li::after { right: 18%; }
+.stats li:nth-child(4n+1) { transform: rotate(-1.5deg); }
+.stats li:nth-child(4n+2) { --c: #0055BF; transform: rotate(1deg); }
+.stats li:nth-child(4n+3) { --c: #237841; transform: rotate(-0.8deg); }
+.stats li:nth-child(4n+4) { --c: #F2CD37; --t: #05131D; transform: rotate(1.4deg); }
+.stats li:hover { transform: rotate(0) translate(-2px, -2px); box-shadow: 7px 7px 0 #05131D; }
+.stats strong { font: 800 2.3rem/1 var(--display); letter-spacing: -0.02em; }
+.stats span { font-size: .9rem; line-height: 1.3; font-weight: 600; opacity: .95; }
+@media (max-width: 600px) {
+  .stats { gap: 24px 12px; }
+  .stats li { min-height: 96px; padding: 12px 10px 10px; }
+  .stats strong { font-size: 1.7rem; }
+  .stats span { font-size: .8rem; }
+}
 .page-main > .proj-head { max-width: none; }
-.proj-head > .stats { max-width: none; margin-top: 30px; }
 @media (min-width: 1024px) {
-  .proj-head > .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 48px; }
-  .proj-head > .stats span { max-width: 34ch; }
-  /* Centered, larger title block so it holds the full width; numbers centered under it to match. */
-  .proj-head-text { text-align: center; }
-  .proj-head .page-title { font-size: clamp(3.2rem, 5vw, 4.4rem); background-position: center bottom; background-size: 120px 19px; padding-bottom: 30px; }
-  .proj-head .meta { font-size: 1.2rem; }
-  .proj-head .when { font-size: 1.7rem; }
-  .proj-head .stickers.small { justify-content: center; margin-top: 18px; }
-  .proj-head .stickers.small li { font-size: 0.95rem; padding: 4px 13px; }
-  .proj-head > .stats { margin: 44px 0 22px; }
-  .proj-head > .stats li { align-items: center; text-align: center; }
-  .proj-head > .stats span { margin: 0 auto; }
+  .proj-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 48px; align-items: center; margin-bottom: 18px; }
+  .proj-head > .stats { margin: 14px 0 0; }
 }

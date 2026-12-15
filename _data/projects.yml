@@ -64,11 +64,11 @@
   summary: "An ethics-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
   stats:
     - number: "98"
-      label: "Black K-12 students taught data science and machine learning"
+      label: "Black K-12 students taught"
     - number: "16"
-      label: "volunteers recruited and trained to run the workshops"
+      label: "volunteers trained"
     - number: "$36K+"
-      label: "raised for Chromebooks, hotspots, and care packages"
+      label: "raised in grants"
   topics: ["Curriculum design", "Participatory design", "Data ethics", "K-12"]
   photos:
     - src: /images/projects/data-science-day/01.jpg
