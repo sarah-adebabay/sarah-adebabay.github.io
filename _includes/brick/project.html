@@ -34,6 +34,6 @@ For style alt: include.note = the page's note for this project (groups, why, rea
   <h3><a class="card-link" href="{{ url }}">{{ item.title }}</a></h3>
   <p class="meta">{{ item.role }}{% if item.when %}, {{ item.when }}{% endif %}</p>
   <p>{{ item.summary | strip_html }}</p>
-  {% if item.topics %}{% assign shown_topics = item.topics %}{% if include.max_topics %}{% assign shown_topics = item.topics | slice: 0, include.max_topics %}{% endif %}<ul class="stickers small" aria-label="Topics">{% for t in shown_topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+  {% if item.topics %}{% assign shown_topics = item.topics %}{% if include.max_topics %}{% assign max_t = item.card_topics | default: include.max_topics %}{% assign shown_topics = item.topics | slice: 0, max_t %}{% endif %}<ul class="stickers small" aria-label="Topics">{% for t in shown_topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
 </article>
 {% endif %}
