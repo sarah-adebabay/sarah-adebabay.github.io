@@ -157,7 +157,7 @@
       fit: contain
   resources:
     links:
-      - label: "Read the fellowship announcement"
+      - label: "Read the announcement"
         href: "https://www.figma.com/blog/figmas-inaugural-student-fellowship/"
       - label: "Read a camper's recap"
         href: "https://medium.com/@figmadventure/figmadventure-places-first-at-camp-figma-2020-e26ee412b7ed"

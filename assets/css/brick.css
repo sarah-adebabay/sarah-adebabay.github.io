@@ -1000,6 +1000,8 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .proj-res { margin: 22px 0 8px; display: grid; gap: 14px; }
 .proj-res-btns { display: flex; flex-wrap: wrap; gap: 12px; }
 .proj-res .btn { text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+/* Resource buttons are a touch smaller on laptops and up so two fit side by side (Sarah); they still wrap if the column is too narrow. */
+@media (min-width: 1024px) { .proj-res .btn { font-size: .92rem; padding: 10px 16px; white-space: nowrap; } }
 .proj-proto { display: none; }
 @media (min-width: 1024px) {
   .proj-proto { display: block; }
