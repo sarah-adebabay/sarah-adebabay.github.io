@@ -22,7 +22,6 @@ tagline:
   - Educator
   - Community Builder
 thesis: "I'm a UC Berkeley Computer Science graduate (minor in Education) with four years of experience as a software engineer at LinkedIn, building backend APIs and LLM integrations, and a background in education research, user design, teaching, mentoring, and curriculum development."
-role: ""
 
 # About section text, hidden until Sarah rewrites her bio (see TODO.md).
 # Used only by the About section in _layouts/brick-home.html. Uncomment both lists to restore.
@@ -102,7 +101,7 @@ photo_spot: left
 me:
   label: "That's me!"
   text: "Software engineer turned learning technologist, building tools for and with young people."
-  link: "#about"
+  link: "#research"
   link_text: "More about me"
 
 # Text in the white box under the hero brick stack, shown before a brick is tapped.
