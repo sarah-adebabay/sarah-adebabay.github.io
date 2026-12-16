@@ -1066,13 +1066,13 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
 /* Hand-lettered prompt at the Polaroid's top-right corner, arrow curving down-left onto it
    (same style as the hero's "tap me!"). Beside the card on laptops, above its right corner on smaller screens. */
 .alt-flip { display: flex; flex-direction: column; }
-.alt-flip-hint { align-self: flex-end; position: relative; z-index: 2; margin: 0 4px 40px 0; font: 700 1.4rem/1.05 var(--hand); color: var(--ink); transform: rotate(-4deg); text-align: left; }
-.alt-flip-hint svg { position: absolute; left: -6px; top: 100%; transform: rotate(-55deg); pointer-events: none; }
+.alt-flip-hint { align-self: flex-end; position: relative; z-index: 2; margin: 0 4px 50px 0; font: 700 1.4rem/1.05 var(--hand); color: var(--ink); transform: rotate(-4deg); text-align: left; }
+.alt-flip-hint svg { position: absolute; left: -38px; top: 45%; transform: scaleX(-1); pointer-events: none; }
 @media (min-width: 1024px) {
   .alt-flip { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; max-width: 430px; column-gap: 6px; }
   .alt-flip-card { grid-column: 1; grid-row: 1; }
-  .alt-flip-hint { grid-column: 2; grid-row: 1; align-self: start; margin: 10px 0 0 48px; }
-  .alt-flip-hint svg { left: -38px; top: auto; bottom: 55%; transform: scaleY(-1); }
+  .alt-flip-hint { grid-column: 2; grid-row: 1; align-self: start; margin: -46px 0 0 40px; }
+  .alt-flip-hint svg { left: -44px; top: 20%; bottom: auto; transform: scaleX(-1); }
 }
 .alt-flip-hint .on-hover { display: none; }
 @media (hover: hover) and (pointer: fine) { .alt-flip-hint .on-hover { display: inline; } .alt-flip-hint .on-touch { display: none; } }
