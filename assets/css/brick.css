@@ -1057,6 +1057,9 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
 .alt-flip-cap b { display: block; font: 800 .8rem var(--display); text-transform: uppercase; letter-spacing: .08em; color: #C91A09; }
 .alt-flip-line { font-weight: 600; }
 .alt-flip-hint { background: #F2CD37; color: #05131D; font: 700 .85rem var(--display); padding: 4px 12px; border: 2px solid #05131D; border-radius: 999px; }
+/* Say "Hover" on devices with a mouse, "Tap" on touch screens. */
+.alt-flip-hint .on-hover { display: none; }
+@media (hover: hover) and (pointer: fine) { .alt-flip-hint .on-hover { display: inline; } .alt-flip-hint .on-touch { display: none; } }
 .alt-flip-card[aria-pressed="true"] .front { transform: rotateY(-180deg); }
 .alt-flip-card[aria-pressed="true"] .back { transform: rotateY(0deg); }
 @media (hover: hover) {
