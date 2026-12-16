@@ -123,7 +123,7 @@ jump_nav:
   <h2>Background</h2>
   <h3 class="sub">Education</h3>
   <ul class="plain">
-    {% for e in site.data.home.education %}<li><strong>{{ e.school }}</strong><small>{{ e.degree }}, {{ e.dates }}</small></li>
+    {% for e in site.data.home.education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% include brick/scholarship.html s=e.scholarship %}</li>
     {% endfor %}
   </ul>
   <h3 class="sub">Research experience</h3>
