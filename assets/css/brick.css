@@ -1020,3 +1020,6 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
   .jumpbar .sectionnav .tabs { flex-wrap: nowrap; white-space: nowrap; }
   body:has(.jumpbar) .record { scroll-margin-top: 64px; }
 }
+
+/* Alt portfolio page About text keeps a comfortable reading width. */
+.alt-about { max-width: var(--reading); }

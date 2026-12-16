@@ -9,7 +9,14 @@ intro: "I'm a UC Berkeley Computer Science graduate (minor in Education) with fo
 
 # Your in-depth introduction under "About me", right below the hero. Markdown; leave a blank line between paragraphs.
 # Leave empty to show the placeholder box.
-about: ""
+about: |
+  Hi, I’m Sarah Adebabay, a first-generation Ethiopian American from Los Angeles, California. I graduated from the University of California, Berkeley, in 2022. While I was there, I majored in computer science and minored in education, exploring their intersections with human-computer interaction, data science, learning design, and educational equity.
+
+  Over the past four years, I have been a software engineer at LinkedIn, building backend systems and features shaping how over a billion professionals represent their knowledge and identities, from integrating large language models (LLMs) that transform resumes into structured profile content to delivering the backend for LinkedIn Profile’s first third-party integration with Duolingo.
+
+  Seeing the adoption of AI coding tools that reduce months of work to days prompted me to examine AI’s evolving role as collaborator, executor, and epistemic authority, particularly as young learners develop critical reasoning and intellectual confidence. AI can democratize access to knowledge while simultaneously undermining the independent thinking required to produce knowledge.
+
+  Through the MIT Media Lab’s Media Arts and Sciences program, I hope to research the intersection of learning, AI, youth agency, and human-centered design and understanding: how can emerging technologies expand access to learning while empowering youth to question, create, and participate in the production of knowledge? I am particularly interested in examining how the design and use of emerging technologies, including data-driven and AI tools, can expand opportunities and support youth agency, especially among Black and Latinx communities.
 
 # The research groups you are applying to, in order of preference.
 # id is used in the project list below; color is the group's color on the page (keep neighbors different).
