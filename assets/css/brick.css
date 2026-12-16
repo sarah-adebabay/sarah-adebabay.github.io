@@ -1066,8 +1066,9 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
 /* Hand-lettered prompt just above the Polaroid, arrow curving down onto its top edge
    (same style as the hero's "tap me!"). */
 .alt-flip { display: flex; flex-direction: column; }
-.alt-flip-hint { align-self: center; position: relative; z-index: 2; margin: 0 40px 46px 0; font: 700 1.45rem/1.1 var(--hand); color: var(--ink); transform: rotate(-3deg); white-space: nowrap; }
-.alt-flip-hint svg { position: absolute; left: calc(100% + 2px); top: 30%; pointer-events: none; }
+.alt-flip-hint { align-self: flex-end; position: relative; z-index: 2; margin: 0 26px 40px 0; font: 700 1.45rem/1.1 var(--hand); color: var(--ink); transform: rotate(-3deg); white-space: nowrap; }
+.alt-flip-hint svg { position: absolute; left: calc(100% - 4px); top: 30%; transform: scaleX(-1); pointer-events: none; }
+@media (min-width: 1024px) { .alt-flip-hint { margin-right: -14px; margin-bottom: 30px; } }
 .alt-flip-hint .on-hover { display: none; }
 @media (hover: hover) and (pointer: fine) { .alt-flip-hint .on-hover { display: inline; } .alt-flip-hint .on-touch { display: none; } }
 .alt-flip-card[aria-pressed="true"] .front { transform: rotateY(-180deg); }
