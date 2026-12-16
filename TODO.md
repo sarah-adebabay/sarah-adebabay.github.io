@@ -22,7 +22,7 @@
 - [ ] Names Matter: add dates (`when:`) and, if wanted, new page text.
 - [ ] Alt portfolio page: fun fact Polaroid beside "About me".
   - Upload `images/alt/polaroid-front.jpg` (grad or work photo) and `images/alt/polaroid-back.jpg` (the fun-fact photo). Square crops best.
-  - In `_data/portfolio_alt.yml`, uncomment the `fun_fact:` lines and fill in `front_alt`, `front_caption`, `alt` and `text`.
+  - Both are placeholders now (front is a copy of your headshot). Overwrite the two files, then in `_data/portfolio_alt.yml` update `front_alt`, `alt` and `text` under `fun_fact:` (and add `front_caption` if you want one).
 - [ ] Alt portfolio page: photos for the Talks tiles. A talk without a photo shows a Lego brick.
   - Upload one photo per talk to `images/talks/`, named after its file in `_talks/` (e.g. `images/talks/mlt-tech-trek-2025.jpg`). Landscape photos work best; the tile crops to 2:1 on laptops.
   - Then add two lines to that talk's front matter in `_talks/<name>.md`:
