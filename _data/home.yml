@@ -114,8 +114,8 @@ bricks:
   - label: "Teaching"
     color: red
     text: "I’ve taught math from middle school algebra to college calculus. I also co-led and designed the curriculum for All About STEM: Data Science Day, which reached 98 K-12 students."
-    link: "#research"
-    link_text: "See Data Science Day"
+    link: "#teaching"
+    link_text: "See teaching"
   - label: "Engineering"
     color: blue
     text: "I’ve spent over four years building at LinkedIn, and before that at Facebook and SurveyMonkey."
