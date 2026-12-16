@@ -2,14 +2,12 @@
 include.item = the project entry. include.style = card (default), feature (big card with facts), or alt.
 For style alt: include.note = the page's note for this project (groups, why, read, draft), include.groups = the page's group list. {% endcomment %}{% include base_path %}
 {% assign item = include.item %}{% capture url %}{{ base_path }}/portfolio/{{ item.slug }}/{% endcapture %}
-{% if include.style == "tile" %}{% comment %} Same tile as the alt portfolio page's Featured work: cover, linked title, role, topic tags. include.idx = position, for the alternating color. {% endcomment %}
+{% if include.style == "tile" %}{% comment %} Same tile as the alt portfolio page's Featured work: cover, title, role, button. include.idx = position, for the alternating color. {% endcomment %}
 {% assign cover = item.cover | default: item.photos[0].src %}{% assign fit = "" %}{% unless item.cover %}{% if item.photos[0].fit %}{% assign fit = " contain" %}{% endif %}{% endunless %}
-{% assign tile_colors = "red,blue,green,yellow" | split: "," %}{% assign ci = include.idx | default: 0 | modulo: 4 %}<article class="alt-tile static c-{{ tile_colors[ci] }}">
-  <a class="alt-tile-cover{% unless cover %} empty{% endunless %}{{ fit }}" href="{{ url }}" tabindex="-1" aria-hidden="true">{% if cover %}<img src="{{ base_path }}{{ cover }}" alt="" loading="lazy">{% endif %}</a>
-  <span class="alt-tile-body"><a class="alt-tile-title" href="{{ url }}">{{ item.title }}</a><span class="alt-tile-meta">{{ item.role }}</span>
-    {% if item.topics %}{% assign max_t = item.card_topics | default: include.max_topics | default: 4 %}<ul class="stickers small alt-tile-tags" aria-label="Topics">{% for t in item.topics limit: max_t %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
-  </span>
-</article>
+{% assign tile_colors = "red,blue,green,yellow" | split: "," %}{% assign ci = include.idx | default: 0 | modulo: 4 %}<a class="alt-tile c-{{ tile_colors[ci] }}" href="{{ url }}">
+  <span class="alt-tile-cover{% unless cover %} empty{% endunless %}{{ fit }}">{% if cover %}<img src="{{ base_path }}{{ cover }}" alt="" loading="lazy">{% endif %}</span>
+  <span class="alt-tile-body"><span class="alt-tile-title">{{ item.title }}</span><span class="alt-tile-meta">{{ item.role }}</span><span class="alt-tile-btns"><span class="btn primary">See the project <span aria-hidden="true">→</span></span></span></span>
+</a>
 {% elsif include.style == "feature" %}
 <article class="card feature">
   {% if item.badge %}<span class="badge" aria-hidden="true">{{ item.badge }}</span>{% endif %}
