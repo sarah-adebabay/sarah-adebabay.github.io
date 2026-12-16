@@ -36,9 +36,11 @@
   top: true
   color: green
   role: "Software Engineer, LinkedIn"
-  when: "2022 - 2026"
   summary: "Delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, plus a data takeout service for the new partner data."
-  topics: ["Backend", "APIs", "Privacy and compliance"]
+  topics: ["Backend Engineering", "API Integrations", "Data Privacy", "GDPR Compliance"]
+  video:
+    youtube: "https://www.youtube.com/watch?v=b7BKXFsi4qQ"
+    title: "Launch video"
   story: |
     I delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, and worked on expanding integrations to more partners.
 
