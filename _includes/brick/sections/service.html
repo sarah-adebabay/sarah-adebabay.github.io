@@ -15,7 +15,7 @@
 <h3 class="sub"{% if include.full %} id="talks"{% endif %}>Talks</h3>
 <ul class="plain">
   {% assign talks = site.talks | sort: "order" %}
-  {% for t in talks %}{% if include.full or t.top %}<li><strong>{% if t.link %}<a href="{{ t.link }}" target="_blank" rel="noopener">{{ t.title }} <span aria-hidden="true">↗</span></a>{% else %}{{ t.title }}{% endif %}</strong><small>{{ t.role }}, {{ t.when }}{% assign ex = t.excerpt | strip_html | strip %}{% if ex != "" %}. {{ ex }}{% endif %}</small></li>
+  {% for t in talks %}{% if include.full or t.top %}<li><strong>{% if t.link %}<a href="{{ t.link }}" target="_blank" rel="noopener">{{ t.title }} <span aria-hidden="true">↗</span></a>{% else %}{{ t.title }}{% endif %}</strong><small>{{ t.role }}, {{ t.when }}{% assign ex = t.excerpt | strip_html | strip %}{% if ex != "" %}. {{ ex }}{% endif %}{% if t.video_link %} · <a href="{{ t.video_link }}" target="_blank" rel="noopener">Watch the video <span aria-hidden="true">↗</span></a>{% endif %}</small></li>
   {% endif %}{% endfor %}
 </ul>
 {% include brick/see-more.html full=include.full anchor="talks" count=talks.size noun="talks" %}
