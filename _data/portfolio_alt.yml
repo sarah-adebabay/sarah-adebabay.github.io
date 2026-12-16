@@ -95,6 +95,22 @@ featured:
   - slug: penny
     cover: /images/projects/penny/title.jpg
 
+# Where the hero bricks' links go on this page (the home page's own sections don't exist here).
+# label must match a brick label in _data/home.yml; "me" is the photo brick.
+brick_links:
+  - label: "Teaching"
+    link: "/#teaching"
+    link_text: "See teaching"
+  - label: "Engineering"
+    link: "/#industry-experience"
+    link_text: "See my experience"
+  - label: "Research"
+    link: "/#research"
+    link_text: "See my research"
+  - label: "Community"
+    link: "#leadership"
+    link_text: "See community engagement"
+
 # Extra lines under Background > Experiences, after the latest job (newest first). when and detail are optional.
 background: []
 
