@@ -35,7 +35,7 @@ jump_nav:
   {% if ff %}<aside class="alt-flip">
     <button type="button" class="alt-flip-card" aria-pressed="false" aria-label="Flip the photo for a fun fact">
       <span class="alt-flip-face front"><img src="{{ base_path }}{{ ff.front }}" alt="{{ ff.front_alt | escape }}"><span class="alt-flip-cap">{% if ff.front_caption %}<span class="alt-flip-line">{{ ff.front_caption }}</span>{% endif %}<span class="alt-flip-hint"><span class="on-hover">Hover</span><span class="on-touch">Tap</span> for a fun fact ↻</span></span></span>
-      <span class="alt-flip-face back"><img src="{{ base_path }}{{ ff.photo }}" alt="{{ ff.alt | escape }}"><span class="alt-flip-cap"><b>Fun fact</b>{{ ff.text }}</span></span>
+      <span class="alt-flip-face back"><img src="{{ base_path }}{{ ff.photo }}" alt="{{ ff.alt | escape }}"><span class="alt-flip-cap"><b>Fun fact</b><span class="alt-flip-text">{{ ff.text }}</span></span></span>
     </button>
     <script>document.currentScript.previousElementSibling.addEventListener('click', function () { this.setAttribute('aria-pressed', this.getAttribute('aria-pressed') !== 'true'); });</script>
   </aside></div>{% endif %}
