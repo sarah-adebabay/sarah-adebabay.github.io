@@ -61,8 +61,12 @@ jump_nav:
 
 <section class="record" id="featured">
   <h2>Featured work</h2>
-  <div class="alt-work">
-    {% for f in alt.featured %}{% assign item = site.data.projects | where: "slug", f.slug | first %}{% include brick/project.html item=item style="alt" note=f groups=alt.groups %}
+  <div class="alt-tiles">
+    {% for f in alt.featured %}{% assign item = site.data.projects | where: "slug", f.slug | first %}{% assign cover = f.cover | default: item.cover | default: item.photos[0].src %}{% assign fit = "" %}{% unless f.cover or item.cover %}{% if item.photos[0].fit %}{% assign fit = " contain" %}{% endif %}{% endunless %}
+    {% assign tile_colors = "red,blue,green,yellow" | split: "," %}{% assign ci = forloop.index0 | modulo: 4 %}<a class="alt-tile c-{{ tile_colors[ci] }}" id="work-{{ item.slug }}" href="{{ base_path }}/portfolio/{{ item.slug }}/">
+      <span class="alt-tile-cover{% unless cover %} empty{% endunless %}{{ fit }}">{% if cover %}<img src="{{ base_path }}{{ cover }}" alt="" loading="lazy">{% endif %}</span>
+      <span class="alt-tile-body"><span class="alt-tile-title">{{ item.title }}</span><span class="alt-tile-meta">{{ item.role }}</span></span>
+    </a>
     {% endfor %}
   </div>
 </section>
