@@ -38,6 +38,7 @@
   role: "Software Engineer, LinkedIn"
   summary: "Delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, plus a data takeout service for the new partner data."
   topics: ["Backend Engineering", "API Integrations", "Data Privacy", "GDPR Compliance"]
+  cover: /images/projects/third-party-profile-integration/cover.jpg
   video:
     youtube: "https://www.youtube.com/watch?v=b7BKXFsi4qQ"
     title: "Launch video"

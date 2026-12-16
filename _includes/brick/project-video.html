@@ -1,8 +1,9 @@
 {% comment %} A video on a project page, from "video:" in _data/projects.yml: youtube (the YouTube link), title (what the video is, for screen readers and the caption).
-Shows the video's thumbnail with a play button; the YouTube player loads only when clicked (privacy-enhanced mode), so the page stays fast. {% endcomment %}
-{% assign v = include.v %}{% assign vid = v.youtube | split: 'v=' | last | split: '&' | first | split: 'youtu.be/' | last | split: '?' | first %}
+include.poster = image shown before it plays (the project's cover:), else YouTube's thumbnail.
+Shows the cover image with a play button; the YouTube player loads only when clicked (privacy-enhanced mode), so the page stays fast. {% endcomment %}
+{% include base_path %}{% assign v = include.v %}{% assign vid = v.youtube | split: 'v=' | last | split: '&' | first | split: 'youtu.be/' | last | split: '?' | first %}
 <figure class="proj-video">
-  <div class="video-frame" data-src="https://www.youtube-nocookie.com/embed/{{ vid }}?autoplay=1&amp;rel=0" style="background-image: url('https://i.ytimg.com/vi/{{ vid }}/hqdefault.jpg')">
+  <div class="video-frame{% if include.poster %} has-poster{% endif %}" data-src="https://www.youtube-nocookie.com/embed/{{ vid }}?autoplay=1&amp;rel=0" style="background-image: url('{% if include.poster %}{{ base_path }}{{ include.poster }}{% else %}https://i.ytimg.com/vi/{{ vid }}/hqdefault.jpg{% endif %}')">
     <button type="button" class="video-play" aria-label="Play video: {{ v.title | escape }}"><span aria-hidden="true"></span></button>
   </div>
   <figcaption>{{ v.title }} · <a href="https://www.youtube.com/watch?v={{ vid }}" target="_blank" rel="noopener">Watch on YouTube <span aria-hidden="true">↗</span></a></figcaption>
