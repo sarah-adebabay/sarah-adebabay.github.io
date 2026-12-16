@@ -171,19 +171,15 @@
   summary: "A web app that teaches early learners the alphabet, colors, and numbers through interactive pages, games, and quizzes."
   topics: ["Early Childhood Education", "Web Development", "JavaScript", "Google App Engine"]
   cover: /images/projects/fundamentals/cover.jpg
-  video:
-    src: /images/projects/fundamentals/alphabet.mp4
-    poster: /images/projects/fundamentals/alphabet-poster.jpg
-    ratio: "16 / 10"
-    title: "Alphabet page demo, with sound"
   photos:
     - src: /images/projects/fundamentals/01.jpg
       alt: "FUNdamentals home page with cards for the alphabet, colors and numbers"
       caption: "Home page"
       fit: contain
-    - src: /images/projects/fundamentals/02.jpg
-      alt: "Alphabet page: a grid of illustrated letters A to Z with a Test Me button"
-      caption: "Alphabet page: click a letter to hear it"
+    - src: /images/projects/fundamentals/alphabet-poster.jpg
+      video: /images/projects/fundamentals/alphabet.mp4
+      alt: "Video: clicking letters on the alphabet page, each one playing its sound"
+      caption: "Alphabet page: click a letter to hear it (with sound)"
       fit: contain
     - src: /images/projects/fundamentals/03.jpg
       alt: "Alphabet Soup quiz with an audio player and four letter tiles to choose from"
@@ -210,6 +206,8 @@
     links:
       - label: "View the code"
         href: "https://github.com/sarah-adebabay/educationplatform"
+      - label: "Watch the demo"
+        href: "/images/projects/fundamentals/alphabet.mp4"
 
 - slug: penny
   title: "Penny: financial planning for kids"

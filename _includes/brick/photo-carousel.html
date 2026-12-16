@@ -1,12 +1,13 @@
 {% comment %} Photo carousel on a project page, from "photos:" in _data/projects.yml.
 One photo at a time; swipe, arrow keys, or the buttons move between photos. Uses the same script as the home carousels.
-Each photo: src (path under the site root), alt (what the photo shows, for screen readers), caption (optional, shown under it), fit: contain (optional: show the whole image, for screenshots, instead of cropping to fill), or fit: phone (a tall phone screen recording that already has its own phone frame: shown whole, centered, no border). {% endcomment %}{% include base_path %}
+Each photo: src (path under the site root), alt (what the photo shows, for screen readers), caption (optional, shown under it), fit: contain (optional: show the whole image, for screenshots, instead of cropping to fill), or fit: phone (a tall phone screen recording that already has its own phone frame: shown whole, centered, no border).
+A slide can be a video hosted on the site: add video: (the .mp4); src is then its still image, shown with a play button, and the video loads only when clicked and pauses when you move to another slide. {% endcomment %}{% include base_path %}
 {% assign photos = include.photos %}{% assign total = photos.size %}
 <div class="carousel photo-car" role="region" aria-roledescription="carousel" aria-label="Photos">
   <ul class="car-track" id="car-photos" tabindex="0" aria-label="Photos, use the arrow keys or swipe to see more">
     {% for ph in photos %}<li class="car-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ total }}">
       <figure class="photo">
-        <div class="photo-frame{% if ph.fit == 'contain' %} contain{% elsif ph.fit == 'phone' %} phone{% endif %}"><img src="{{ base_path }}{{ ph.src }}" alt="{{ ph.alt | escape }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async"></div>
+        <div class="photo-frame{% if ph.fit == 'contain' %} contain{% elsif ph.fit == 'phone' %} phone{% endif %}"><img src="{{ base_path }}{{ ph.src }}" alt="{{ ph.alt | escape }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async">{% if ph.video %}<button type="button" class="video-play photo-play" data-file="{{ base_path }}{{ ph.video }}" aria-label="Play video: {{ ph.alt | escape }}"><span aria-hidden="true"></span></button>{% endif %}</div>
         {% if ph.caption %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}
       </figure>
     </li>
@@ -18,3 +19,21 @@ Each photo: src (path under the site root), alt (what the photo shows, for scree
     <button type="button" class="car-btn car-next" aria-controls="car-photos" aria-label="Next photo"><span aria-hidden="true">→</span></button>
   </div>{% endif %}
 </div>
+{% assign has_video = photos | where_exp: "p", "p.video" %}{% if has_video.size > 0 %}<script>
+  (function () {
+    var car = document.currentScript.previousElementSibling;
+    Array.prototype.forEach.call(car.querySelectorAll('.photo-play'), function (btn) {
+      btn.addEventListener('click', function () {
+        var m = document.createElement('video');
+        m.src = btn.getAttribute('data-file'); m.controls = true; m.autoplay = true; m.playsInline = true;
+        m.setAttribute('aria-label', btn.getAttribute('aria-label').replace('Play video: ', ''));
+        btn.parentNode.replaceChildren(m); m.play && m.play().catch(function () {});
+      });
+    });
+    // Pause a playing video once its slide scrolls out of view.
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) { var v = e.target.querySelector('video'); if (v) v.pause(); } }); }, { root: car.querySelector('.car-track'), threshold: 0.5 });
+      Array.prototype.forEach.call(car.querySelectorAll('.car-slide'), function (s) { io.observe(s); });
+    }
+  })();
+</script>{% endif %}
