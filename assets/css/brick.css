@@ -958,6 +958,8 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .proj-split > .proj-media { grid-area: photos; position: sticky; top: 96px; }
   .proj-media > .photo-car { margin: 0; }
   .page-main .proj-text > .prose > :first-child { margin-top: 0; }
+  /* Rule: on project pages the tag row never runs wider than the text column below it (Sarah). */
+  .page-main:has(> .proj-split) > .stickers { max-width: calc((100% - 48px) / 2.15); }
 }
 /* Key numbers on a project page ("stats:" in _data/projects.yml), drawn as Lego bricks: colored brick, two studs on top,
    black outline and offset shadow like the home page brick stack. Colors cycle red, blue, green, yellow.
