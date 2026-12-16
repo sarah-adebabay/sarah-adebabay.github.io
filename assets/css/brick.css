@@ -1099,3 +1099,22 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
   .alt-tile-title { font-size: 1rem; }
   .alt-tile-meta { font-size: .88rem; }
 }
+
+/* Talk tile with a video ("video:" in a _talks file): the cover is a button with a play brick; the video opens in a pop-up
+   and only loads when clicked. */
+button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; border-bottom: 3px solid var(--line); cursor: pointer; font: inherit; }
+.video-play-brick { position: absolute; left: 50%; top: 50%; width: 72px; height: 50px; transform: translate(-50%, -50%);
+  background: #C91A09; border: 3px solid #05131D; border-radius: 6px; box-shadow: 5px 5px 0 #05131D; transition: transform .2s cubic-bezier(.3,1.6,.5,1); }
+.video-play-brick::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%);
+  border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent #fff; }
+.video-cover:hover .video-play-brick, .video-cover:focus-visible .video-play-brick { transform: translate(-50%, -50%) scale(1.08); }
+.alt-tile-meta a { color: inherit; }
+.video-dialog { width: min(560px, 92vw); padding: 0; border: 3px solid var(--line); border-radius: 10px; box-shadow: 8px 8px 0 var(--line); background: var(--surface); overflow: visible; }
+.video-dialog::backdrop { background: rgba(5, 19, 29, .7); }
+.video-dialog-frame iframe { display: block; width: 100%; height: min(80vh, 760px); border: 0; border-radius: 8px; }
+.video-dialog-close { position: absolute; top: -18px; right: -18px; width: 40px; height: 40px; border: 3px solid #05131D; border-radius: 50%;
+  background: #F2CD37; color: #05131D; font: 800 1.4rem/1 var(--display); cursor: pointer; box-shadow: 3px 3px 0 #05131D; z-index: 1; }
+@media print { .video-dialog, .video-play-brick { display: none; } }
+.alt-tile-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.alt-tile-btns .btn { font-size: .85rem; padding: 7px 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+@media print { .alt-tile-btns { display: none; } }
