@@ -200,15 +200,17 @@
       fit: contain
       caption: "Survey results from 101 students"
     - src: /images/projects/name-recognition-audit/02.jpg
-      alt: "Co-design session"
-      caption: "Co-design session"
-    - src: /images/projects/name-recognition-audit/03.jpg
-      alt: "Figure from the Names Matter report"
+      alt: "Bar chart, The Numbers by Region: share of students who said yes to having their name autocorrected or red-underlined, by the region their name comes from. Middle Eastern and North African and Sub-Saharan African names were at 100% on both, South Asian about 83% and 92%, South American about 69% and 77%, Western European about 54% and 46%."
       fit: contain
-      caption: "Report figure"
+      caption: "Results by region of name origin"
+    - src: /images/projects/name-recognition-audit/03.jpg
+      alt: "Bar chart, The Numbers by Religion: Quranic names were autocorrected and red-underlined for 100% of students, Biblical names about 45% and 54%, and names with neither origin about 80% and 82%."
+      fit: contain
+      caption: "Results by religious origin of name"
     - src: /images/projects/name-recognition-audit/04.jpg
-      alt: "Co-design session"
-      caption: "Co-design session"
+      alt: "The Names Data Collection survey form, explaining the audit of autocorrect technology and asking for consent to record information about each person's name."
+      fit: contain
+      caption: "The survey form"
   card_topics: 5 # show all tags on cards (fills the space), not just the first 4
   story: |
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
