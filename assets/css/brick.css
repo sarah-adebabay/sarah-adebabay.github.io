@@ -1057,7 +1057,7 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
   box-shadow: 0 10px 22px rgba(5,19,29,.22), 0 2px 4px rgba(5,19,29,.12); }
 .alt-flip-face img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
 .alt-flip-face.back { transform: rotateY(180deg); }
-.alt-flip-cap { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; padding: 14px 6px 18px; text-align: center; line-height: 1.45; }
+.alt-flip-cap { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; padding: 14px 6px 18px; text-align: center; text-wrap: balance; line-height: 1.45; }
 .alt-flip-cap b { display: block; font: 800 .8rem var(--display); text-transform: uppercase; letter-spacing: .08em; color: #C91A09; }
 .alt-flip-line { font-weight: 600; }
 .alt-flip-hint { background: #F2CD37; color: #05131D; font: 700 .85rem var(--display); padding: 4px 12px; border: 2px solid #05131D; border-radius: 999px; }
