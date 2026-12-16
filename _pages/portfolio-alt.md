@@ -42,11 +42,9 @@ jump_nav:
       <span class="alt-band" aria-hidden="true"></span>
       <h3>{{ g.name }}</h3>
       <p class="meta">{{ g.pi }}</p>
-      {% if g.draft %}<p class="alt-draft">Draft</p>{% endif %}
-      <p>{{ g.fit }}</p>
       <p class="alt-start">Most relevant work:</p>
       <ul class="alt-links">
-        {% for f in alt.featured %}{% if f.groups contains g.id %}{% assign item = site.data.projects | where: "slug", f.slug | first %}<li><a href="#work-{{ f.slug }}">{{ item.title }}</a></li>{% endif %}{% endfor %}
+        {% for slug in g.work %}{% assign item = site.data.projects | where: "slug", slug | first %}{% assign feat = alt.featured | where: "slug", slug | first %}<li><a href="{% if feat %}#work-{{ slug }}{% else %}{{ base_path }}/portfolio/{{ slug }}/{% endif %}">{{ item.title }}</a></li>{% endfor %}
       </ul>
     </article>
     {% endfor %}
