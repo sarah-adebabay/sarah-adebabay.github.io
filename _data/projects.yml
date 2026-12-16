@@ -187,8 +187,6 @@
   story_end: |
     Advisor: Professor Erin Murphy-Graham
 
-    <!-- TODO: link the findings report, slides, or photos, e.g. [Read the findings report](/files/data-science-day-report.pdf) -->
-
 - slug: aep-research
   title: "Equity-oriented pedagogy in CS classrooms"
   # No tab: not listed as a project. Its highlights feed the D4E Lab entry in the Research timeline.
