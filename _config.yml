@@ -9,7 +9,7 @@ site_theme               : "default" # the live site uses _layouts/brick-*.html 
 title                    : "Sarah Adebabay"
 title_separator          : "-"
 name                     : &name "Sarah Adebabay"
-description              : &description "Sarah Adebabay designs learning technologies that help K-12 students in under-resourced communities build epistemic agency in STEM."
+description              : &description "Sarah Adebabay, a software developer and UC Berkeley computer science graduate, is a researcher dedicated to equity-centered learning technology design and to studying how to empower learners with AI."
 url                      : https://sarah-adebabay.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sarah-adebabay/sarah-adebabay.github.io"
