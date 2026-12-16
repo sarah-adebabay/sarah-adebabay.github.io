@@ -36,21 +36,21 @@ about: |
 groups:
   - id: personal-robots
     name: "Personal Robots"
-    pi: "Cynthia Breazeal"
+    pi: "Dr. Cynthia Breazeal"
     color: yellow
     work: [data-science-day, fundamentals, penny, stem-edtech-hesitancy, keats-redesign]
     draft: true
     fit: "How children and teachers learn with, and about, AI. My K-12 data science and machine learning curriculum, classroom research on stereotype threat, and work on why teachers hesitate to adopt edtech all point here."
   - id: social-algorithms
     name: "Social Algorithms"
-    pi: "Karrie Karahalios"
+    pi: "Dr. Karrie Karahalios"
     color: red
     work: [name-recognition-audit, resume-to-profile, third-party-profile-integration, data-science-day]
     draft: true
     fit: "Auditing the algorithms that shape how people are seen. I have audited name recognition across five major products, and spent four years building AI features on a social platform used by millions."
   - id: cyborg-psychology
     name: "Cyborg Psychology"
-    pi: "Pat Pataranutaporn"
+    pi: "Dr. Pat Pataranutaporn"
     color: blue
     work: [resume-to-profile, penpal, name-recognition-audit, data-science-day]
     draft: true
