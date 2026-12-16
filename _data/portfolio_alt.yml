@@ -9,16 +9,16 @@ intro: "I'm a UC Berkeley Computer Science graduate (minor in Education) with fo
 
 # Your in-depth introduction under "About me", right below the hero. Markdown; leave a blank line between paragraphs.
 # Leave empty to show the placeholder box.
-# Fun fact Polaroid beside "About me" (hidden until these lines are uncommented).
+# Fun fact Polaroid beside "About me". Delete or comment out this block to hide it.
 # Front: a photo with a short caption; tapping or hovering flips it to the back photo and the fun fact.
-# Square photos crop best. Add the two images, fill in the text, then remove the # from each line below.
-# fun_fact:
-#   front: /images/alt/polaroid-front.jpg
-#   front_alt: "Describe the front photo"
-#   front_caption: "Short caption, e.g. school and class year"
-#   photo: /images/alt/polaroid-back.jpg
-#   alt: "Describe the back photo"
-#   text: "Your fun fact sentence."
+# Square photos crop best. Both images are placeholders for now: replace the two files and the text.
+fun_fact:
+  front: /images/alt/polaroid-front.jpg
+  front_alt: "Sarah Adebabay"
+  # front_caption: "Short caption under the front photo"
+  photo: /images/alt/polaroid-back.jpg
+  alt: "Placeholder for the fun-fact photo"
+  text: "Placeholder: your fun fact sentence goes here."
 
 about: |
   Hi, I’m Sarah Adebabay, a first-generation Ethiopian American from Los Angeles, California. I graduated from the University of California, Berkeley, in 2022. While I was there, I majored in computer science and minored in education, exploring their intersections with human-computer interaction, data science, learning design, and educational equity.
