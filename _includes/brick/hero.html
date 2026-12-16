@@ -30,7 +30,7 @@ include.thesis = intro text (default: thesis in _data/home.yml); include.contact
       {% if h.tagline %}<p class="tagline">{% for t in h.tagline %}<span>{{ t }}</span> {% endfor %}</p>{% endif %}
       {% endif %}
       <p class="thesis">{{ include.thesis | default: h.thesis }}</p>
-      <p class="role">{{ h.role }}</p>
+      {% if h.role and h.role != "" %}<p class="role">{{ h.role }}</p>{% endif %}
       <div class="actions">
         <a class="btn primary" href="{{ base_path }}/files/Sarah-Adebabay-CV.pdf">Download CV</a>
         {% if include.site_link %}<a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a>
