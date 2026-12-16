@@ -84,10 +84,10 @@ jump_nav:
   <div class="alt-tiles">
     {% assign talks = site.talks | sort: "order" %}
     {% assign tile_colors = "red,blue,green,yellow" | split: "," %}
-    {% for t in talks %}{% assign ci = forloop.index0 | modulo: 4 %}<div class="alt-tile static c-{{ tile_colors[ci] }}">
+    {% for t in talks %}{% assign ci = forloop.index0 | modulo: 4 %}{% if t.link %}<a class="alt-tile c-{{ tile_colors[ci] }}" href="{{ t.link }}" target="_blank" rel="noopener">{% else %}<div class="alt-tile static c-{{ tile_colors[ci] }}">{% endif %}
       {% assign t_photo = site.static_files | where: "path", t.photo | first %}<span class="alt-tile-cover{% unless t_photo %} empty{% endunless %}">{% if t_photo %}<img src="{{ base_path }}{{ t.photo }}" alt="{{ t.photo_alt | escape }}" loading="lazy">{% endif %}</span>
-      <span class="alt-tile-body"><span class="alt-tile-title">{{ t.title }}</span><span class="alt-tile-meta">{{ t.role }}, {{ t.when }}</span></span>
-    </div>
+      <span class="alt-tile-body"><span class="alt-tile-title">{{ t.title }}</span><span class="alt-tile-meta">{{ t.role }}, {{ t.when }}</span>{% if t.link %}<span class="alt-tile-meta">See the event <span aria-hidden="true">↗</span></span>{% endif %}</span>
+    {% if t.link %}</a>{% else %}</div>{% endif %}
     {% endfor %}
   </div>
 </section>
