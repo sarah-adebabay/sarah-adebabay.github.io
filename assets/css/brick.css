@@ -1067,3 +1067,11 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
 .alt-tile-meta { color: var(--muted); font-size: .95rem; }
 .alt-tile-cover.contain { background: #fff; }
 .alt-tile-cover.contain img { object-fit: contain; }
+/* Featured tiles: three columns on laptops and up, with smaller titles and shorter covers, so all tiles fit on one laptop screen. */
+@media (min-width: 1024px) {
+  .alt-tiles { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .alt-tile-cover { aspect-ratio: 2 / 1; }
+  .alt-tile-body { padding: 14px 16px 16px; gap: 4px; }
+  .alt-tile-title { font-size: 1rem; }
+  .alt-tile-meta { font-size: .88rem; }
+}
