@@ -214,6 +214,9 @@
   when: "June 2019 - August 2019"
   summary: "An Android app that helps young people set realistic savings goals, with a parent portal for approvals and allowances."
   topics: ["Financial Literacy", "Android Development", "Java", "Youth Learning"]
+  photos:
+    - src: /images/projects/penny/01.jpg
+      alt: "Placeholder: Penny team photo coming soon"
   story: |
     Penny is an Android app that teaches financial literacy by helping young people, from middle school through college, save toward real goals: a phone, a car, or college. Kids set goals, deposit money toward them, and earn badges for good money habits. Parents can monitor their child's progress and approve transactions.
 
