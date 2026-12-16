@@ -176,9 +176,10 @@
       alt: "FUNdamentals home page with cards for the alphabet, colors and numbers"
       caption: "Home page"
       fit: contain
-    - src: /images/projects/fundamentals/02.jpg
-      alt: "Alphabet page: a grid of illustrated letters A to Z with a Test Me button"
-      caption: "Alphabet page: click a letter to hear it"
+    - src: /images/projects/fundamentals/alphabet-poster.jpg
+      video: /images/projects/fundamentals/alphabet.mp4
+      alt: "Video: clicking letters on the alphabet page, each one playing its sound"
+      caption: "Alphabet page: click a letter to hear it (with sound)"
       fit: contain
     - src: /images/projects/fundamentals/03.jpg
       alt: "Alphabet Soup quiz with an audio player and four letter tiles to choose from"
@@ -205,6 +206,8 @@
     links:
       - label: "View the code"
         href: "https://github.com/sarah-adebabay/educationplatform"
+      - label: "Watch the demo"
+        href: "/images/projects/fundamentals/alphabet.mp4"
 
 - slug: penny
   title: "Penny: financial planning for kids"
@@ -214,6 +217,9 @@
   when: "June 2019 - August 2019"
   summary: "An Android app that helps young people set realistic savings goals, with a parent portal for approvals and allowances."
   topics: ["Financial Literacy", "Android Development", "Java", "Youth Learning"]
+  photos:
+    - src: /images/projects/penny/01.jpg
+      alt: "Placeholder: Penny team photo coming soon"
   story: |
     Penny is an Android app that teaches financial literacy by helping young people, from middle school through college, save toward real goals: a phone, a car, or college. Kids set goals, deposit money toward them, and earn badges for good money habits. Parents can monitor their child's progress and approve transactions.
 
