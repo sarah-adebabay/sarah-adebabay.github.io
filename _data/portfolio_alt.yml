@@ -31,23 +31,28 @@ about: |
 
 # The research groups you are applying to, in order of preference.
 # id is used in the project list below; color is the group's color on the page (keep neighbors different).
+# work: the "Most relevant work" links on the group's card, in order (slugs from _data/projects.yml).
+# fit: a short note on the group (not shown on the page for now).
 groups:
   - id: personal-robots
     name: "Personal Robots"
     pi: "Cynthia Breazeal"
     color: yellow
+    work: [data-science-day, fundamentals, penny, stem-edtech-hesitancy, keats-redesign]
     draft: true
     fit: "How children and teachers learn with, and about, AI. My K-12 data science and machine learning curriculum, classroom research on stereotype threat, and work on why teachers hesitate to adopt edtech all point here."
   - id: social-algorithms
     name: "Social Algorithms"
     pi: "Karrie Karahalios"
     color: red
+    work: [name-recognition-audit, resume-to-profile, third-party-profile-integration, data-science-day]
     draft: true
     fit: "Auditing the algorithms that shape how people are seen. I have audited name recognition across five major products, and spent four years building AI features on a social platform used by millions."
   - id: cyborg-psychology
     name: "Cyborg Psychology"
     pi: "Pat Pataranutaporn"
     color: blue
+    work: [resume-to-profile, penpal, name-recognition-audit, data-science-day]
     draft: true
     fit: "What happens to people when AI speaks for them or helps them connect. At LinkedIn I shipped an LLM feature that writes part of a member's professional identity, and I designed an app for AI-mediated friendships across languages."
 
