@@ -1125,3 +1125,8 @@ button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; 
 
 /* Alt portfolio page: CV + main site buttons at the end of Background. */
 .alt-end-btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+/* CV project tiles: the title is the link; topic tags sit at the bottom of the card. */
+a.alt-tile-title { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a.alt-tile-title:hover { color: var(--b, #0055BF); }
+.alt-tile:has(.alt-tile-tags) .alt-tile-body { flex: 1; }
+.alt-tile-tags { margin-top: auto; padding-top: 12px; }
