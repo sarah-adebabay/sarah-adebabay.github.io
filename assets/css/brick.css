@@ -1063,11 +1063,17 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
 .alt-flip-cap { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; padding: 14px 6px 18px; text-align: center; text-wrap: balance; line-height: 1.45; }
 .alt-flip-cap b { display: block; font: 800 .8rem var(--display); text-transform: uppercase; letter-spacing: .08em; color: #C91A09; }
 .alt-flip-line { font-weight: 600; }
-/* Hand-lettered prompt above the Polaroid, arrow curving down onto it (same style as the hero's "tap me!") */
+/* Hand-lettered prompt at the Polaroid's top-right corner, arrow curving down-left onto it
+   (same style as the hero's "tap me!"). Beside the card on laptops, above its right corner on smaller screens. */
 .alt-flip { display: flex; flex-direction: column; }
-.alt-flip-hint { align-self: flex-start; position: relative; margin: 0 0 36px 4px; font: 700 1.4rem var(--hand); color: var(--ink); transform: rotate(-3deg); }
-.alt-flip-hint svg { position: absolute; left: calc(100% + 2px); top: 40%; pointer-events: none; }
-/* Say "Hover" on devices with a mouse, "Tap" on touch screens. */
+.alt-flip-hint { align-self: flex-end; position: relative; z-index: 2; margin: 0 4px 40px 0; font: 700 1.4rem/1.05 var(--hand); color: var(--ink); transform: rotate(-4deg); text-align: left; }
+.alt-flip-hint svg { position: absolute; left: -6px; top: 100%; transform: rotate(-55deg); pointer-events: none; }
+@media (min-width: 1024px) {
+  .alt-flip { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; max-width: 430px; column-gap: 6px; }
+  .alt-flip-card { grid-column: 1; grid-row: 1; }
+  .alt-flip-hint { grid-column: 2; grid-row: 1; align-self: start; margin: 46px 0 0 22px; }
+  .alt-flip-hint svg { left: -36px; top: auto; bottom: 62%; transform: scaleY(-1); }
+}
 .alt-flip-hint .on-hover { display: none; }
 @media (hover: hover) and (pointer: fine) { .alt-flip-hint .on-hover { display: inline; } .alt-flip-hint .on-touch { display: none; } }
 .alt-flip-card[aria-pressed="true"] .front { transform: rotateY(-180deg); }
