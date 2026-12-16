@@ -1049,7 +1049,7 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
 /* Alt portfolio page: Polaroid beside the About text (fun_fact in _data/portfolio_alt.yml).
    Hover (mouse) or tap flips it from the front photo to the back photo and fun fact. */
 .alt-about-row { display: grid; gap: 36px; }
-@media (min-width: 1024px) { .alt-about-row { grid-template-columns: minmax(0, var(--reading)) minmax(260px, 1fr); gap: 56px; align-items: start; } }
+@media (min-width: 1024px) { .alt-about-row { grid-template-columns: minmax(0, var(--reading)) minmax(260px, 1fr); gap: 56px; align-items: center; } }
 .alt-flip { justify-self: center; width: 100%; max-width: 340px; }
 .alt-flip-card { all: unset; cursor: pointer; display: grid; width: 100%; perspective: 1200px; transform: rotate(2.5deg); }
 .alt-flip-face { grid-area: 1 / 1; display: flex; flex-direction: column; backface-visibility: hidden; transition: transform .6s ease;
