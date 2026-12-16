@@ -78,43 +78,8 @@ jump_nav:
 
 <section class="record" id="talks">
   <h2>Talks</h2>
-  <div class="alt-tiles">
-    {% assign talks = site.talks | sort: "order" %}
-    {% assign tile_colors = "red,blue,green,yellow" | split: "," %}
-    {% for t in talks %}{% assign ci = forloop.index0 | modulo: 4 %}{% assign t_photo = site.static_files | where: "path", t.photo | first %}
-    {% capture t_cover %}{% if t_photo %}<img src="{{ base_path }}{{ t.photo }}" alt="{{ t.photo_alt | escape }}" loading="lazy">{% endif %}{% endcapture %}
-    <div class="alt-tile static c-{{ tile_colors[ci] }}">
-      {% if t.video %}<button type="button" class="alt-tile-cover video-cover{% unless t_photo %} empty{% endunless %}" data-video="{{ t.video }}" aria-label="Play the video: {{ t.title | escape }}, {{ t.when }}">{{ t_cover }}<span class="video-play-brick" aria-hidden="true"></span></button>
-      {% else %}<span class="alt-tile-cover{% unless t_photo %} empty{% endunless %}">{{ t_cover }}</span>{% endif %}
-      <span class="alt-tile-body"><span class="alt-tile-title">{{ t.title }}</span><span class="alt-tile-meta">{{ t.role }}, {{ t.when }}</span>
-        {% if t.video or t.link %}<span class="alt-tile-btns">{% if t.video %}<button type="button" class="btn primary video-cover" data-video="{{ t.video }}">Watch the video <span aria-hidden="true">▶</span></button>{% endif %}{% if t.link %}<a class="btn{% unless t.video %} primary{% endunless %}" href="{{ t.link }}" target="_blank" rel="noopener">{{ t.link_label | default: "See the event" }} <span aria-hidden="true">↗</span></a>{% endif %}</span>{% endif %}
-      </span>
-    </div>
-    {% endfor %}
-  </div>
+  {% include brick/talk-tiles.html %}
 </section>
-<dialog class="video-dialog" aria-label="Video">
-  <button type="button" class="video-dialog-close" aria-label="Close the video">×</button>
-  <div class="video-dialog-frame"></div>
-</dialog>
-<script>
-  (function () {
-    var dlg = document.querySelector('.video-dialog'); if (!dlg) return;
-    var box = dlg.querySelector('.video-dialog-frame');
-    document.querySelectorAll('.video-cover').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var f = document.createElement('iframe');
-        f.src = btn.getAttribute('data-video'); f.title = btn.getAttribute('aria-label');
-        f.allow = 'autoplay; encrypted-media; fullscreen'; f.setAttribute('allowfullscreen', '');
-        box.replaceChildren(f); dlg.showModal();
-      });
-    });
-    function shut() { dlg.close(); }
-    dlg.querySelector('.video-dialog-close').addEventListener('click', shut);
-    dlg.addEventListener('click', function (e) { if (e.target === dlg) shut(); });
-    dlg.addEventListener('close', function () { box.replaceChildren(); });
-  })();
-</script>
 
 <section class="record" id="background">
   <h2>Background</h2>
