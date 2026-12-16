@@ -171,6 +171,11 @@
   summary: "A web app that teaches early learners the alphabet, colors, and numbers through interactive pages, games, and quizzes."
   topics: ["Early Childhood Education", "Web Development", "JavaScript", "Google App Engine"]
   cover: /images/projects/fundamentals/cover.jpg
+  video:
+    src: /images/projects/fundamentals/alphabet.mp4
+    poster: /images/projects/fundamentals/alphabet-poster.jpg
+    ratio: "16 / 10"
+    title: "Alphabet page demo, with sound"
   photos:
     - src: /images/projects/fundamentals/01.jpg
       alt: "FUNdamentals home page with cards for the alphabet, colors and numbers"
