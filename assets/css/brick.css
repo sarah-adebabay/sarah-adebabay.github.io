@@ -1023,3 +1023,28 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
 
 /* Alt portfolio page About text keeps a comfortable reading width. */
 .alt-about { max-width: var(--reading); }
+
+/* Alt portfolio page: Polaroid beside the About text (fun_fact in _data/portfolio_alt.yml).
+   Hover (mouse) or tap flips it from the front photo to the back photo and fun fact. */
+.alt-about-row { display: grid; gap: 36px; }
+@media (min-width: 1024px) { .alt-about-row { grid-template-columns: minmax(0, var(--reading)) minmax(260px, 1fr); gap: 56px; align-items: start; } }
+.alt-flip { justify-self: center; width: 100%; max-width: 340px; }
+.alt-flip-card { all: unset; cursor: pointer; display: grid; width: 100%; perspective: 1200px; transform: rotate(2.5deg); }
+.alt-flip-face { grid-area: 1 / 1; display: flex; flex-direction: column; backface-visibility: hidden; transition: transform .6s ease;
+  background: #fbf9f3; color: #05131D; padding: 14px 14px 0; border: 1px solid #d9d4c7; border-radius: 2px;
+  box-shadow: 0 10px 22px rgba(5,19,29,.22), 0 2px 4px rgba(5,19,29,.12); }
+.alt-flip-face img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.alt-flip-face.back { transform: rotateY(180deg); }
+.alt-flip-cap { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; padding: 14px 6px 18px; text-align: center; line-height: 1.45; }
+.alt-flip-cap b { display: block; font: 800 .8rem var(--display); text-transform: uppercase; letter-spacing: .08em; color: #C91A09; }
+.alt-flip-line { font-weight: 600; }
+.alt-flip-hint { background: #F2CD37; color: #05131D; font: 700 .85rem var(--display); padding: 4px 12px; border: 2px solid #05131D; border-radius: 999px; }
+.alt-flip-card[aria-pressed="true"] .front { transform: rotateY(-180deg); }
+.alt-flip-card[aria-pressed="true"] .back { transform: rotateY(0deg); }
+@media (hover: hover) {
+  .alt-flip-card:hover .front { transform: rotateY(-180deg); }
+  .alt-flip-card:hover .back { transform: rotateY(0deg); }
+}
+.alt-flip-card:focus-visible .alt-flip-face { outline: 3px solid #0055BF; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .alt-flip-face { transition: none; } }
+@media print { .alt-flip { display: none; } }

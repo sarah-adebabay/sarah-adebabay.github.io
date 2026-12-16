@@ -30,7 +30,15 @@ jump_nav:
 
 <section class="record" id="about">
   <h2>About me</h2>
-  {% if alt.about and alt.about != "" %}<div class="alt-about">{{ alt.about | markdownify }}</div>
+  {% assign ff = alt.fun_fact %}
+  {% if alt.about and alt.about != "" %}{% if ff %}<div class="alt-about-row">{% endif %}<div class="alt-about">{{ alt.about | markdownify }}</div>
+  {% if ff %}<aside class="alt-flip">
+    <button type="button" class="alt-flip-card" aria-pressed="false" aria-label="Flip the photo for a fun fact">
+      <span class="alt-flip-face front"><img src="{{ base_path }}{{ ff.front }}" alt="{{ ff.front_alt | escape }}"><span class="alt-flip-cap">{% if ff.front_caption %}<span class="alt-flip-line">{{ ff.front_caption }}</span>{% endif %}<span class="alt-flip-hint">Tap for a fun fact ↻</span></span></span>
+      <span class="alt-flip-face back"><img src="{{ base_path }}{{ ff.photo }}" alt="{{ ff.alt | escape }}"><span class="alt-flip-cap"><b>Fun fact</b>{{ ff.text }}</span></span>
+    </button>
+    <script>document.currentScript.previousElementSibling.addEventListener('click', function () { this.setAttribute('aria-pressed', this.getAttribute('aria-pressed') !== 'true'); });</script>
+  </aside></div>{% endif %}
   {% else %}<div class="alt-todo"><h3>Your in-depth introduction goes here</h3><p>Sarah to write: a few paragraphs on your background and what draws you to this work. Set <code>about</code> in <code>_data/portfolio_alt.yml</code> (blank lines start new paragraphs) and this box is replaced.</p></div>{% endif %}
 </section>
 
