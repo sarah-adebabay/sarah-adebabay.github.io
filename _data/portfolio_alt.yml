@@ -91,7 +91,6 @@ featured:
     read: "A design prototype, not a shipped product."
   - slug: camp-figma
   - slug: fundamentals
-    cover: /images/projects/fundamentals/title.jpg
   - slug: penny
     cover: /images/projects/penny/title.jpg
 
