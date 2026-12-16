@@ -81,11 +81,15 @@ jump_nav:
 
 <section class="record" id="talks">
   <h2>Talks</h2>
-  <ul class="plain">
+  <div class="alt-tiles">
     {% assign talks = site.talks | sort: "order" %}
-    {% for t in talks %}<li><strong>{{ t.title }}</strong><small>{{ t.role }}, {{ t.when }}{% assign ex = t.excerpt | strip_html | strip %}{% if ex != "" %}. {{ ex }}{% endif %}</small></li>
+    {% assign tile_colors = "red,blue,green,yellow" | split: "," %}
+    {% for t in talks %}{% assign ci = forloop.index0 | modulo: 4 %}<div class="alt-tile static c-{{ tile_colors[ci] }}">
+      <span class="alt-tile-cover{% unless t.photo %} empty{% endunless %}">{% if t.photo %}<img src="{{ base_path }}{{ t.photo }}" alt="{{ t.photo_alt | escape }}" loading="lazy">{% endif %}</span>
+      <span class="alt-tile-body"><span class="alt-tile-title">{{ t.title }}</span><span class="alt-tile-meta">{{ t.role }}, {{ t.when }}</span></span>
+    </div>
     {% endfor %}
-  </ul>
+  </div>
 </section>
 
 <section class="record" id="background">
