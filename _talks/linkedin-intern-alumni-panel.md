@@ -1,5 +1,5 @@
 ---
-title: "Summer Intern Alumni Panel"
+title: "Summer Intern Alumni"
 top: true
 collection: talks
 order: 1
