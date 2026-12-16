@@ -1115,6 +1115,8 @@ button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; 
 .video-dialog-close { position: absolute; top: -18px; right: -18px; width: 40px; height: 40px; border: 3px solid #05131D; border-radius: 50%;
   background: #F2CD37; color: #05131D; font: 800 1.4rem/1 var(--display); cursor: pointer; box-shadow: 3px 3px 0 #05131D; z-index: 1; }
 @media print { .video-dialog, .video-play-brick { display: none; } }
-.alt-tile-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+/* Buttons sit at the bottom of every talk tile so they line up across a row (Sarah). */
+.alt-tile:has(.alt-tile-btns) .alt-tile-body { flex: 1; }
+.alt-tile-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px; }
 .alt-tile-btns .btn { font-size: .85rem; padding: 7px 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
 @media print { .alt-tile-btns { display: none; } }
