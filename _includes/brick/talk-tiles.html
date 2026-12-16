@@ -7,7 +7,7 @@
     <div class="alt-tile static c-{{ tile_colors[ci] }}">
       {% if t.video %}<button type="button" class="alt-tile-cover video-cover{% unless t_photo %} empty{% endunless %}" data-video="{{ t.video }}" aria-label="Play the video: {{ t.title | escape }}, {{ t.when }}">{{ t_cover }}<span class="video-play-brick" aria-hidden="true"></span></button>
       {% else %}<span class="alt-tile-cover{% unless t_photo %} empty{% endunless %}">{{ t_cover }}</span>{% endif %}
-      <span class="alt-tile-body"><span class="alt-tile-title">{{ t.title }}</span><span class="alt-tile-meta">{{ t.role }}, {{ t.when }}</span>
+      <span class="alt-tile-body"><span class="alt-tile-title">{{ t.title }}</span><span class="alt-tile-meta">{{ t.role }}</span><span class="alt-tile-meta">{{ t.when }}</span>
         {% if t.video or t.link %}<span class="alt-tile-btns">{% if t.video %}<button type="button" class="btn primary video-cover" data-video="{{ t.video }}">Watch the video <span aria-hidden="true">▶</span></button>{% endif %}{% if t.link %}<a class="btn{% unless t.video %} primary{% endunless %}" href="{{ t.link }}" target="_blank" rel="noopener">{{ t.link_label | default: "See the event" }} <span aria-hidden="true">↗</span></a>{% endif %}</span>{% endif %}
       </span>
     </div>
