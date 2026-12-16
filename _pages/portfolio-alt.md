@@ -74,9 +74,6 @@ jump_nav:
 <section class="record" id="leadership">
   <h2>Community Engagement</h2>
   {% include brick/timeline.html items=site.data.leadership.leadership full=true %}
-  <ul class="plain two-col alt-more">
-    {% for r in site.data.leadership.other %}{% for key in alt.leadership.other %}{% if r.title contains key %}<li><strong>{{ r.title }}</strong>{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}</li>{% endif %}{% endfor %}{% endfor %}
-  </ul>
 </section>
 
 <section class="record" id="talks">
@@ -125,16 +122,18 @@ jump_nav:
   <ul class="plain">
     {% for e in site.data.home.education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% include brick/scholarship.html s=e.scholarship %}</li>
     {% endfor %}
+    {% for e in alt.extra_education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% if e.detail %}<p class="li-about">{{ e.detail }}</p>{% endif %}</li>
+    {% endfor %}
   </ul>
   <h3 class="sub">Research experience</h3>
   {% include brick/timeline.html items=site.data.research.experience full=true %}
   <h3 class="sub">Research programs</h3>
   {% include brick/timeline.html items=site.data.research.programs full=true %}
-  <h3 class="sub">Programs and work</h3>
+  <h3 class="sub">Experiences</h3>
   <ul class="plain">
     {% assign j = site.data.experience | first %}<li><strong>{{ j.title }}</strong><small>{{ j.org }}, {{ j.when }}</small></li>
     {% for b in alt.background %}<li><strong>{{ b.title }}</strong><small>{{ b.org }}{% if b.when != "" %}, {{ b.when }}{% endif %}</small>{% if b.detail %}<p class="li-about">{{ b.detail }}</p>{% endif %}</li>
     {% endfor %}
   </ul>
-  <p class="sub-more"><a href="{{ base_path }}/cv/">See the full CV</a></p>
+  <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
 </section>

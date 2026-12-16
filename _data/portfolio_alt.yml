@@ -90,11 +90,14 @@ featured:
     why: "A high-fidelity prototype of an app that helps young adults make friends across the world, with AI real-time translation removing the language barrier. It asks what a genuine connection feels like when AI sits in the middle of it."
     read: "A design prototype, not a shipped product."
 
-# Extra lines under Background > Programs and work, after LinkedIn and the research programs (newest first). when and detail are optional.
-background:
-  - title: "MIT Online Science, Technology, and Engineering Community (MOSTEC)"
-    org: "MIT Office of Engineering Outreach Programs, high school student"
-    when: "Summer 2016"
+# Extra lines under Background > Experiences, after the latest job (newest first). when and detail are optional.
+background: []
+
+# Extra cards under Background > Education, after the schools from _data/home.yml. detail is optional.
+extra_education:
+  - school: "MIT Online Science, Technology, and Engineering Community (MOSTEC)"
+    degree: "MIT Office of Engineering Outreach Programs, high school student"
+    dates: "Summer 2016"
     detail: "Tracks: Combinatorics and Science Writing"
 
 # Extra sections. groups puts that group's chip above the section.
