@@ -91,7 +91,9 @@ featured:
     read: "A design prototype, not a shipped product."
   - slug: camp-figma
   - slug: fundamentals
+    cover: /images/projects/fundamentals/title.jpg
   - slug: penny
+    cover: /images/projects/penny/title.jpg
 
 # Extra lines under Background > Experiences, after the latest job (newest first). when and detail are optional.
 background: []
