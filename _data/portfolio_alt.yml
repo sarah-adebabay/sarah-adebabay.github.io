@@ -117,7 +117,7 @@ background: []
 # Extra cards under Background > Education, after the schools from _data/home.yml. detail is optional.
 extra_education:
   - school: "MIT Online Science, Technology, and Engineering Community (MOSTEC)"
-    degree: "MIT Office of Engineering Outreach Programs, high school student"
+    degree: "Selected as one of 115 students nationwide for the MIT Office of Engineering Outreach Program (OEOP)'s online STEM community"
     dates: "Summer 2016"
     detail: "Tracks: Combinatorics and Science Writing"
 
