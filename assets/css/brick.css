@@ -1131,3 +1131,4 @@ a.alt-tile-title:hover { color: #0055BF; }
 
 /* Alt portfolio page: CV + main site buttons at the end of Background. */
 .alt-end-btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.alt-tile-date { font-style: italic; }
