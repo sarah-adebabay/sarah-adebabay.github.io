@@ -5,4 +5,6 @@ order: 6
 color: green
 role: "UC Berkeley Black Recruitment and Retention Center"
 when: "February 2021"
+photo: /images/talks/academics-panel.jpg
+photo_alt: "Event flyer for the Academics at Berkeley Panel, a panel of current students from a variety of colleges and majors"
 ---
