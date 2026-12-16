@@ -145,6 +145,22 @@
   highlights:
     - "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with 260 attendees from 8+ countries, growing Virtual Campus by 20% to 1,195 members"
     - "Co-led hackathon partnerships; compiled a CRM of 100 North American hackathons and created principles, strategy, and budget allocation for the upcoming cycle"
+  cover: /images/projects/camp-figma/cover.jpg
+  photos:
+    - src: /images/projects/camp-figma/01.jpg
+      alt: "Camp Figma banner: colorful design shapes above the words Camp Figma, Let's create together, Figma's Design Jam"
+      caption: "Camp Figma, Figma's design jam"
+      fit: contain
+    - src: /images/projects/camp-figma/02.jpg
+      alt: "Four Camp Figma badges in blue, orange, green and purple with mountains, a pen tool and the dates Aug 22 - 23"
+      caption: "Camp Figma badges"
+      fit: contain
+  resources:
+    links:
+      - label: "Read the fellowship announcement"
+        href: "https://www.figma.com/blog/figmas-inaugural-student-fellowship/"
+      - label: "Read a camper's recap"
+        href: "https://medium.com/@figmadventure/figmadventure-places-first-at-camp-figma-2020-e26ee412b7ed"
 
 - slug: fundamentals
   title: "FUNdamentals"
