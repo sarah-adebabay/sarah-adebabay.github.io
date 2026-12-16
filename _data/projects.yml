@@ -61,6 +61,10 @@
     I was one of 30 undergraduate students selected nationwide for UC Berkeley's Educational Data Science and Learning Engineering Fellowship program, hosted by the Computational Approaches to Human Learning Lab and Schmidt Futures. I participated in virtual cohort sessions on equitable AI, NLP and cognitive learning sciences, HCI, and intelligent tutoring systems.
 
     For the final capstone project, in a team of three, I pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures. We built a market strategy and competitive analysis, drawing on user interviews with K-12 teachers and administrators to address their hesitancy toward STEM edtech.
+  cover: /images/projects/stem-edtech-hesitancy/cover.jpg
+  photos:
+    - src: /images/projects/stem-edtech-hesitancy/01.jpg
+      alt: "Title slide of the YedTech pitch deck: the YedTech wordmark above the fellowship and design project name"
   page_highlights: false
   highlights:
     - "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, on a team of three"
@@ -84,6 +88,7 @@
       label: "raised in grants"
   topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
   card_topics: 6 # show all tags on cards (fills the space), not just the first 4
+  cover: /images/projects/data-science-day/cover.jpg
   photos:
     - src: /images/projects/data-science-day/01.jpg
       alt: "Placeholder photo 1"
@@ -263,7 +268,7 @@
   color: blue
   role: "App design, high-fidelity prototype"
   summary: "A high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers."
-  topics: ["Product design", "Prototyping", "AI translation"]
+  topics: ["HCI", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
   story: |
     - Created a high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers
   cover: /images/projects/penpal/cover.jpg
