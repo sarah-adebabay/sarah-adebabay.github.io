@@ -169,7 +169,7 @@
   role: "Google Software Product Sprint (SPS), team project"
   when: "Summer 2020"
   summary: "A web app that teaches early learners the alphabet, colors, and numbers through interactive pages, games, and quizzes."
-  topics: ["Web app", "Early learning"]
+  topics: ["Early Childhood Education", "Web Development", "JavaScript", "Google App Engine"]
   story: |
     During Google's Software Product Sprint, my team built FUNdamentals, a web app that teaches early education concepts. Learners explore the alphabet, colors, and numbers, then practice with games and quizzes.
 
@@ -179,8 +179,10 @@
     - Sounds that play each letter aloud when a learner clicks it
 
     **Built with** HTML, CSS, and JavaScript, deployed on Google App Engine.
-
-    [View the code on GitHub](https://github.com/sarah-adebabay/educationplatform)
+  resources:
+    links:
+      - label: "View the code"
+        href: "https://github.com/sarah-adebabay/educationplatform"
 
 - slug: penny
   title: "Penny: financial planning for kids"
@@ -189,7 +191,7 @@
   role: "Facebook University (FBU) Software Engineering Intern, team project"
   when: "June 2019 - August 2019"
   summary: "An Android app that helps young people set realistic savings goals, with a parent portal for approvals and allowances."
-  topics: ["Android", "Financial literacy", "Youth learning"]
+  topics: ["Financial Literacy", "Android Development", "Java", "Youth Learning"]
   story: |
     Penny is an Android app that teaches financial literacy by helping young people, from middle school through college, save toward real goals: a phone, a car, or college. Kids set goals, deposit money toward them, and earn badges for good money habits. Parents can monitor their child's progress and approve transactions.
 
@@ -201,8 +203,10 @@
     - A cleaner layout for the goal detail page
 
     **Built with** Java, Android, Parse, and Firebase Cloud Messaging.
-
-    [View the code on GitHub](https://github.com/ejsfbu/penny)
+  resources:
+    links:
+      - label: "View the code"
+        href: "https://github.com/ejsfbu/penny"
 
 - slug: name-recognition-audit
   title: "Names Matter: An Audit of Name Recognition Technology"
