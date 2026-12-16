@@ -47,6 +47,49 @@
 
     Because the integration brought new partner data onto member profiles, I also built a data takeout service for that third-party data, handled PII and sensitive data, and kept GDPR and data compliance standards current.
 
+- slug: keats-redesign
+  title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
+  tab: research
+  carousel: 2
+  color: green
+  role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
+  when: "September 2021 - December 2021"
+  summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
+  topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
+  photos:
+    - src: /images/projects/keats-redesign/01.jpg
+      alt: "Prototype screen: My Courses page listing modules with progress bars, a timetable panel and an approaching deadlines panel"
+      caption: "My Courses screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/02.jpg
+      alt: "Prototype screen: Human Computer Interaction course page with week-by-week sections and checkable lecture materials"
+      caption: "Course Page screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/03.jpg
+      alt: "Prototype screen: Assignments page listing coursework with due dates, completion checkboxes, feedback buttons and filter tags"
+      caption: "Assignments screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/04.jpg
+      alt: "Prototype screen: monthly calendar for February 2021 with color-coded events and filter tags"
+      caption: "Calendar screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/05.jpg
+      alt: "Prototype screen: Forums page with a card for each module showing lecturers, discussions, users and last activity"
+      caption: "Forums screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/06.jpg
+      alt: "Prototype screen: Human Computer Interaction forum with student questions, tags, likes, replies and a filter tags panel"
+      caption: "Module Forum screen"
+      fit: contain
+    - src: /images/projects/keats-redesign/07.jpg
+      alt: "Prototype screen: lecturer profile page with photo, role, send message and send email buttons, about section and publications"
+      caption: "Staff Profile screen"
+      fit: contain
+  story: |
+    - Conducted student interviews, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study
+
+    [Read the report](https://drive.google.com/file/d/1mdh3AiwFK1PgOrATRRN27RW4j14KuZ0U/view)
+
 - slug: stem-edtech-hesitancy
   title: "YedTech: STEM EdTech Hesitancy in K-12 Schools"
   tab: research
@@ -69,6 +112,39 @@
   highlights:
     - "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, on a team of three"
     - "Built market strategy and competitive analysis drawing on user interviews with K-12 teachers and administrators on STEM edtech hesitancy"
+
+- slug: name-recognition-audit
+  title: "Names Matter: An Audit of Name Recognition Technology"
+  tab: research
+  top: true
+  carousel: 3
+  color: black
+  role: "UC Berkeley CS 194-100, group project"
+  when: "January 2021 - May 2021"
+  summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
+  topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
+  resources:
+    report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
+  photos:
+    - src: /images/projects/name-recognition-audit/01.jpg
+      alt: "Survey results from 101 students: 85% have had their name incorrectly autocorrected or red-underlined, and 75% have experienced both. Pie charts: 79.2% said yes to name autocorrected, 81.2% said yes to a red underline under their name."
+      fit: contain
+      caption: "Survey results from 101 students"
+    - src: /images/projects/name-recognition-audit/02.jpg
+      alt: "Bar chart, The Numbers by Region: share of students who said yes to having their name autocorrected or red-underlined, by the region their name comes from. Middle Eastern and North African and Sub-Saharan African names were at 100% on both, South Asian about 83% and 92%, South American about 69% and 77%, Western European about 54% and 46%."
+      fit: contain
+      caption: "Results by region of name origin"
+    - src: /images/projects/name-recognition-audit/03.jpg
+      alt: "Bar chart, The Numbers by Religion: Quranic names were autocorrected and red-underlined for 100% of students, Biblical names about 45% and 54%, and names with neither origin about 80% and 82%."
+      fit: contain
+      caption: "Results by religious origin of name"
+    - src: /images/projects/name-recognition-audit/04.jpg
+      alt: "The Names Data Collection survey form, explaining the audit of autocorrect technology and asking for consent to record information about each person's name."
+      fit: contain
+      caption: "The survey form"
+  card_topics: 5 # show all tags on cards (fills the space), not just the first 4
+  story: |
+    - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
 
 - slug: data-science-day
   title: "Data Science Day"
@@ -235,82 +311,6 @@
     links:
       - label: "View the code"
         href: "https://github.com/ejsfbu/penny"
-
-- slug: name-recognition-audit
-  title: "Names Matter: An Audit of Name Recognition Technology"
-  tab: research
-  top: true
-  carousel: 3
-  color: black
-  role: "UC Berkeley CS 194-100, group project"
-  when: "January 2021 - May 2021"
-  summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
-  topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
-  resources:
-    report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
-  photos:
-    - src: /images/projects/name-recognition-audit/01.jpg
-      alt: "Survey results from 101 students: 85% have had their name incorrectly autocorrected or red-underlined, and 75% have experienced both. Pie charts: 79.2% said yes to name autocorrected, 81.2% said yes to a red underline under their name."
-      fit: contain
-      caption: "Survey results from 101 students"
-    - src: /images/projects/name-recognition-audit/02.jpg
-      alt: "Bar chart, The Numbers by Region: share of students who said yes to having their name autocorrected or red-underlined, by the region their name comes from. Middle Eastern and North African and Sub-Saharan African names were at 100% on both, South Asian about 83% and 92%, South American about 69% and 77%, Western European about 54% and 46%."
-      fit: contain
-      caption: "Results by region of name origin"
-    - src: /images/projects/name-recognition-audit/03.jpg
-      alt: "Bar chart, The Numbers by Religion: Quranic names were autocorrected and red-underlined for 100% of students, Biblical names about 45% and 54%, and names with neither origin about 80% and 82%."
-      fit: contain
-      caption: "Results by religious origin of name"
-    - src: /images/projects/name-recognition-audit/04.jpg
-      alt: "The Names Data Collection survey form, explaining the audit of autocorrect technology and asking for consent to record information about each person's name."
-      fit: contain
-      caption: "The survey form"
-  card_topics: 5 # show all tags on cards (fills the space), not just the first 4
-  story: |
-    - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
-
-- slug: keats-redesign
-  title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
-  tab: research
-  carousel: 2
-  color: green
-  role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
-  when: "September 2021 - December 2021"
-  summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
-  topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
-  photos:
-    - src: /images/projects/keats-redesign/01.jpg
-      alt: "Prototype screen: My Courses page listing modules with progress bars, a timetable panel and an approaching deadlines panel"
-      caption: "My Courses screen"
-      fit: contain
-    - src: /images/projects/keats-redesign/02.jpg
-      alt: "Prototype screen: Human Computer Interaction course page with week-by-week sections and checkable lecture materials"
-      caption: "Course Page screen"
-      fit: contain
-    - src: /images/projects/keats-redesign/03.jpg
-      alt: "Prototype screen: Assignments page listing coursework with due dates, completion checkboxes, feedback buttons and filter tags"
-      caption: "Assignments screen"
-      fit: contain
-    - src: /images/projects/keats-redesign/04.jpg
-      alt: "Prototype screen: monthly calendar for February 2021 with color-coded events and filter tags"
-      caption: "Calendar screen"
-      fit: contain
-    - src: /images/projects/keats-redesign/05.jpg
-      alt: "Prototype screen: Forums page with a card for each module showing lecturers, discussions, users and last activity"
-      caption: "Forums screen"
-      fit: contain
-    - src: /images/projects/keats-redesign/06.jpg
-      alt: "Prototype screen: Human Computer Interaction forum with student questions, tags, likes, replies and a filter tags panel"
-      caption: "Module Forum screen"
-      fit: contain
-    - src: /images/projects/keats-redesign/07.jpg
-      alt: "Prototype screen: lecturer profile page with photo, role, send message and send email buttons, about section and publications"
-      caption: "Staff Profile screen"
-      fit: contain
-  story: |
-    - Conducted student interviews, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study
-
-    [Read the report](https://drive.google.com/file/d/1mdh3AiwFK1PgOrATRRN27RW4j14KuZ0U/view)
 
 - slug: penpal
   title: "Penpal"
