@@ -17,7 +17,7 @@ jump_nav:
   - { id: about, label: "About" }
   - { id: groups, label: "Groups" }
   - { id: featured, label: "Featured work" }
-  - { id: leadership, label: "Leadership" }
+  - { id: leadership, label: "Community" }
   - { id: talks, label: "Talks" }
   - { id: background, label: "Background" }
 ---
@@ -72,7 +72,7 @@ jump_nav:
 </section>
 
 <section class="record" id="leadership">
-  <h2>Community leadership</h2>
+  <h2>Community Engagement</h2>
   {% include brick/timeline.html items=site.data.leadership.leadership full=true %}
   <ul class="plain two-col alt-more">
     {% for r in site.data.leadership.other %}{% for key in alt.leadership.other %}{% if r.title contains key %}<li><strong>{{ r.title }}</strong>{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}</li>{% endif %}{% endfor %}{% endfor %}
