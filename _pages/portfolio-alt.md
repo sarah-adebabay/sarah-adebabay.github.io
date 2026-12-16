@@ -49,7 +49,7 @@ jump_nav:
     <article class="card alt-group c-{{ g.color }}" id="group-{{ forloop.index }}">
       <span class="alt-band" aria-hidden="true"></span>
       <h3>{{ g.name }}</h3>
-      <p class="meta">{{ g.pi }}</p>
+      <p class="meta">with {{ g.pi }}</p>
       <p class="alt-start">Most relevant work:</p>
       <ul class="alt-links">
         {% for slug in g.work %}{% assign item = site.data.projects | where: "slug", slug | first %}{% assign feat = alt.featured | where: "slug", slug | first %}<li><a href="{% if feat %}#work-{{ slug }}{% else %}{{ base_path }}/portfolio/{{ slug }}/{% endif %}">{{ item.title }}</a></li>{% endfor %}
