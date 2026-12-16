@@ -243,6 +243,7 @@
   carousel: 3
   color: black
   role: "UC Berkeley CS 194-100, group project"
+  when: "January 2021 - May 2021"
   summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
   topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
   resources:
@@ -274,6 +275,7 @@
   carousel: 2
   color: green
   role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
+  when: "September 2021 - December 2021"
   summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
   topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
   photos:
@@ -315,6 +317,7 @@
   tab: work
   color: blue
   role: "App design, high-fidelity prototype"
+  when: "June 2019 - August 2019"
   summary: "A high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers."
   topics: ["HCI", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
   story: |
