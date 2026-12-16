@@ -196,9 +196,9 @@
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
   photos:
     - src: /images/projects/name-recognition-audit/01.jpg
-      alt: "Figure from the Names Matter report"
+      alt: "Survey results from 101 students: 85% have had their name incorrectly autocorrected or red-underlined, and 75% have experienced both. Pie charts: 79.2% said yes to name autocorrected, 81.2% said yes to a red underline under their name."
       fit: contain
-      caption: "Report figure"
+      caption: "Survey results from 101 students"
     - src: /images/projects/name-recognition-audit/02.jpg
       alt: "Co-design session"
       caption: "Co-design session"
