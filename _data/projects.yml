@@ -170,6 +170,28 @@
   when: "Summer 2020"
   summary: "A web app that teaches early learners the alphabet, colors, and numbers through interactive pages, games, and quizzes."
   topics: ["Early Childhood Education", "Web Development", "JavaScript", "Google App Engine"]
+  cover: /images/projects/fundamentals/cover.jpg
+  photos:
+    - src: /images/projects/fundamentals/01.jpg
+      alt: "FUNdamentals home page with cards for the alphabet, colors and numbers"
+      caption: "Home page"
+      fit: contain
+    - src: /images/projects/fundamentals/02.jpg
+      alt: "Alphabet page: a grid of illustrated letters A to Z with a Test Me button"
+      caption: "Alphabet page: click a letter to hear it"
+      fit: contain
+    - src: /images/projects/fundamentals/03.jpg
+      alt: "Alphabet Soup quiz with an audio player and four letter tiles to choose from"
+      caption: "Alphabet Soup quiz"
+      fit: contain
+    - src: /images/projects/fundamentals/04.jpg
+      alt: "Colors page: eight color tiles from red to black with a Test Me button"
+      caption: "Colors page"
+      fit: contain
+    - src: /images/projects/fundamentals/05.jpg
+      alt: "Numbers page: tiles for the numbers 1 to 10 with a Test Me button"
+      caption: "Numbers page"
+      fit: contain
   story: |
     During Google's Software Product Sprint, my team built FUNdamentals, a web app that teaches early education concepts. Learners explore the alphabet, colors, and numbers, then practice with games and quizzes.
 
