@@ -33,7 +33,7 @@ jump_nav:
   {% assign ff = alt.fun_fact %}
   {% if alt.about and alt.about != "" %}{% if ff %}<div class="alt-about-row">{% endif %}<div class="alt-about">{{ alt.about | markdownify }}</div>
   {% if ff %}<aside class="alt-flip">
-    <span class="alt-flip-hint" aria-hidden="true"><span class="on-hover">hover</span><span class="on-touch">tap</span> for a fun fact!<svg width="40" height="52" viewBox="0 0 40 52"><path d="M10 2 C 0 20, 14 32, 28 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M27 38 L 28 48 L 18.5 45.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span class="alt-flip-hint" aria-hidden="true"><span class="on-hover">hover</span><span class="on-touch">tap</span> for<br>a fun fact!<svg width="40" height="30" viewBox="0 0 40 30"><path d="M28 2 C 28 16, 18 20, 4 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M8.8 21.7 L 4 14 L 12.8 12.1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     <button type="button" class="alt-flip-card" aria-pressed="false" aria-label="Flip the photo for a fun fact">
       <span class="alt-flip-face front"><img src="{{ base_path }}{{ ff.front }}" alt="{{ ff.front_alt | escape }}"><span class="alt-flip-cap">{% if ff.front_caption %}<span class="alt-flip-line">{{ ff.front_caption }}</span>{% endif %}</span></span>
       <span class="alt-flip-face back"><img src="{{ base_path }}{{ ff.photo }}" alt="{{ ff.alt | escape }}"><span class="alt-flip-cap"><b>Fun fact</b><span class="alt-flip-text">{{ ff.text }}</span></span></span>
