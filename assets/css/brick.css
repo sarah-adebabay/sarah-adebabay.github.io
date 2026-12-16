@@ -1071,8 +1071,8 @@ body:has(.jumpbar) .record { scroll-margin-top: 84px; }
 @media (min-width: 1024px) {
   .alt-flip { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; max-width: 430px; column-gap: 6px; }
   .alt-flip-card { grid-column: 1; grid-row: 1; }
-  .alt-flip-hint { grid-column: 2; grid-row: 1; align-self: start; margin: 46px 0 0 22px; }
-  .alt-flip-hint svg { left: -36px; top: auto; bottom: 62%; transform: scaleY(-1); }
+  .alt-flip-hint { grid-column: 2; grid-row: 1; align-self: start; margin: -14px 0 0 22px; }
+  .alt-flip-hint svg { left: -38px; top: 55%; transform: none; }
 }
 .alt-flip-hint .on-hover { display: none; }
 @media (hover: hover) and (pointer: fine) { .alt-flip-hint .on-hover { display: inline; } .alt-flip-hint .on-touch { display: none; } }
