@@ -266,5 +266,33 @@
   topics: ["Product design", "Prototyping", "AI translation"]
   story: |
     - Created a high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers
-
-    [View on Behance](https://www.behance.net/gallery/96606277/PenPal)
+  cover: /images/projects/penpal/cover.jpg
+  photos:
+    - src: /images/projects/penpal/01.gif
+      alt: "Prototype recording: logging in and signing up"
+      caption: "Log in and sign up"
+      fit: phone
+    - src: /images/projects/penpal/02.gif
+      alt: "Prototype recording: searching a world map for a country and sending a pen pal request to someone in Italy"
+      caption: "Find a new pen pal by country"
+      fit: phone
+    - src: /images/projects/penpal/03.gif
+      alt: "Prototype recording: reviewing and accepting new pen pal matches"
+      caption: "Accept new matches"
+      fit: phone
+    - src: /images/projects/penpal/04.gif
+      alt: "Prototype recording: a chat where each message shows a real-time translation, with suggested conversation starters"
+      caption: "Chat with real-time translation"
+      fit: phone
+    - src: /images/projects/penpal/05.gif
+      alt: "Prototype recording: viewing and editing a profile with languages, bio and interests"
+      caption: "Profile and interests"
+      fit: phone
+    - src: /images/projects/penpal/06.gif
+      alt: "Prototype recording: settings, privacy and security options, and logging out"
+      caption: "Settings and privacy"
+      fit: phone
+  resources:
+    links:
+      - label: "View on Behance"
+        href: "https://www.behance.net/gallery/96606277/PenPal"
