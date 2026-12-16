@@ -22,3 +22,6 @@
 - [ ] Names Matter: upload images from the report and the co-design sessions.
   - The carousel is live with 4 placeholders. Overwrite `images/projects/name-recognition-audit/01.jpg` - `04.jpg` (01 and 03 are set up for report figures, 02 and 04 for session photos; add more as 05.jpg...), then update each `alt` and `caption` under `photos:`. Add `fit: contain` for charts or figures so they aren't cropped. Check consent for any photo showing participants' faces.
 - [ ] Names Matter: add dates (`when:`) and, if wanted, new page text.
+- [ ] Alt portfolio page: fun fact Polaroid beside "About me".
+  - Upload `images/alt/polaroid-front.jpg` (grad or work photo) and `images/alt/polaroid-back.jpg` (the fun-fact photo). Square crops best.
+  - In `_data/portfolio_alt.yml`, uncomment the `fun_fact:` lines and fill in `front_alt`, `front_caption`, `alt` and `text`.
