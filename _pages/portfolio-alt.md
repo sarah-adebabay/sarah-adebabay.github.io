@@ -85,7 +85,7 @@ jump_nav:
     {% assign talks = site.talks | sort: "order" %}
     {% assign tile_colors = "red,blue,green,yellow" | split: "," %}
     {% for t in talks %}{% assign ci = forloop.index0 | modulo: 4 %}<div class="alt-tile static c-{{ tile_colors[ci] }}">
-      <span class="alt-tile-cover{% unless t.photo %} empty{% endunless %}">{% if t.photo %}<img src="{{ base_path }}{{ t.photo }}" alt="{{ t.photo_alt | escape }}" loading="lazy">{% endif %}</span>
+      {% assign t_photo = site.static_files | where: "path", t.photo | first %}<span class="alt-tile-cover{% unless t_photo %} empty{% endunless %}">{% if t_photo %}<img src="{{ base_path }}{{ t.photo }}" alt="{{ t.photo_alt | escape }}" loading="lazy">{% endif %}</span>
       <span class="alt-tile-body"><span class="alt-tile-title">{{ t.title }}</span><span class="alt-tile-meta">{{ t.role }}, {{ t.when }}</span></span>
     </div>
     {% endfor %}

@@ -21,7 +21,11 @@
 - [ ] Alt portfolio page: fun fact Polaroid beside "About me".
   - Upload `images/alt/polaroid-front.jpg` (grad or work photo) and `images/alt/polaroid-back.jpg` (the fun-fact photo). Square crops best.
   - Both are placeholders now (front is a copy of your headshot). Overwrite the two files, then in `_data/portfolio_alt.yml` update `front_alt`, `alt` and `text` under `fun_fact:` (and add `front_caption` if you want one).
-- [ ] Alt portfolio page: photos for the Talks tiles. A talk without a photo shows a Lego brick.
-  - Upload one photo per talk to `images/talks/`, named after its file in `_talks/` (e.g. `images/talks/mlt-tech-trek-2025.jpg`). Landscape photos work best; the tile crops to 2:1 on laptops.
-  - Then add two lines to that talk's front matter in `_talks/<name>.md`:
-    `photo: /images/talks/<name>.jpg` and `photo_alt: "What the photo shows"`.
+- [ ] Alt portfolio page: photos for the Talks tiles. A talk without a photo shows a Lego brick until its file is uploaded.
+  - Each talk is already set up. Just upload a photo to `images/talks/` with the name below (JPG, landscape works best; the tile crops to 2:1 on laptops):
+    - Summer Intern Alumni Panel (May 2025): `intern-panel-2025.jpg`
+    - Tech Trek (April 2025): `trek-2025.jpg`
+    - Black Engineer Week (June 2024): `engineer-week-2024.jpg`
+    - Tech Trek (April 2024): `trek-2024.jpg`
+    - Every Month Is Black History Month (April 2023): `history-month-2023.jpg`
+  - Optional: change `photo_alt:` in that talk's file in `_talks/` to say what the photo shows.
