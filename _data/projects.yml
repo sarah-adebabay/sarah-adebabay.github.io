@@ -263,7 +263,7 @@
   color: blue
   role: "App design, high-fidelity prototype"
   summary: "A high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers."
-  topics: ["Product design", "Prototyping", "AI translation"]
+  topics: ["HCI", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
   story: |
     - Created a high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers
   cover: /images/projects/penpal/cover.jpg
