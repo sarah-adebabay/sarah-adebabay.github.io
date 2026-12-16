@@ -1125,8 +1125,10 @@ button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; 
 .alt-tile-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px; }
 .alt-tile-btns .btn { font-size: .85rem; padding: 7px 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
 @media print { .alt-tile-btns { display: none; } }
-/* Featured tiles are links already: the button is a visual cue, and lifts with the tile on hover. */
-a.alt-tile:hover .alt-tile-btns .btn { filter: brightness(1.08); }
+/* Featured tiles: the project title is the link (the cover links too, for mouse users). */
+a.alt-tile-title { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a.alt-tile-title:hover { color: #0055BF; }
 
 /* Alt portfolio page: CV + main site buttons at the end of Background. */
 .alt-end-btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.alt-tile-date { font-style: italic; }
