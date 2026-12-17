@@ -1,0 +1,35 @@
+{% comment %} The "Say hello" contact block (home page and the alt portfolio page).
+Default: links from site.author plus the CV. Pass email= and/or linkedin= (values from _data/links.yml)
+to show only those; a value of "TODO" shows a greyed-out button that links nowhere. {% endcomment %}{% include base_path %}{% assign h = site.data.home %}{% assign a = site.author %}
+    <section id="contact">
+      <div class="contact">
+        <img class="contact-photo" src="{{ base_path }}{{ h.photo }}" alt="{{ h.photo_alt }}">
+        <div class="contact-body">
+        {% assign g0 = h.greetings[0] %}
+        <div class="greet-box{% if g0.note == nil or g0.note == "" %} solo{% endif %}">
+        <h2 aria-label="Say hello">
+          <span class="greet" aria-hidden="true">{{ h.greetings[0].text }}</span>
+          {% for g in h.greetings %}{% if g.fingerspell %}<span class="spell" aria-hidden="true" hidden>{% for c in g.fingerspell %}<img src="{{ base_path }}/assets/asl/{{ c }}.png" alt="" class="hand-{{ c }}">{% endfor %}</span>{% endif %}{% endfor %}
+        </h2>
+        <p class="greet-note" aria-hidden="true">{% if g0.note and g0.note != "" %}{{ g0.note }}{% else %}&nbsp;{% endif %}</p>
+        </div>
+        <script type="application/json" id="greetings">{{ h.greetings | jsonify }}</script>
+        <p>{{ h.contact }}</p>
+        <div class="links">
+          {% if include.email %}{% if include.email == "TODO" %}<span class="todo" aria-disabled="true" title="Link coming soon">Email</span>{% else %}<a href="mailto:{{ include.email }}">Email</a>{% endif %}{% endif %}
+          {% if include.linkedin %}{% if include.linkedin == "TODO" %}<span class="todo" aria-disabled="true" title="Link coming soon">LinkedIn</span>{% else %}<a href="{{ include.linkedin }}">LinkedIn</a>{% endif %}{% endif %}
+          {% unless include.email or include.linkedin %}{% if a.email %}<a href="mailto:{{ a.email }}">Email</a>{% endif %}
+          {% if a.linkedin %}<a href="https://www.linkedin.com/in/{{ a.linkedin }}/">LinkedIn</a>{% endif %}
+          {% if a.github %}<a href="https://github.com/{{ a.github }}">GitHub</a>{% endif %}
+          <a href="{{ base_path }}/files/Sarah-Adebabay-CV.pdf">CV (PDF)</a>{% endunless %}
+        </div>
+        </div>
+        <svg class="doodle" viewBox="0 0 150 120" aria-hidden="true">
+          <path d="M20 100 L 120 18" stroke="#F2CD37" stroke-width="16" stroke-linecap="round"/>
+          <path d="M120 18 L 132 8" stroke="#C91A09" stroke-width="16" stroke-linecap="round"/>
+          <path d="M20 100 L 10 112 L 26 106 Z" fill="#05131D"/>
+          <path d="M40 30 l 4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" fill="#237841"/>
+          <circle cx="92" cy="88" r="6" fill="#F2CD37"/>
+        </svg>
+      </div>
+    </section>

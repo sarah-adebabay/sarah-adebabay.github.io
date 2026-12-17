@@ -91,11 +91,13 @@ jump_nav:
     {% for e in alt.extra_education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% if e.detail %}<p class="li-about">{{ e.detail }}</p>{% endif %}</li>
     {% endfor %}
   </ul>
-  <h3 class="sub">Research experience</h3>
+  <h3 class="sub" id="research">Research experience</h3>
   {% include brick/timeline.html items=site.data.research.experience full=true %}
   <h3 class="sub">Research programs</h3>
   {% include brick/timeline.html items=site.data.research.programs full=true %}
-  <h3 class="sub">Experiences</h3>
+  <h3 class="sub" id="teaching">Teaching</h3>
+  {% include brick/timeline.html items=site.data.teaching.teaching full=true %}
+  <h3 class="sub" id="engineering">Experiences</h3>
   <ul class="plain">
     {% assign j = site.data.experience | first %}<li><strong>{{ j.title }}</strong><small>{{ j.org }}, {{ j.when }}</small></li>
     {% for b in alt.background %}<li><strong>{{ b.title }}</strong><small>{{ b.org }}{% if b.when != "" %}, {{ b.when }}{% endif %}</small>{% if b.detail %}<p class="li-about">{{ b.detail }}</p>{% endif %}</li>
@@ -103,3 +105,20 @@ jump_nav:
   </ul>
   <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
 </section>
+
+<div class="alt-contact">{% include brick/contact.html email=site.data.links.alt_contact_email linkedin=site.data.links.alt_contact_linkedin %}</div>
+
+<script>
+/* Remember that project pages were opened from this page, so their "Back to" link can return here.
+   The return path lives only in this tab's sessionStorage; it never appears in any other page's HTML. */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="/portfolio/"]');
+    if (!a) return;
+    try {
+      var t = a.closest('[id^="work-"]');
+      sessionStorage.setItem('altReturn', location.pathname + (t ? '#' + t.id : ''));
+    } catch (err) {}
+  });
+})();
+</script>
