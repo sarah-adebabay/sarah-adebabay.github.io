@@ -106,7 +106,7 @@ jump_nav:
   <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
 </section>
 
-<div class="alt-contact">{% include brick/contact.html email=site.data.links.alt_contact_email linkedin=site.data.links.alt_contact_linkedin %}</div>
+<div class="alt-contact">{% include brick/contact.html %}</div>
 
 <script>
 /* Remember that project pages were opened from this page, so their "Back to" link can return here.
