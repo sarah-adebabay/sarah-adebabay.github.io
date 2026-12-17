@@ -1,7 +1,3 @@
 # External links that are still to be filled in. Templates read these by key.
 # A value of "TODO" means the link isn't ready yet: the button shows greyed out and links nowhere.
 # Replace "TODO" with the real value to turn the link on.
-
-# Contact block at the end of the alt portfolio page.
-alt_contact_email: "TODO"      # an email address, e.g. name@example.com (no "mailto:")
-alt_contact_linkedin: "TODO"   # a full URL, e.g. https://www.linkedin.com/in/your-handle/
