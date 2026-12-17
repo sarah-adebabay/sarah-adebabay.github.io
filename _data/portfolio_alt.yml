@@ -84,17 +84,17 @@ featured:
   - slug: penny
     cover: /images/projects/penny/title.jpg
 
-# Where the hero bricks' links go on this page (the home page's own sections don't exist here).
+# Where the hero bricks' links go on this page: each scrolls to its matching section here.
 # label must match a brick label in _data/home.yml; "me" is the photo brick.
 brick_links:
   - label: "Teaching"
-    link: "/#teaching"
+    link: "#teaching"
     link_text: "See teaching"
   - label: "Engineering"
-    link: "/#industry-experience"
+    link: "#engineering"
     link_text: "See my experience"
   - label: "Research"
-    link: "/#research"
+    link: "#research"
     link_text: "See my research"
   - label: "Community"
     link: "#leadership"
@@ -107,7 +107,7 @@ background: []
 extra_education:
   - school: "MIT Online Science, Technology, and Engineering Community (MOSTEC)"
     degree: "Selected as one of 115 students nationwide for the MIT Office of Engineering Outreach Program (OEOP)'s online STEM community"
-    dates: "Summer 2016"
+    dates: "2016 - 2017"
     detail: "Tracks: Combinatorics and Science Writing"
 
 # Extra sections. groups puts that group's chip above the section.
