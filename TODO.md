@@ -11,9 +11,8 @@
   - Put the PDF in `/files/` and set `resources.report: /files/<name>.pdf` on the KEATS entry in `_data/projects.yml`. Then remove the Drive "Read the report" link from its `story`.
 - [ ] KEATS: add the Figma prototype link.
   - Set `resources.prototype:` to the Figma share link (sharing set to "Anyone with the link can view"). Desktop then gets the click-to-load embed.
-- [ ] Penny: replace the placeholder photo. Upload the team photo (or an app screen grab) as `images/projects/penny/01.jpg`, then update its `alt:` under penny in `_data/projects.yml` (add a `caption:` if you want one). For a phone screen grab, also add `fit: phone`.
-- [ ] Data Science Day: replace the 4 placeholder photos.
-  - Overwrite `images/projects/data-science-day/01.jpg` - `04.jpg` (landscape, about 1500px wide; add more as 05.jpg...), then update each `alt` and `caption` under `photos:` in `_data/projects.yml`. Check consent for any photo showing students' faces.
+- [x] Penny: replace the placeholder photo. Done: the team photo is `images/projects/penny/team.jpg`.
+- [x] Data Science Day: replace the 4 placeholder photos. Done: the page shows the event flyer, `images/projects/data-science-day/cover.jpg`.
 - [ ] YedTech: upload the business proposal and pitch deck PDFs.
   - Put them in `/files/` (e.g. `files/yedtech-proposal.pdf` and `files/yedtech-pitch-deck.pdf`). Then add `resources.pdfs` to the YedTech entry in `_data/projects.yml`, each with a `label` ("Read the proposal", "View the pitch deck") and `src`.
 - [ ] YedTech (optional): send numbers for metric bricks (e.g. teachers interviewed, competitors analyzed).
