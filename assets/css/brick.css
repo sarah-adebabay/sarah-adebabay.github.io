@@ -641,6 +641,7 @@ footer .hand { font-size: 1.3rem; }
 /* Same container as the top bar, so the title lines up under the name; text keeps a reading width. */
 .page-main { max-width: var(--container); margin: 0 auto; padding: 48px var(--gutter) 88px; }
 .page-main > * { max-width: var(--reading); }
+.page-main > .page-title { max-width: 820px; } /* a little wider than the text, so long project headings break between words */
 .crumb { margin: 0 0 18px; font-family: var(--display); }
 .page-title {
   font-family: var(--display); font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.2rem);
