@@ -4,6 +4,8 @@
 #
 # tab: research or work (which section and carousel it belongs to).
 # carousel: a number pins it to the front of its home carousel (1, 2, 3...); false leaves it out of the carousel.
+# title: the project's name on cards, tiles and the CV, and in the browser tab and link previews.
+# page_title: optional longer heading for the project's own page. Leave it out to use title there too.
 # summary: the short text on cards. story: the project page text (Markdown).
 # highlights: bullet list on the project page, after story (and under highlights_title, if set).
 #   Timeline entries in research.yml / experience.yml can show the same bullets with "project: <slug>".
@@ -31,7 +33,8 @@
         href: "https://www.linkedin.com/feed/update/urn:li:activity:7178429131611680771/"
 
 - slug: third-party-profile-integration
-  title: "First third-party profile integration"
+  title: "Duolingo on LinkedIn profiles"
+  page_title: "The first third-party integration on the LinkedIn profile, with Duolingo"
   tab: work
   top: true
   color: green
