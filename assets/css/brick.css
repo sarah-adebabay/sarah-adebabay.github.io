@@ -1156,9 +1156,7 @@ h4.sub { font-family: var(--display); font-weight: 700; line-height: 1.3; }
 #background .cv-index { margin-top: 0; }
 @media (max-width: 1023px) { #background .cv-index { margin-bottom: 32px; } }
 @media print { #background .cv-index { display: none; } #background .cv-grid { display: block; } }
-/* Buttons at the end of Background, and its section chips on phones and tablets: neighbors get different primary colors.
-   The chips match their section's studs. */
-.alt-end-btns .btn.red { background: #C91A09; color: #fff; }
+/* Background's section chips on phones and tablets match their section's studs, so neighbors get different primary colors. */
 @media (max-width: 1023px) {
   #background .cv-index > ul > li > a { background: #C91A09; color: #fff; }
   #background .cv-index > ul > li > a[href="#research"] { background: #237841; }

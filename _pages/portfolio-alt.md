@@ -126,7 +126,7 @@ jump_nav:
   </section>
   </div>
   </div>
-  <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn red" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
+  <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
 </section>
 
 <div class="alt-contact">{% include brick/contact.html %}</div>
