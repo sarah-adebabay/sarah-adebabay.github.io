@@ -313,6 +313,7 @@ nav.side { position: sticky; top: 28px; align-self: start; padding-top: 64px; }
 main { max-width: var(--reading); padding-bottom: 88px; }
 section { padding-top: 72px; }
 h2, .alt-bg-head {
+  min-width: 82px; /* the four studs are 81px across, so a short title never cuts off the last one */
   font-family: var(--display);
   font-weight: 800;
   font-size: 2.1rem;
