@@ -17,8 +17,8 @@ jump_nav:
   - { id: about, label: "About" }
   - { id: groups, label: "Groups" }
   - { id: featured, label: "Featured Projects" }
-  - { id: leadership, label: "Community" }
   - { id: talks, label: "Talks" }
+  - { id: leadership, label: "Community" }
   - { id: background, label: "Background" }
 ---
 
@@ -72,14 +72,14 @@ jump_nav:
   </div>
 </section>
 
-<section class="record" id="leadership">
-  <h2>Community Engagement</h2>
-  {% include brick/timeline.html items=site.data.leadership.leadership full=true %}
-</section>
-
 <section class="record" id="talks">
   <h2>Talks</h2>
   {% include brick/talk-tiles.html %}
+</section>
+
+<section class="record" id="leadership">
+  <h2>Community Engagement</h2>
+  {% include brick/timeline.html items=site.data.leadership.leadership full=true %}
 </section>
 
 <section class="record" id="background">
