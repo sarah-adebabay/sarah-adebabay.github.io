@@ -83,7 +83,7 @@ featured:
   - slug: camp-figma
   - slug: fundamentals
   - slug: penny
-    cover: /images/projects/penny/title.jpg
+    cover_focus: top # keeps the top of the photo when the tile crops it
 
 # Where the hero bricks' links go on this page: each scrolls to its matching section here.
 # label must match a brick label in _data/home.yml; "me" is the photo brick.
