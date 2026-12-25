@@ -5,6 +5,7 @@
 # tab: research or work (which section and carousel it belongs to).
 # carousel: a number pins it to the front of its home carousel (1, 2, 3...); false leaves it out of the carousel.
 # title: the project's name on cards, tiles and the CV, and in the browser tab and link previews.
+#   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
 # summary: the short text on cards. story: the project page text (Markdown).
@@ -13,7 +14,7 @@
 # story_end: Markdown after the highlights.
 
 - slug: resume-to-profile
-  title: "Resume to Profile"
+  title: "Resume to Profile: Extracting Content with Generative AI"
   tab: work
   top: true
   color: blue
@@ -34,7 +35,7 @@
         href: "https://www.linkedin.com/feed/update/urn:li:activity:7178429131611680771/"
 
 - slug: third-party-profile-integration
-  title: "Duolingo on LinkedIn Profiles"
+  title: "Duolingo on LinkedIn: Profile's First Third-Party Integration"
   page_title: "LinkedIn Profile's First Third-Party Integration with Duolingo"
   tab: work
   top: true
@@ -151,7 +152,7 @@
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
 
 - slug: data-science-day
-  title: "Data Science Day"
+  title: "All About STEM: Data Science Day"
   tab: research
   carousel: 1
   color: yellow
@@ -201,7 +202,7 @@
     - "Translated mixed-methods findings, including student surveys, into weekly feedback to adapt instruction"
 
 - slug: camp-figma
-  title: "Camp Figma"
+  title: "Camp Figma: A Global Design Jam for Joy and Accessibility"
   tab: work
   top: true
   color: red
@@ -232,7 +233,7 @@
         href: "https://medium.com/@figmadventure/figmadventure-places-first-at-camp-figma-2020-e26ee412b7ed"
 
 - slug: fundamentals
-  title: "FUNdamentals"
+  title: "FUNdamentals: Early Childhood Education Games and Quizzes"
   tab: work
   top: true
   role: "Google Software Product Sprint (SPS), team project"
@@ -306,7 +307,7 @@
         href: "https://github.com/ejsfbu/penny"
 
 - slug: penpal
-  title: "Penpal"
+  title: "Penpal: Cross-Cultural Connections Through Real-Time Translation"
   tab: work
   color: blue
   role: "App design, high-fidelity prototype"
