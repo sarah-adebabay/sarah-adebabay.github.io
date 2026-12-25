@@ -906,16 +906,6 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .carousel { --car-gap: 18px; }
   .car-slide { flex-basis: 86%; }
 }
-/* Talks carousel on the home page: the photo tiles from talk-tiles.html, tilted like the project cards. */
-.talk-car .alt-tile { flex: 1; min-width: 0; }
-.talk-car .car-slide:nth-child(odd) > .alt-tile { transform: rotate(-0.8deg); }
-.talk-car .car-slide:nth-child(even) > .alt-tile { transform: rotate(0.8deg); }
-.talk-car .car-slide > .alt-tile:hover { transform: rotate(0); }
-/* Three talks per view on laptops and up (Sarah), two on tablets. */
-@media (min-width: 1024px) {
-  .talk-car { --car-gap: 22px; }
-  .talk-car .car-slide { flex-basis: calc((100% - 2 * var(--car-gap)) / 3); }
-}
 @media (prefers-reduced-motion: reduce) { .car-track { scroll-behavior: auto; } }
 @media print {
   .car-track { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
@@ -1171,6 +1161,21 @@ a.alt-tile-title:hover { color: #0055BF; }
 /* Alt portfolio page: CV + main site buttons at the end of Background. */
 .alt-end-btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
 .alt-tile-date { font-style: italic; }
+
+/* Talks carousel on the home page: the alt page's talk tiles, straight, in the carousel track. Two per view on tablets
+   and small laptops, three from 1280px. The home column is narrower than the alt page, so the buttons
+   (and, at three per view, the text) are a step smaller: a tile's two buttons stay on one row and the tiles keep the alt page's proportions (Sarah). */
+.talk-car { --car-gap: 24px; }
+.talk-car .alt-tile { flex: 1; min-width: 0; }
+.talk-car .alt-tile-body { padding: 14px 14px 16px; }
+.talk-car .alt-tile-btns { gap: 6px; }
+.talk-car .alt-tile-btns .btn { font-size: .75rem; padding: 6px; gap: 3px; white-space: nowrap; }
+@media (min-width: 1280px) {
+  .talk-car .car-slide { flex-basis: calc((100% - 2 * var(--car-gap)) / 3); }
+  .talk-car .alt-tile-body { padding: 12px 12px 14px; }
+  .talk-car .alt-tile-title { font-size: .95rem; }
+  .talk-car .alt-tile-meta { font-size: .8rem; letter-spacing: -.01em; }
+}
 
 /* Alt portfolio page: Background is laid out like the CV (.cv-grid index beside the sections). Its headers use the
    home page's section names, studs and colors, one size down so they still sit under the Background title. */
