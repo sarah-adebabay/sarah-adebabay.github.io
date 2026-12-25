@@ -1180,7 +1180,7 @@ h4.sub { font-family: var(--display); font-weight: 700; line-height: 1.3; }
 @media (min-width: 1024px) {
   #background .cv-grid { row-gap: 0; }
   #background .cv-grid > h2 { grid-column: 2; grid-row: 1; justify-self: start; }
-  #background .cv-index { grid-column: 1; grid-row: 1 / span 2; }
+  #background .cv-index { grid-column: 1; grid-row: 1 / span 2; margin-left: 11px; } /* same offset as .timeline::before, so its line continues the timeline above */
   #background .cv-flow { grid-column: 2; grid-row: 2; }
 }
 @media (max-width: 1023px) { #background .cv-index { margin-bottom: 32px; } }
