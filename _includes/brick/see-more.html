@@ -1,3 +1,4 @@
 {% comment %} Home page only: a "See all N things" link under a subsection, to its spot on the CV.
-include.anchor = CV anchor, include.count = total entries, include.noun = plural noun ("experiences"). {% endcomment %}{% unless include.full %}{% include base_path %}
-<p class="sub-more"><a href="{{ base_path }}/cv/#{{ include.anchor }}">See all {{ include.count }} {{ include.noun }}<span class="arw" aria-hidden="true">→</span></a></p>{% endunless %}
+include.anchor = CV anchor, include.count = total entries, include.noun = plural noun ("experiences").
+include.text = optional wording to use instead of "See all N things". {% endcomment %}{% unless include.full %}{% include base_path %}
+<p class="sub-more"><a href="{{ base_path }}/cv/#{{ include.anchor }}">{% if include.text %}{{ include.text }}{% else %}See all {{ include.count }} {{ include.noun }}{% endif %}<span class="arw" aria-hidden="true">→</span></a></p>{% endunless %}
