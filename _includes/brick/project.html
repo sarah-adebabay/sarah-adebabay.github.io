@@ -1,12 +1,12 @@
 {% comment %} One project, from _data/projects.yml. Used by the home carousels, the CV project grids and the alt portfolio page.
 include.item = the project entry. include.style = card (default), feature (big card with facts), or alt.
 For style alt: include.note = the page's note for this project (groups, why, read, draft), include.groups = the page's group list. {% endcomment %}{% include base_path %}
-{% assign item = include.item %}{% capture lines %}<p class="meta proj-lines"><span>{{ item.about | default: item.role }}</span>{% if item.when %}<span class="proj-date">{{ item.when }}</span>{% endif %}</p>{% endcapture %}{% capture url %}{{ base_path }}/portfolio/{{ item.slug }}/{% endcapture %}
+{% assign item = include.item %}{% capture url %}{{ base_path }}/portfolio/{{ item.slug }}/{% endcapture %}
 {% if include.style == "feature" %}
 <article class="card feature">
   {% if item.badge %}<span class="badge" aria-hidden="true">{{ item.badge }}</span>{% endif %}
   <h3><a class="card-link" href="{{ url }}">{{ item.title }}</a></h3>
-  {{ lines }}
+  <p class="meta">{{ item.role }}{% if item.when %}, {{ item.when }}{% endif %}</p>
   <p>{{ item.summary | strip_html }}</p>
   {% if item.facts %}
   <div class="facts">
@@ -18,7 +18,7 @@ For style alt: include.note = the page's note for this project (groups, why, rea
 {% elsif include.style == "alt" %}{% assign n = include.note %}
 <article class="card alt-item" id="work-{{ item.slug }}">
   <h3><a class="card-link" href="{{ url }}">{{ item.title }}</a></h3>
-  {{ lines }}
+  <p class="meta">{{ item.role }}{% if item.when %}, {{ item.when }}{% endif %}</p>
   {% if n.draft %}<p class="alt-draft">Draft</p>{% endif %}
   <div class="alt-notes">
     <div><strong>Why it's relevant</strong><p>{{ n.why }}</p></div>
@@ -29,7 +29,7 @@ For style alt: include.note = the page's note for this project (groups, why, rea
 {% else %}
 <article class="card{% if item.todo %} todo{% endif %}">
   <h3><a class="card-link" href="{{ url }}">{{ item.title }}</a></h3>
-  {{ lines }}
+  <p class="meta">{{ item.role }}{% if item.when %}, {{ item.when }}{% endif %}</p>
   <p>{{ item.summary | strip_html }}</p>
   {% if item.topics %}{% assign shown_topics = item.topics %}{% if include.max_topics %}{% assign max_t = item.card_topics | default: include.max_topics %}{% assign shown_topics = item.topics | slice: 0, max_t %}{% endif %}<ul class="stickers small" aria-label="Topics">{% for t in shown_topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
 </article>

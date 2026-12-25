@@ -8,9 +8,6 @@
 #   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
-# about: a short phrase under the title on cards and tiles, saying what was made and, where it helps, for what
-#   (fellowship, internship, class, employer). Up to about 60 characters, so it takes two rows at most on phones.
-# role: the full role line, shown on the project's own page only.
 # summary: the short text on cards. story: the project page text (Markdown).
 # highlights: bullet list on the project page, after story (and under highlights_title, if set).
 #   Timeline entries in research.yml / experience.yml can show the same bullets with "project: <slug>".
@@ -21,7 +18,6 @@
   tab: work
   top: true
   color: blue
-  about: "An AI feature I worked on as a LinkedIn engineer"
   role: "Software Engineer, LinkedIn"
   summary: "An LLM-based feature that extracts skills from uploaded resumes to help members build their profiles, later expanded to more parts of the site."
   topics: ["Generative AI", "Large Language Models", "A/B Testing", "Backend Engineering"]
@@ -44,7 +40,6 @@
   tab: work
   top: true
   color: green
-  about: "A backend I delivered as a LinkedIn engineer"
   role: "Software Engineer, LinkedIn"
   summary: "Delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, plus a data takeout service for the new partner data."
   topics: ["Backend Engineering", "API Integrations", "Data Privacy", "GDPR Compliance"]
@@ -62,7 +57,6 @@
   tab: research
   carousel: 2
   color: green
-  about: "A prototype shaped by student interviews"
   role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
   when: "September 2021 - December 2021"
   summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
@@ -107,7 +101,6 @@
   top: true
   carousel: 4
   color: blue
-  about: "A review platform my fellowship team pitched"
   role: "Educational Data Science and Learning Engineering Fellowship capstone"
   when: "January 2021 - August 2021"
   summary: "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, drawing on interviews with K-12 teachers and administrators."
@@ -131,7 +124,6 @@
   top: true
   carousel: 3
   color: black
-  about: "A group survey of 101 people for a CS course"
   role: "UC Berkeley CS 194-100, group project"
   when: "January 2021 - May 2021"
   summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
@@ -165,7 +157,6 @@
   carousel: 1
   color: yellow
   badge: "co-founded!"
-  about: "A K-12 event I co-led for 98 students as my research capstone"
   role: "Co-Lead Organizer and Curriculum Designer"
   when: "November 2020 - May 2021"
   summary: "A justice-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
@@ -215,7 +206,6 @@
   tab: work
   top: true
   color: red
-  about: "A design jam I hosted for my Figma fellowship"
   role: "Inaugural Student Fellow, Figma for Education Team"
   when: "July 2020 - September 2020"
   summary: "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with 260 attendees from 8+ countries."
@@ -246,7 +236,6 @@
   title: "FUNdamentals: Early Childhood Education Games and Quizzes"
   tab: work
   top: true
-  about: "A web app my team built in a Google sprint"
   role: "Google Software Product Sprint (SPS), team project"
   when: "Summer 2020"
   summary: "A web app that teaches early learners the alphabet, colors, and numbers through interactive pages, games, and quizzes."
@@ -294,7 +283,6 @@
   title: "Penny: Financial Planning for Kids"
   tab: work
   top: true
-  about: "An Android app my team built at my FBU internship"
   role: "Facebook University (FBU) Software Engineering Intern, team project"
   when: "June 2019 - August 2019"
   summary: "An Android app that helps young people set realistic savings goals, with a parent portal for approvals and allowances."
@@ -322,7 +310,6 @@
   title: "Penpal: Cross-Cultural Connections Through Real-Time Translation"
   tab: work
   color: blue
-  about: "A high-fidelity app prototype"
   role: "App design, high-fidelity prototype"
   when: "June 2019 - August 2019"
   summary: "A high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers."

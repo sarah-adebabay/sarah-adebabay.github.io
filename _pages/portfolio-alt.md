@@ -66,7 +66,7 @@ jump_nav:
     {% for f in alt.featured %}{% assign item = site.data.projects | where: "slug", f.slug | first %}{% assign cover = f.cover | default: item.cover | default: item.photos[0].src %}{% assign fit = "" %}{% unless f.cover or item.cover %}{% if item.photos[0].fit %}{% assign fit = " contain" %}{% endif %}{% endunless %}
     {% assign tile_colors = "red,blue,green,yellow" | split: "," %}{% assign ci = forloop.index0 | modulo: 4 %}<article class="alt-tile static c-{{ tile_colors[ci] }}" id="work-{{ item.slug }}">
       <a class="alt-tile-cover{% unless cover %} empty{% endunless %}{{ fit }}" href="{{ base_path }}/portfolio/{{ item.slug }}/" tabindex="-1" aria-hidden="true">{% if cover %}<img src="{{ base_path }}{{ cover }}" alt="" loading="lazy">{% endif %}</a>
-      <span class="alt-tile-body"><a class="alt-tile-title" href="{{ base_path }}/portfolio/{{ item.slug }}/">{{ item.title }}</a><span class="alt-tile-meta">{{ item.about | default: item.role }}</span></span>
+      <span class="alt-tile-body"><a class="alt-tile-title" href="{{ base_path }}/portfolio/{{ item.slug }}/">{{ item.title }}</a><span class="alt-tile-meta">{{ item.role }}</span></span>
     </article>
     {% endfor %}
   </div>

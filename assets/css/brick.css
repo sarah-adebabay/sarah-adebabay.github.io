@@ -349,9 +349,6 @@ p { margin: 0 0 16px; }
   transform: rotate(5deg); box-shadow: 3px 3px 0 var(--line);
 }
 .meta { color: var(--muted); font-size: 0.98rem; margin: 0 0 14px; font-weight: 600; }
-/* Project cards: a short description, then the date on its own row. */
-.proj-lines span { display: block; }
-.proj-lines .proj-date { font-style: italic; font-weight: 400; font-size: .92rem; }
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 22px 0 2px; }
 .facts div { border-radius: 6px; padding: 12px 14px; border: 2px solid var(--line); color: #05131D; }
 .facts div:nth-child(1) { background: var(--sun); }
