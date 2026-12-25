@@ -83,7 +83,7 @@ jump_nav:
 </section>
 
 <section class="record" id="background">
-  <h2>Background</h2>
+  <h2>Featured background</h2>
   <div class="cv-grid">
   <nav class="cv-index" aria-label="Background sections">
     <p class="lbl">In this section</p>
