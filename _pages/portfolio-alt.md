@@ -16,7 +16,7 @@ hero_data: portfolio_alt
 jump_nav:
   - { id: about, label: "About" }
   - { id: groups, label: "Groups" }
-  - { id: featured, label: "Featured work" }
+  - { id: featured, label: "Featured Work" }
   - { id: leadership, label: "Community" }
   - { id: talks, label: "Talks" }
   - { id: background, label: "Background" }
@@ -29,7 +29,7 @@ jump_nav:
 {% endcomment %}
 
 <section class="record" id="about">
-  <h2>About me</h2>
+  <h2>About Me</h2>
   {% assign ff = alt.fun_fact %}
   {% if alt.about and alt.about != "" %}{% if ff %}<div class="alt-about-row">{% endif %}<div class="alt-about">{{ alt.about | markdownify }}</div>
   {% if ff %}<aside class="alt-flip">
@@ -44,7 +44,7 @@ jump_nav:
 </section>
 
 <section class="record" id="groups">
-  <h2>Groups I'm applying to</h2>
+  <h2>Groups I'm Applying To</h2>
   <div class="alt-groups">
     {% for g in alt.groups %}
     <article class="card alt-group c-{{ g.color }}" id="group-{{ forloop.index }}">
@@ -61,7 +61,7 @@ jump_nav:
 </section>
 
 <section class="record" id="featured">
-  <h2>Featured work</h2>
+  <h2>Featured Work</h2>
   <div class="alt-tiles">
     {% for f in alt.featured %}{% assign item = site.data.projects | where: "slug", f.slug | first %}{% assign cover = f.cover | default: item.cover | default: item.photos[0].src %}{% assign fit = "" %}{% unless f.cover or item.cover %}{% if item.photos[0].fit %}{% assign fit = " contain" %}{% endif %}{% endunless %}
     {% assign tile_colors = "red,blue,green,yellow" | split: "," %}{% assign ci = forloop.index0 | modulo: 4 %}<article class="alt-tile static c-{{ tile_colors[ci] }}" id="work-{{ item.slug }}">
@@ -83,8 +83,8 @@ jump_nav:
 </section>
 
 <section class="record" id="background">
-  <h2>Featured background</h2>
   <div class="cv-grid">
+  <h2>Featured Background</h2>
   <nav class="cv-index" aria-label="Background sections">
     <p class="lbl">In this section</p>
     <ul>
@@ -106,9 +106,9 @@ jump_nav:
   </section>
   <section class="alt-bg" id="research">
   <h3 class="alt-bg-head">Research</h3>
-  <h4 class="sub" id="research-experience">Research experience</h4>
+  <h4 class="sub" id="research-experience">Research Experience</h4>
   {% include brick/timeline.html items=site.data.research.experience full=true %}
-  <h4 class="sub" id="research-programs">Research programs</h4>
+  <h4 class="sub" id="research-programs">Research Programs</h4>
   {% comment %} Dot colors carry on from one list to the next, so neighbors never match. {% endcomment %}
   {% assign dots = site.data.research.experience.size %}{% assign shift = dots | modulo: 4 %}
   {% include brick/timeline.html items=site.data.research.programs dots_from=shift full=true %}
@@ -124,9 +124,9 @@ jump_nav:
   {% assign dots = dots | plus: jobs.size %}{% assign shift = dots | modulo: 4 %}
   {% include brick/timeline.html items=site.data.teaching.teaching dots_from=shift full=true %}
   </section>
-  </div>
-  </div>
   <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
+  </div>
+  </div>
 </section>
 
 <div class="alt-contact">{% include brick/contact.html %}</div>
