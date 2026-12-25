@@ -109,27 +109,24 @@ jump_nav:
   <h4 class="sub" id="research-experience">Research experience</h4>
   {% include brick/timeline.html items=site.data.research.experience full=true %}
   <h4 class="sub" id="research-programs">Research programs</h4>
-  {% include brick/timeline.html items=site.data.research.programs full=true %}
+  {% comment %} Dot colors carry on from one list to the next, so neighbors never match. {% endcomment %}
+  {% assign dots = site.data.research.experience.size %}{% assign shift = dots | modulo: 4 %}
+  {% include brick/timeline.html items=site.data.research.programs dots_from=shift full=true %}
   </section>
   <section class="alt-bg" id="industry-experience">
   <h3 class="alt-bg-head">Industry Experience</h3>
-  <ul class="plain">
-    {% assign j = site.data.experience | first %}<li><strong>{{ j.title }}</strong><small>{{ j.org }}, {{ j.when }}</small></li>
-    {% for b in alt.background %}<li><strong>{{ b.title }}</strong><small>{{ b.org }}{% if b.when != "" %}, {{ b.when }}{% endif %}</small>{% if b.detail %}<p class="li-about">{{ b.detail }}</p>{% endif %}</li>
-    {% endfor %}
-  </ul>
+  {% assign jobs = site.data.experience | slice: 0, 1 | concat: alt.background %}
+  {% assign dots = dots | plus: site.data.research.programs.size %}{% assign shift = dots | modulo: 4 %}
+  {% include brick/timeline.html items=jobs dots_from=shift full=true %}
   </section>
   <section class="alt-bg" id="teaching">
   <h3 class="alt-bg-head">Teaching</h3>
-  {% include brick/timeline.html items=site.data.teaching.teaching full=true %}
+  {% assign dots = dots | plus: jobs.size %}{% assign shift = dots | modulo: 4 %}
+  {% include brick/timeline.html items=site.data.teaching.teaching dots_from=shift full=true %}
   </section>
   </div>
   </div>
-  <nav class="alt-jump" aria-label="Other parts of this page">
-    <p class="lbl">Jump to another part of this page</p>
-    <ul>{% for j in page.jump_nav %}{% unless j.id == "background" %}<li><a href="#{{ j.id }}">{{ j.label }}</a></li>{% endunless %}{% endfor %}</ul>
-  </nav>
-  <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
+  <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn red" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
 </section>
 
 <div class="alt-contact">{% include brick/contact.html %}</div>
