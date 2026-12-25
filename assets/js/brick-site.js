@@ -61,9 +61,9 @@
       cues.forEach(function (ev) { window.removeEventListener(ev, cue, true); });
       invite();
     }
-    // Once built, the top brick pops off its studs and snaps back, twice, to show the bricks can be
+    // Once built, the top brick pops off its studs and snaps back, three times, to show the bricks can be
     // pressed. Pressing any brick ends it for the rest of the visit to the page.
-    var POPS_MS = [2000, 7000];
+    var POPS_MS = [2000, 7000, 12000];
     function invite() {
       var timers = POPS_MS.map(function (ms) { return setTimeout(function () { stack.classList.add('invite'); }, ms); });
       function rest() { stack.classList.remove('invite'); }
