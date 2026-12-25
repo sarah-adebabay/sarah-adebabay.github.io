@@ -16,9 +16,9 @@ hero_data: portfolio_alt
 jump_nav:
   - { id: about, label: "About" }
   - { id: groups, label: "Groups" }
-  - { id: featured, label: "Featured work" }
-  - { id: leadership, label: "Community" }
+  - { id: featured, label: "Featured Projects" }
   - { id: talks, label: "Talks" }
+  - { id: leadership, label: "Community" }
   - { id: background, label: "Background" }
 ---
 
@@ -29,7 +29,7 @@ jump_nav:
 {% endcomment %}
 
 <section class="record" id="about">
-  <h2>About me</h2>
+  <h2>About Me</h2>
   {% assign ff = alt.fun_fact %}
   {% if alt.about and alt.about != "" %}{% if ff %}<div class="alt-about-row">{% endif %}<div class="alt-about">{{ alt.about | markdownify }}</div>
   {% if ff %}<aside class="alt-flip">
@@ -44,7 +44,7 @@ jump_nav:
 </section>
 
 <section class="record" id="groups">
-  <h2>Groups I'm applying to</h2>
+  <h2>Groups I'm Applying To</h2>
   <div class="alt-groups">
     {% for g in alt.groups %}
     <article class="card alt-group c-{{ g.color }}" id="group-{{ forloop.index }}">
@@ -61,7 +61,7 @@ jump_nav:
 </section>
 
 <section class="record" id="featured">
-  <h2>Featured work</h2>
+  <h2>Featured Projects</h2>
   <div class="alt-tiles">
     {% for f in alt.featured %}{% assign item = site.data.projects | where: "slug", f.slug | first %}{% assign cover = f.cover | default: item.cover | default: item.photos[0].src %}{% assign fit = "" %}{% unless f.cover or item.cover %}{% if item.photos[0].fit %}{% assign fit = " contain" %}{% endif %}{% endunless %}
     {% assign tile_colors = "red,blue,green,yellow" | split: "," %}{% assign ci = forloop.index0 | modulo: 4 %}<article class="alt-tile static c-{{ tile_colors[ci] }}" id="work-{{ item.slug }}">
@@ -72,38 +72,61 @@ jump_nav:
   </div>
 </section>
 
-<section class="record" id="leadership">
-  <h2>Community Engagement</h2>
-  {% include brick/timeline.html items=site.data.leadership.leadership full=true %}
-</section>
-
 <section class="record" id="talks">
   <h2>Talks</h2>
   {% include brick/talk-tiles.html %}
 </section>
 
+<section class="record" id="leadership">
+  <h2>Community Engagement</h2>
+  {% include brick/timeline.html items=site.data.leadership.leadership full=true %}
+</section>
+
 <section class="record" id="background">
-  <h2>Background</h2>
-  <h3 class="sub">Education</h3>
+  <div class="cv-grid">
+  <h2>Featured Background</h2>
+  <nav class="cv-index" aria-label="Background sections">
+    <p class="lbl">In this section</p>
+    <ul>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#research">Research</a><ul><li><a href="#research-experience">Experience</a></li><li><a href="#research-programs">Programs</a></li></ul></li>
+      <li><a href="#industry-experience">Industry Experience</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+    </ul>
+  </nav>
+  <div class="cv-flow">
+  <section class="alt-bg" id="education">
+  <h3 class="alt-bg-head">Education</h3>
   <ul class="plain">
     {% for e in site.data.home.education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% include brick/scholarship.html s=e.scholarship %}</li>
     {% endfor %}
     {% for e in alt.extra_education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% if e.detail %}<p class="li-about">{{ e.detail }}</p>{% endif %}</li>
     {% endfor %}
   </ul>
-  <h3 class="sub" id="research">Research experience</h3>
+  </section>
+  <section class="alt-bg" id="research">
+  <h3 class="alt-bg-head">Research</h3>
+  <h4 class="sub" id="research-experience">Research Experience</h4>
   {% include brick/timeline.html items=site.data.research.experience full=true %}
-  <h3 class="sub">Research programs</h3>
-  {% include brick/timeline.html items=site.data.research.programs full=true %}
-  <h3 class="sub" id="teaching">Teaching</h3>
-  {% include brick/timeline.html items=site.data.teaching.teaching full=true %}
-  <h3 class="sub" id="engineering">Experiences</h3>
-  <ul class="plain">
-    {% assign j = site.data.experience | first %}<li><strong>{{ j.title }}</strong><small>{{ j.org }}, {{ j.when }}</small></li>
-    {% for b in alt.background %}<li><strong>{{ b.title }}</strong><small>{{ b.org }}{% if b.when != "" %}, {{ b.when }}{% endif %}</small>{% if b.detail %}<p class="li-about">{{ b.detail }}</p>{% endif %}</li>
-    {% endfor %}
-  </ul>
+  <h4 class="sub" id="research-programs">Research Programs</h4>
+  {% comment %} Dot colors carry on from one list to the next, so neighbors never match. {% endcomment %}
+  {% assign dots = site.data.research.experience.size %}{% assign shift = dots | modulo: 4 %}
+  {% include brick/timeline.html items=site.data.research.programs dots_from=shift full=true %}
+  </section>
+  <section class="alt-bg" id="industry-experience">
+  <h3 class="alt-bg-head">Industry Experience</h3>
+  {% assign jobs = site.data.experience | slice: 0, 1 | concat: alt.background %}
+  {% assign dots = dots | plus: site.data.research.programs.size %}{% assign shift = dots | modulo: 4 %}
+  {% include brick/timeline.html items=jobs dots_from=shift full=true %}
+  </section>
+  <section class="alt-bg" id="teaching">
+  <h3 class="alt-bg-head">Teaching</h3>
+  {% assign dots = dots | plus: jobs.size %}{% assign shift = dots | modulo: 4 %}
+  {% include brick/timeline.html items=site.data.teaching.teaching dots_from=shift full=true %}
+  </section>
   <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
+  </div>
+  </div>
 </section>
 
 <div class="alt-contact">{% include brick/contact.html %}</div>
