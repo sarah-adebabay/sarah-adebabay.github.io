@@ -215,12 +215,12 @@
     - number: "8+"
       label: "countries represented"
     - number: "20%"
-      label: "Virtual Campus growth"
+      label: "increase in Figma’s Virtual Campus community"
   topics: ["Design education", "Community", "Events"]
   story: |
     I was invited as one of five undergraduate students to build the foundation of Figma’s education presence.
   highlights:
-    - "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with over 260 attendees from 8+ countries, growing Virtual Campus by 20% to 1,195 members"
+    - "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with over 260 attendees from 8+ countries, leading to a 20% increase in Figma’s Virtual Campus community, to 1,195 members"
     - "Co-led hackathon partnerships; compiled a CRM of 100 North American hackathons and created principles, strategy, and budget allocation for the upcoming cycle"
   cover: /images/projects/camp-figma/cover.jpg
   photos:
