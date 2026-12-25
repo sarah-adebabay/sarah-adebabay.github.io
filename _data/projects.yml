@@ -209,6 +209,13 @@
   role: "Inaugural Student Fellow, Figma for Education Team"
   when: "July 2020 - September 2020"
   summary: "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with 260 attendees from 8+ countries."
+  stats:
+    - number: "260"
+      label: "attendees"
+    - number: "8+"
+      label: "countries represented"
+    - number: "20%"
+      label: "Virtual Campus growth"
   topics: ["Design education", "Community", "Events"]
   story: |
     I was invited as one of five undergraduate students to build the foundation of Figma’s education presence.
