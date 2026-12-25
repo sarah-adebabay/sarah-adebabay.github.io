@@ -911,6 +911,11 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .talk-car .car-slide:nth-child(odd) > .alt-tile { transform: rotate(-0.8deg); }
 .talk-car .car-slide:nth-child(even) > .alt-tile { transform: rotate(0.8deg); }
 .talk-car .car-slide > .alt-tile:hover { transform: rotate(0); }
+/* Three talks per view on laptops and up (Sarah), two on tablets. */
+@media (min-width: 1024px) {
+  .talk-car { --car-gap: 22px; }
+  .talk-car .car-slide { flex-basis: calc((100% - 2 * var(--car-gap)) / 3); }
+}
 @media (prefers-reduced-motion: reduce) { .car-track { scroll-behavior: auto; } }
 @media print {
   .car-track { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
