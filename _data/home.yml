@@ -146,7 +146,7 @@ greetings:
 # Profile column on the left of the homepage (screens 1024px and wider). Location, LinkedIn and GitHub come from
 # site.author in _config.yml; the photo is `photo` above. Each education line shows on its own row.
 profile:
-  bio: "Learning technologies, generative AI, and education equity."
+  bio: "Designing equitable technologies that help young people learn, think critically, and develop agency."
   # School and degree get their own rows. Each degree line shows on its own line.
   school: "University of California, Berkeley"
   degree:
