@@ -258,6 +258,21 @@ button.hello:active { transform: rotate(-4deg) scale(.97); }
 .stack .brick::after { right: -26px; scale: -1 1; animation-name: snap-r; }
 @keyframes snap-l { 0% { opacity: 0; translate: 6px 0; } 35% { opacity: .85; } 100% { opacity: 0; translate: -4px 0; } }
 @keyframes snap-r { 0% { opacity: 0; translate: -6px 0; } 35% { opacity: .85; } 100% { opacity: 0; translate: 4px 0; } }
+/* The invitation: brick-site.js adds .invite to the built stack, and the top brick unclicks from its studs
+   and snaps back with the same marks. Hovering holds it still so it never dodges the cursor. */
+@keyframes pop-brick {
+  0%       { translate: 0 0; rotate: 0deg; animation-timing-function: cubic-bezier(.3,1.5,.5,1); }
+  22%, 36% { translate: 0 -20px; rotate: -4deg; scale: 1 1; animation-timing-function: cubic-bezier(.55,0,1,.6); }
+  48%      { translate: 0 0; rotate: 0deg; scale: 1 1; }
+  54%      { scale: 1.025 .9; }
+  62%, 100% { translate: 0 0; rotate: 0deg; scale: 1 1; }
+}
+@keyframes pop-l { 0%, 47% { opacity: 0; translate: 6px 0; } 54% { opacity: .85; } 68%, 100% { opacity: 0; translate: -4px 0; } }
+@keyframes pop-r { 0%, 47% { opacity: 0; translate: -6px 0; } 54% { opacity: .85; } 68%, 100% { opacity: 0; translate: 4px 0; } }
+.stack.invite .brick:first-child { animation: drop .5s calc(.17s * var(--d) + .25s) both, pop-brick 1.7s; }
+.stack.invite .brick:first-child::before { animation: pop-l 1.7s both; }
+.stack.invite .brick:first-child::after { animation: pop-r 1.7s both; }
+.stack.invite .brick:first-child:hover { animation-play-state: paused; }
 .playground .note { animation: note-in .35s ease-out backwards 1.15s; }
 /* The build waits, frozen on its first frame, until the stack is on screen (brick-site.js removes
    .hold-build), so it never plays unseen while the visitor is still in the address bar. */
@@ -282,7 +297,7 @@ button.hello:active { transform: rotate(-4deg) scale(.97); }
 .note svg { display: block; margin: 2px 0 0 54px; }
 /* The top brick starts 7.1% in from the playground's left edge (78% wide, centered, nudged left 5%),
    so the note tracks that edge and the arrow tip lands just above the top brick's left end at every width. */
-.note { top: -58px; left: calc(7.1% - 52px); }
+.note { top: -70px; left: calc(7.1% - 52px); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Layout ---------- */

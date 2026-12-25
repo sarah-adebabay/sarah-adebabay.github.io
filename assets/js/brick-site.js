@@ -41,7 +41,7 @@
 
   // ----- Start the build only when someone can see it -----
   // The stack waits (paused by .hold-build in brick.css) until the tab is visible and the stack is on
-  // screen. On desktop it then waits up to 5 more seconds, so it doesn't play while the visitor is still
+  // screen. On desktop it then waits a moment longer, so it doesn't play while the visitor is still
   // up in the browser's address bar; moving the mouse over the page, scrolling, or a key press ends the
   // wait early. It always fails open: it never needs focus, so it plays in previews and iframes too.
   (function () {
@@ -49,7 +49,7 @@
     var stack = document.querySelector('.stack');
     if (!root.classList.contains('hold-build')) return;
     if (!stack || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { root.classList.remove('hold-build'); return; }
-    var DESKTOP_WAIT_MS = 5000;
+    var DESKTOP_WAIT_MS = 1500;
     var desktop = window.matchMedia('(min-width: 1024px) and (hover: hover) and (pointer: fine)').matches;
     var onScreen = false, ready = false, done = false, timer = null;
     var cues = ['pointermove', 'pointerdown', 'wheel', 'keydown', 'touchstart'];
@@ -59,6 +59,16 @@
       root.classList.remove('hold-build');
       if (io) io.disconnect();
       cues.forEach(function (ev) { window.removeEventListener(ev, cue, true); });
+      invite();
+    }
+    // Once built, the top brick pops off its studs and snaps back, three times, to show the bricks can be
+    // pressed. Pressing any brick ends it for the rest of the visit to the page.
+    var POPS_MS = [2000, 7000, 12000];
+    function invite() {
+      var timers = POPS_MS.map(function (ms) { return setTimeout(function () { stack.classList.add('invite'); }, ms); });
+      function rest() { stack.classList.remove('invite'); }
+      stack.addEventListener('animationend', function (e) { if (e.animationName === 'pop-brick') rest(); });
+      bricks.forEach(function (b) { b.addEventListener('click', function () { timers.forEach(clearTimeout); rest(); }); });
     }
     function check() {
       if (ready || !onScreen || document.visibilityState === 'hidden') return;
@@ -74,7 +84,7 @@
     if (io) io.observe(stack); else onScreen = true;
     document.addEventListener('visibilitychange', check);
     cues.forEach(function (ev) { window.addEventListener(ev, cue, { capture: true, passive: true }); });
-    stack.addEventListener('click', release);
+    stack.addEventListener('click', release, true);
     check();
   })();
 
