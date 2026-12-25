@@ -2,15 +2,16 @@
 <h3 class="sub"{% if include.full %} id="leadership"{% endif %}>Leadership</h3>
 {% include brick/timeline.html items=site.data.leadership.leadership full=include.full %}
 {% assign lead_top = site.data.leadership.leadership | where: "top", true %}{% if lead_top.size < site.data.leadership.leadership.size %}{% include brick/see-more.html full=include.full anchor="leadership" count=site.data.leadership.leadership.size noun="roles" %}{% endif %}
-<h3 class="sub"{% if include.full %} id="other-leadership"{% endif %}>Other leadership</h3>
+{% comment %} The other roles are listed on the CV only; the home page links to them. {% endcomment %}
+{% if include.full %}<h3 class="sub" id="other-leadership">Other leadership</h3>
 <ul class="plain two-col">
-  {% for r in site.data.leadership.other %}{% if include.full or r.top %}<li><strong>{{ r.title }}</strong>{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}</li>
-  {% endif %}{% endfor %}
+  {% for r in site.data.leadership.other %}<li><strong>{{ r.title }}</strong>{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}</li>
+  {% endfor %}
 </ul>
+{% else %}{% include brick/see-more.html anchor="other-leadership" text="See other leadership roles on my CV" %}{% endif %}
 <div class="projects one">
   {% for item in projects %}{% if item.tab == 'service' %}{% if include.full or item.top %}{% include brick/project.html item=item max_topics=4 %}{% endif %}{% endif %}{% endfor %}
 </div>
-{% assign n = projects | where: "tab", "service" | size %}{% assign n = site.data.leadership.other.size | plus: n %}{% include brick/see-more.html full=include.full anchor="other-leadership" count=n noun="roles" %}
 {% if include.full %}<span class="anchor" id="speaking"></span>{% comment %} old anchor, kept so earlier links still land here {% endcomment %}{% else %}<span class="anchor" id="talks"></span>{% endif %}
 <h3 class="sub"{% if include.full %} id="talks"{% endif %}>Talks</h3>
 {% comment %} The home page carousel already holds every talk, so it needs no "See all" link. {% endcomment %}
