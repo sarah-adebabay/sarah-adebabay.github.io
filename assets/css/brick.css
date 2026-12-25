@@ -1162,6 +1162,21 @@ a.alt-tile-title:hover { color: #0055BF; }
 .alt-end-btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
 .alt-tile-date { font-style: italic; }
 
+/* Talks carousel on the home page: the alt page's talk tiles, straight, in the carousel track. Two per view on tablets
+   and small laptops, three from 1280px. The home column is narrower than the alt page, so the buttons
+   (and, at three per view, the text) are a step smaller: a tile's two buttons stay on one row and the tiles keep the alt page's proportions (Sarah). */
+.talk-car { --car-gap: 24px; }
+.talk-car .alt-tile { flex: 1; min-width: 0; }
+.talk-car .alt-tile-body { padding: 14px 14px 16px; }
+.talk-car .alt-tile-btns { gap: 6px; }
+.talk-car .alt-tile-btns .btn { font-size: .75rem; padding: 6px; gap: 3px; white-space: nowrap; }
+@media (min-width: 1280px) {
+  .talk-car .car-slide { flex-basis: calc((100% - 2 * var(--car-gap)) / 3); }
+  .talk-car .alt-tile-body { padding: 12px 12px 14px; }
+  .talk-car .alt-tile-title { font-size: .95rem; }
+  .talk-car .alt-tile-meta { font-size: .8rem; letter-spacing: -.01em; }
+}
+
 /* Alt portfolio page: Background is laid out like the CV (.cv-grid index beside the sections). Its headers use the
    home page's section names, studs and colors, one size down so they still sit under the Background title. */
 h3.alt-bg-head { font-size: 1.75rem; margin-bottom: 16px; }
