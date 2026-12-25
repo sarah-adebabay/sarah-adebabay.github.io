@@ -84,25 +84,51 @@ jump_nav:
 
 <section class="record" id="background">
   <h2>Background</h2>
-  <h3 class="sub">Education</h3>
+  <div class="cv-grid">
+  <nav class="cv-index" aria-label="Background sections">
+    <p class="lbl">In this section</p>
+    <ul>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#research">Research</a><ul><li><a href="#research-experience">Experience</a></li><li><a href="#research-programs">Programs</a></li></ul></li>
+      <li><a href="#industry-experience">Industry Experience</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+    </ul>
+  </nav>
+  <div class="cv-flow">
+  <section class="alt-bg" id="education">
+  <h3 class="alt-bg-head">Education</h3>
   <ul class="plain">
     {% for e in site.data.home.education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% include brick/scholarship.html s=e.scholarship %}</li>
     {% endfor %}
     {% for e in alt.extra_education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% if e.detail %}<p class="li-about">{{ e.detail }}</p>{% endif %}</li>
     {% endfor %}
   </ul>
-  <h3 class="sub" id="research">Research experience</h3>
+  </section>
+  <section class="alt-bg" id="research">
+  <h3 class="alt-bg-head">Research</h3>
+  <h4 class="sub" id="research-experience">Research experience</h4>
   {% include brick/timeline.html items=site.data.research.experience full=true %}
-  <h3 class="sub">Research programs</h3>
+  <h4 class="sub" id="research-programs">Research programs</h4>
   {% include brick/timeline.html items=site.data.research.programs full=true %}
-  <h3 class="sub" id="teaching">Teaching</h3>
-  {% include brick/timeline.html items=site.data.teaching.teaching full=true %}
-  <h3 class="sub" id="engineering">Experiences</h3>
+  </section>
+  <section class="alt-bg" id="industry-experience">
+  <h3 class="alt-bg-head">Industry Experience</h3>
   <ul class="plain">
     {% assign j = site.data.experience | first %}<li><strong>{{ j.title }}</strong><small>{{ j.org }}, {{ j.when }}</small></li>
     {% for b in alt.background %}<li><strong>{{ b.title }}</strong><small>{{ b.org }}{% if b.when != "" %}, {{ b.when }}{% endif %}</small>{% if b.detail %}<p class="li-about">{{ b.detail }}</p>{% endif %}</li>
     {% endfor %}
   </ul>
+  </section>
+  <section class="alt-bg" id="teaching">
+  <h3 class="alt-bg-head">Teaching</h3>
+  {% include brick/timeline.html items=site.data.teaching.teaching full=true %}
+  </section>
+  </div>
+  </div>
+  <nav class="alt-jump" aria-label="Other parts of this page">
+    <p class="lbl">Jump to another part of this page</p>
+    <ul>{% for j in page.jump_nav %}{% unless j.id == "background" %}<li><a href="#{{ j.id }}">{{ j.label }}</a></li>{% endunless %}{% endfor %}</ul>
+  </nav>
   <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
 </section>
 

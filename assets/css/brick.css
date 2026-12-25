@@ -297,7 +297,7 @@ button.hello:active { transform: rotate(-4deg) scale(.97); }
 nav.side { position: sticky; top: 28px; align-self: start; padding-top: 64px; }
 main { max-width: var(--reading); padding-bottom: 88px; }
 section { padding-top: 72px; }
-h2 {
+h2, .alt-bg-head {
   font-family: var(--display);
   font-weight: 800;
   font-size: 2.1rem;
@@ -308,9 +308,9 @@ h2 {
   padding-bottom: 22px;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23C91A09' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%23C91A09' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%23C91A09' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%23C91A09' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E") left bottom / 100px 16px no-repeat;
 }
-#research h2, #skills h2 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E"); }
-#industry-experience h2, #awards h2 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E"); }
-#teaching h2 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E"); }
+#research h2, #research .alt-bg-head, #skills h2 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%23237841' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E"); }
+#industry-experience h2, #industry-experience .alt-bg-head, #awards h2 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%230055BF' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E"); }
+#teaching h2, #teaching .alt-bg-head { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='52' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3Ccircle cx='74' cy='8' r='6' fill='%23F2CD37' stroke='%2305131D' stroke-width='2'/%3E%3C/svg%3E"); }
 h3 { font-family: var(--display); font-weight: 700; font-size: 1.2rem; margin: 0; line-height: 1.3; }
 p { margin: 0 0 16px; }
 .lede { font-size: 1.15rem; }
@@ -683,7 +683,7 @@ footer .hand { font-size: 1.3rem; }
 .nav-btn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--line); }
 .nav-btn:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--line); }
 .anchor { display: block; position: relative; top: -72px; visibility: hidden; }
-h3.sub { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 34px 0 14px; }
+h3.sub, h4.sub { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 34px 0 14px; }
 h2 + h3.sub, .kicker + * { margin-top: 0; }
 .kicker { color: var(--muted); font-weight: 600; margin: -10px 0 26px; }
 ul.plain.two-col { display: grid; }
@@ -1139,3 +1139,26 @@ a.alt-tile-title:hover { color: #0055BF; }
 /* Alt portfolio page: CV + main site buttons at the end of Background. */
 .alt-end-btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
 .alt-tile-date { font-style: italic; }
+
+/* Alt portfolio page: Background is laid out like the CV (.cv-grid index beside the sections). Its headers use the
+   home page's section names, studs and colors, one size down so they still sit under the Background title. */
+h3.alt-bg-head { font-size: 1.75rem; margin-bottom: 16px; }
+h4.sub { font-family: var(--display); font-weight: 700; line-height: 1.3; }
+.alt-bg-head + h4.sub { margin-top: 0; }
+.alt-bg { padding-top: 52px; }
+.alt-bg:first-child { padding-top: 0; }
+/* Links land with the header just under the sticky bar (which wraps to two rows on tablets). */
+.section-body .alt-bg:not(:first-child) { scroll-margin-top: 40px; }
+@media (min-width: 768px) and (max-width: 1023px) {
+  .section-body .alt-bg:not(:first-child) { scroll-margin-top: 76px; }
+  .section-body .alt-bg:first-child, .section-body .alt-bg h4[id] { scroll-margin-top: 128px; }
+}
+#background .cv-index { margin-top: 0; }
+/* Buttons at the end of Background that scroll to the other parts of the page. */
+.alt-jump { margin-top: 56px; }
+.alt-jump .lbl { font: 700 1rem var(--display); margin: 0 0 12px; }
+.alt-jump ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.alt-jump a { display: inline-block; padding: 6px 14px; border: 2px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); text-decoration: none; font: 700 .95rem var(--display); }
+.alt-jump a:hover, .alt-jump a:focus-visible { background: var(--sun); color: #05131D; }
+@media (max-width: 1023px) { #background .cv-index { margin-bottom: 32px; } }
+@media print { .alt-jump, #background .cv-index { display: none; } #background .cv-grid { display: block; } }

@@ -92,7 +92,7 @@ brick_links:
     link: "#teaching"
     link_text: "See teaching"
   - label: "Engineering"
-    link: "#engineering"
+    link: "#industry-experience"
     link_text: "See my experience"
   - label: "Research"
     link: "#research"
@@ -101,7 +101,7 @@ brick_links:
     link: "#leadership"
     link_text: "See community engagement"
 
-# Extra lines under Background > Experiences, after the latest job (newest first). when and detail are optional.
+# Extra lines under Background > Industry Experience, after the latest job (newest first). when and detail are optional.
 background: []
 
 # Extra cards under Background > Education, after the schools from _data/home.yml. detail is optional.
