@@ -66,7 +66,7 @@
     - number: "16"
       label: "volunteers trained"
     - number: "$36K+"
-      label: "raised in grants"
+      label: "raised in grants and sponsorships"
   topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
   cover: /images/projects/data-science-day/cover.jpg
   photos:
