@@ -26,7 +26,7 @@
   <div class="topbar-inner">
     <a class="brand" href="#top">Sarah Adebabay</a>
     <nav class="sectionnav" aria-label="On this page">
-      <ul class="tabs">{% for j in page.jump_nav %}<li><a href="#{{ j.id }}">{{ j.label }}</a></li>{% endfor %}</ul>
+      <ul class="tabs">{% for j in page.jump_nav %}<li><a href="#{{ j.id }}" data-tab="{{ j.id }}">{{ j.label }}</a></li>{% endfor %}</ul>
     </nav>
   </div>
 </header>{% endif %}{% endif %}
