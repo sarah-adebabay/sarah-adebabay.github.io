@@ -48,7 +48,8 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
-a { color: var(--grape); text-underline-offset: 3px; text-decoration-thickness: 2px; font-weight: 700; }
+/* Underlines run unbroken (no gaps around g, p, y) and sit just below those letters so they don't cut through them. */
+a { color: var(--grape); text-underline-offset: .28em; text-decoration-skip-ink: none; text-decoration-thickness: 2px; font-weight: 700; }
 :focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; border-radius: 6px; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 8px 12px; z-index: 10; }
 .skip:focus { left: 16px; }
@@ -654,7 +655,7 @@ footer .hand { font-size: 1.3rem; }
 
 /* ---------- Additions for the multi-page site ---------- */
 /* Project cards: the title is underlined like the alt portfolio page tiles, and its link covers the whole card. */
-.card-link { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.card-link { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; }
 .card:has(.card-link) { position: relative; }
 .card-link::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 6px; }
 .card:has(.card-link):hover .card-link { color: var(--grape); }
@@ -1194,7 +1195,7 @@ button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; 
 .alt-tile-btns .btn { font-size: .85rem; padding: 7px 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
 @media print { .alt-tile-btns { display: none; } }
 /* Featured tiles: the project title is the link (the cover links too, for mouse users). */
-a.alt-tile-title { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a.alt-tile-title { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; }
 a.alt-tile-title:hover { color: #0055BF; }
 
 /* Alt portfolio page: CV + main site buttons at the end of Background. */
