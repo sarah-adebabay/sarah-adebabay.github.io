@@ -7,10 +7,8 @@
 
 ## Project media follow-ups
 
-- [ ] KEATS: add the report PDF.
-  - Put the PDF in `/files/` and set `resources.report: /files/<name>.pdf` on the KEATS entry in `_data/projects.yml`. Then remove the Drive "Read the report" link from its `story`.
-- [ ] KEATS: add the Figma prototype link.
-  - Set `resources.prototype:` to the Figma share link (sharing set to "Anyone with the link can view"). Desktop then gets the click-to-load embed.
+- [x] KEATS: report. Done: the "Read the report" button opens the Drive link, so no PDF is needed.
+- [x] KEATS: add the Figma prototype link. Done: the "Try the prototype" button opens it in Figma.
 - [x] Penny: replace the placeholder photo. Done: the team photo is `images/projects/penny/team.jpg`.
 - [x] Data Science Day: replace the 4 placeholder photos. Done: the page shows the event flyer, `images/projects/data-science-day/cover.jpg`.
 - [ ] YedTech: upload the business proposal and pitch deck PDFs.

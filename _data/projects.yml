@@ -90,6 +90,11 @@
   when: "September 2021 - December 2021"
   summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
   topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
+  resources:
+    report: https://drive.google.com/file/d/1mdh3AiwFK1PgOrATRRN27RW4j14KuZ0U/view
+    links:
+      - label: "Try the prototype"
+        href: "https://www.figma.com/proto/5yIYUPKmBqlEDWn9YMUd1t/Dashboard---HCI?node-id=389-10236&t=JWZXJFof77OhQJHl-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=389%3A10236&show-proto-sidebar=1"
   photos:
     - src: /images/projects/keats-redesign/01.jpg
       alt: "Prototype screen: My Courses page listing modules with progress bars, a timetable panel and an approaching deadlines panel"
@@ -121,8 +126,6 @@
       fit: contain
   story: |
     - Conducted student interviews, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study
-
-    [Read the report](https://drive.google.com/file/d/1mdh3AiwFK1PgOrATRRN27RW4j14KuZ0U/view)
 
 - slug: stem-edtech-hesitancy
   title: "YedTech: STEM EdTech Hesitancy in K-12 Schools"
