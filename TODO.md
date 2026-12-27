@@ -19,14 +19,7 @@
 - [ ] Names Matter: upload the report PDF.
   - Put it in `files/` (e.g. `files/names-matter-report.pdf`), then change `resources.report` on the Names Matter entry in `_data/projects.yml` from the Drive link to `/files/names-matter-report.pdf`.
 - [ ] Names Matter: add dates (`when:`) and, if wanted, new page text.
-- [ ] Alt portfolio page: fun fact Polaroid beside "About me".
-  - Upload `images/alt/polaroid-front.jpg` (grad or work photo) and `images/alt/polaroid-back.jpg` (the fun-fact photo). Square crops best.
-  - Both are placeholders now (front is a copy of your headshot). Overwrite the two files, then in `_data/portfolio_alt.yml` update `front_alt`, `alt` and `text` under `fun_fact:` (and add `front_caption` if you want one).
-- [ ] Alt portfolio page: photos for the Talks tiles. A talk without a photo shows a Lego brick until its file is uploaded.
-  - Each talk is already set up. Just upload a photo to `images/talks/` with the name below (JPG, landscape works best; the tile crops to 2:1 on laptops):
-    - Summer Intern Alumni Panel (May 2025): `intern-panel-2025.jpg`
-    - Tech Trek (April 2025): `trek-2025.jpg`
-    - Black Engineer Week (June 2024): `engineer-week-2024.jpg`
-    - Tech Trek (April 2024): `trek-2024.jpg`
-    - Every Month Is Black History Month (April 2023): `history-month-2023.jpg`
-  - Optional: change `photo_alt:` in that talk's file in `_talks/` to say what the photo shows.
+- [x] Alt portfolio page: fun fact Polaroid beside "About me". Done: the front is the graduation photo, `images/alt/polaroid-front.jpg`, and the back is the podium photo, `images/alt/polaroid-back.jpg`. The captions and fun fact text are final too.
+- [x] Alt portfolio page: photos for the Talks tiles. Done: all five are in `images/talks/` (`intern-panel-2025.jpg`, `trek-2025.jpg`, `engineer-week-2024.jpg`, `trek-2024.jpg`, `history-month-2023.jpg`).
+- [ ] Talks photos (optional): replace the generic photo descriptions that screen readers read out.
+  - Those five talks still say "Photo from the ... talk" or similar. Change `photo_alt:` in each talk's file in `_talks/` to say what the photo shows.
