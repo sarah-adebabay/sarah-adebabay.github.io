@@ -87,7 +87,7 @@ jump_nav:
   <h2>Featured Background</h2>
   <nav class="cv-index" aria-label="Background sections">
     <div class="cv-rail">
-    <p class="lbl">In this section</p>
+    <p class="lbl">Featured Work</p>
     <ul>
       <li><a href="#education">Education</a></li>
       <li><a href="#research">Research</a><ul><li><a href="#research-experience">Experience</a></li><li><a href="#research-programs">Programs</a></li></ul></li>
