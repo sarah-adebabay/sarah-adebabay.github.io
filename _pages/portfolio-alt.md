@@ -79,7 +79,7 @@ jump_nav:
 
 <section class="record" id="leadership">
   <h2>Community Engagement</h2>
-  {% include brick/timeline.html items=site.data.leadership.leadership full=true %}
+  {% include brick/timeline.html items=site.data.leadership.leadership full=true avoid="yellow" %}
 </section>
 
 <section class="record" id="background">
@@ -109,18 +109,18 @@ jump_nav:
   <section class="alt-bg" id="research">
   <h3 class="alt-bg-head">Research</h3>
   <h4 class="sub" id="research-experience">Research Experience</h4>
-  {% include brick/timeline.html items=site.data.research.experience full=true %}
+  {% include brick/timeline.html items=site.data.research.experience full=true avoid="green" %}
   <h4 class="sub" id="research-programs">Research Programs</h4>
   {% include brick/timeline.html items=site.data.research.programs full=true %}
   </section>
   <section class="alt-bg" id="industry-experience">
   <h3 class="alt-bg-head">Industry Experience</h3>
   {% assign jobs = site.data.experience | slice: 0, 1 | concat: alt.background %}
-  {% include brick/timeline.html items=jobs full=true %}
+  {% include brick/timeline.html items=jobs full=true avoid="blue,yellow" %}
   </section>
   <section class="alt-bg" id="teaching">
   <h3 class="alt-bg-head">Teaching</h3>
-  {% include brick/timeline.html items=site.data.teaching.teaching full=true %}
+  {% include brick/timeline.html items=site.data.teaching.teaching full=true avoid="yellow" %}
   </section>
   <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
   </div>

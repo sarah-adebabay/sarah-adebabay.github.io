@@ -1,6 +1,6 @@
 {% assign projects = site.data.projects %}
 <h3 class="sub"{% if include.full %} id="research-experience"{% endif %}>Research experience</h3>
-{% include brick/timeline.html items=site.data.research.experience full=include.full %}
+{% include brick/timeline.html items=site.data.research.experience full=include.full avoid="green" %}
 {% include brick/see-more.html full=include.full anchor="research-experience" count=site.data.research.experience.size noun="experiences" %}
 <h3 class="sub"{% if include.full %} id="research-programs"{% endif %}>Research programs</h3>
 {% include brick/timeline.html items=site.data.research.programs full=include.full %}
