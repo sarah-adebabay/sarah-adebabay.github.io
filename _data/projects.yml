@@ -209,7 +209,7 @@
       label: "countries represented"
     - number: "20%"
       label: "community growth"
-  topics: ["Design education", "Community", "Events"]
+  topics: ["Design Education", "Community", "Events"]
   story: |
     I was invited as one of five undergraduate students to build the foundation of Figma’s education presence.
   highlights:
