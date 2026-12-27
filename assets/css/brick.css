@@ -893,8 +893,8 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .car-studs i:nth-child(1) { background: #C91A09; } .car-studs i:nth-child(2) { background: #F2CD37; }
 .car-studs i:nth-child(3) { background: #0055BF; } .car-studs i:nth-child(4) { background: #237841; }
 .car-end-title { font: 700 1.35rem/1.2 var(--display); border-bottom: 3px solid var(--acc, var(--sky)); padding-bottom: 2px; }
-.car-end-note { color: var(--muted); font-size: .98rem; }
-.car-end-arw { font: 700 1.6rem var(--display); transition: transform .15s ease; }
+.car-end-row { display: flex; align-items: center; gap: 12px; }
+.car-end-arw { font: 700 1.6rem/1 var(--display); transition: transform .15s ease; }
 .car-end:hover .car-end-arw, .car-end:focus-visible .car-end-arw { transform: translateX(5px); }
 /* Controls: round brick buttons either side of the position dots. Dots cycle red, yellow, blue, green so no two
    neighbors match; the ones in view are filled, the rest are outlines. */
