@@ -1,7 +1,7 @@
 {% assign projects = site.data.projects %}
 {% if include.full %}<span class="anchor" id="work"></span>{% comment %} old anchor, kept so earlier links still land here {% endcomment %}{% endif %}
 <h3 class="sub"{% if include.full %} id="industry-roles"{% endif %}>Experience</h3>
-{% include brick/timeline.html items=site.data.experience full=include.full %}
+{% include brick/timeline.html items=site.data.experience full=include.full avoid="blue" %}
 {% include brick/see-more.html full=include.full anchor="industry-roles" count=site.data.experience.size noun="experiences" %}
 <h3 class="sub"{% if include.full %} id="projects"{% endif %}>Projects</h3>
 {% if include.full %}<div class="projects">

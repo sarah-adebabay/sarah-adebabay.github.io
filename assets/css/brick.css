@@ -497,7 +497,7 @@ p { margin: 0 0 16px; }
 .section-body [id] { scroll-margin-top: 96px; }
 /* Page title with an action button beside it (CV). */
 .page-main > .page-head { max-width: none; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 16px 24px; }
-.page-head .page-title { margin-bottom: 0; }
+.page-head .page-title { margin-bottom: 0; --stud: #F2CD37; } /* the CV: the Education title below it is red */
 .page-head .btn { margin-top: 8px; text-decoration: none; }
 /* CV contents: a row of chips on phones and tablets, a sticky column on laptops. */
 .cv-index { margin: 22px 0 8px; }
@@ -702,6 +702,8 @@ footer .hand { font-size: 1.3rem; }
   .page-main { padding-top: 36px; padding-bottom: 64px; }
   .topbar-inner { padding-top: 14px; padding-bottom: 14px; }
 }
+/* Pages that open with the hero have no page title here, so the first section's own spacing is enough under the bar. */
+.page-main:has(> .section-body:first-child) { padding-top: 0; }
 
 /* ---------- Section navigation: six tabs plus CV and Contact ----------
    nav_style in _data/home.yml picks side, top, or bottom. */
@@ -950,6 +952,7 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .alt-for { font: 700 1rem var(--display); color: var(--muted); margin: -6px 0 8px; }
 .alt-todo { border: 2.5px dashed var(--line); border-radius: 8px; padding: 20px 22px; }
 .alt-todo p { margin: 6px 0 0; }
+.record#about h2 { --stud: #0055BF; } /* alt portfolio page: the title after it is red */
 #featured h2 { --stud: #237841; }
 #background h2 { --stud: #0055BF; }
 .c-yellow { --g: #F2CD37; --g-ink: #05131D; }
