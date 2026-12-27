@@ -1,0 +1,70 @@
+<script>
+/* Side index (.cv-index): highlights the entry for what is on screen and fills its line as you scroll through the sections.
+   Include it after the .cv-grid. Without JS the index is still a plain list of links. */
+(function () {
+  var nav = document.querySelector('.cv-index');
+  var rail = nav && nav.querySelector('.cv-rail');
+  var flow = document.querySelector('.cv-flow');
+  if (!rail || !flow) return;
+  var items = Array.prototype.map.call(rail.querySelectorAll('a[href^="#"]'), function (a) {
+    var top = a.closest('.cv-rail > ul > li');
+    return { link: a, head: top.querySelector('a'), target: document.getElementById(a.getAttribute('href').slice(1)) };
+  }).filter(function (i) { return i.target; });
+  if (!items.length) return;
+
+  var laptop = window.matchMedia('(min-width: 1024px)');
+  var READ = 160;     // reading line, in px from the top of the window: just below where a clicked section lands
+  var picked = null;  // the entry just clicked; it stays current until the reader scrolls, even if its section is too low on the page to reach the reading line
+  var current = null, ticking = false;
+
+  function y(el) { return el.getBoundingClientRect().top; }
+  function middle(a) { var r = a.getBoundingClientRect(); return r.top + r.height / 2 - y(rail); }
+
+  function update() {
+    ticking = false;
+    if (!laptop.matches) return;
+    // Near the end of the page the line slides down to the bottom of the window, so the last short sections get their turn.
+    var left = document.documentElement.scrollHeight - window.innerHeight - window.scrollY;
+    var line = Math.max(READ, window.innerHeight - left);
+    var idx = 0;
+    items.forEach(function (it, i) { if (y(it.target) <= line) idx = i; });
+    if (picked) idx = items.indexOf(picked);
+    var it = items[idx], next = items[idx + 1];
+
+    if (it !== current) {
+      current = it;
+      items.forEach(function (o) {
+        if (o === it) o.link.setAttribute('aria-current', 'location'); else o.link.removeAttribute('aria-current');
+        o.link.classList.toggle('on', o.link === it.head);
+      });
+      nav.classList.add('live');
+      // On short windows the index scrolls on its own; keep the current entry in view.
+      if (nav.scrollHeight > nav.clientHeight + 1) nav.scrollTop = middle(it.link) - nav.clientHeight / 2;
+    }
+    var start = y(it.target), end = next ? y(next.target) : flow.getBoundingClientRect().bottom;
+    var p = Math.min(1, Math.max(0, (line - start) / Math.max(1, end - start)));
+    // Landing on a heading should put the stud on its entry, not already past it.
+    if (picked) p = 0;
+    var from = middle(it.link), to = next ? middle(next.link) : rail.offsetHeight;
+    rail.style.setProperty('--fill', (from + (to - from) * p).toFixed(1) + 'px');
+    rail.style.setProperty('--rail', getComputedStyle(it.target).getPropertyValue('--acc').trim() || 'var(--pink)');
+  }
+  function queue() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+  function release(e) { if (picked && !(e.target.closest && e.target.closest('.cv-index'))) { picked = null; queue(); } }
+
+  items.forEach(function (it) { it.link.addEventListener('click', function () { picked = it; queue(); }); });
+  ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach(function (n) { window.addEventListener(n, release, { passive: true }); });
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  window.addEventListener('load', function () {
+    // Opened from a link to one section (such as /cv/#talks): start on that entry. A reload or Back restores the old scroll position instead.
+    var visit = performance.getEntriesByType('navigation')[0];
+    if (!visit || visit.type === 'navigate') items.forEach(function (it) { if (it.link.hash === location.hash) picked = it; });
+    queue();
+  });
+  // Section colors differ between light and dark.
+  new MutationObserver(queue).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', queue);
+  update();
+})();
+</script>
