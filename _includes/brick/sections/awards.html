@@ -1,4 +1,4 @@
-<h3 class="sub"{% if include.full %} id="awards-and-honors"{% endif %}>Awards and honors</h3>
+<h3 class="sub"{% if include.full %} id="awards-and-honors"{% endif %}>Awards and Honors</h3>
 <ul class="plain two-col">
   {% for r in site.data.awards.honors %}{% if include.full or r.top %}<li><strong>{{ r.title }}</strong>{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}{% if include.full and r.about %}<p class="li-about">{{ r.about }}</p>{% endif %}</li>
   {% endif %}{% endfor %}
