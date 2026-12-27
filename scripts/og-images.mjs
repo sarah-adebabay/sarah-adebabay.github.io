@@ -18,7 +18,7 @@ const LIVE = (process.argv[3] || 'https://sarah-adebabay.github.io').replace(/\/
 const W = 1200, H = 630;
 
 const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml',
-  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.json': 'application/json' };
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.json': 'application/json', '.woff2': 'font/woff2' };
 
 function fileFor(urlPath) {
   let p = decodeURIComponent(urlPath.split('?')[0].split('#')[0]);
@@ -60,7 +60,7 @@ const context = await browser.newContext({ viewport: { width: W, height: H }, de
 await context.route(`${LIVE}/**`, (route) => {
   const f = fileFor(new URL(route.request().url()).pathname);
   if (!f) return route.fulfill({ status: 404, body: '' });
-  return route.fulfill({ status: 200, contentType: TYPES[path.extname(f)] || 'application/octet-stream', body: fs.readFileSync(f) });
+  return route.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*' }, contentType: TYPES[path.extname(f)] || 'application/octet-stream', body: fs.readFileSync(f) });
 });
 
 let made = 0, failed = 0;

@@ -7,10 +7,14 @@ on:
   pull_request:
     paths:
       - "assets/css/**"
+      - "assets/js/**"
+      - "assets/fonts/**"
       - "_layouts/**"
       - "_includes/**"
       - "_data/**"
       - "_pages/**"
+      - "_portfolio/**"
+      - "_talks/**"
       - "_config.yml"
       - "scripts/layout-check.mjs"
       - ".github/workflows/layout-check.yml"
