@@ -636,8 +636,13 @@ footer .hand { font-size: 1.3rem; }
 }
 
 /* ---------- Additions for the multi-page site ---------- */
-.card-link { color: inherit; text-decoration: none; }
-.card-link:hover { color: var(--grape); text-decoration: underline; }
+/* Project cards: the title is underlined like the alt portfolio page tiles, and its link covers the whole card. */
+.card-link { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.card:has(.card-link) { position: relative; }
+.card-link::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 6px; }
+.card:has(.card-link):hover .card-link { color: var(--grape); }
+.card-link:focus-visible { outline: none; }
+.card-link:focus-visible::after { outline: 3px solid var(--grape); outline-offset: 3px; }
 .more { margin: 16px 0 0; }
 .stickers.small { margin-top: 14px; gap: 8px; }
 .stickers.small li { font-size: 0.8rem; padding: 3px 10px; box-shadow: 2px 2px 0 var(--line); }
