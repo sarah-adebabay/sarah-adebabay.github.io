@@ -109,20 +109,16 @@ jump_nav:
   <h4 class="sub" id="research-experience">Research Experience</h4>
   {% include brick/timeline.html items=site.data.research.experience full=true %}
   <h4 class="sub" id="research-programs">Research Programs</h4>
-  {% comment %} Dot colors carry on from one list to the next, so neighbors never match. {% endcomment %}
-  {% assign dots = site.data.research.experience.size %}{% assign shift = dots | modulo: 4 %}
-  {% include brick/timeline.html items=site.data.research.programs dots_from=shift full=true %}
+  {% include brick/timeline.html items=site.data.research.programs full=true %}
   </section>
   <section class="alt-bg" id="industry-experience">
   <h3 class="alt-bg-head">Industry Experience</h3>
   {% assign jobs = site.data.experience | slice: 0, 1 | concat: alt.background %}
-  {% assign dots = dots | plus: site.data.research.programs.size %}{% assign shift = dots | modulo: 4 %}
-  {% include brick/timeline.html items=jobs dots_from=shift full=true %}
+  {% include brick/timeline.html items=jobs full=true %}
   </section>
   <section class="alt-bg" id="teaching">
   <h3 class="alt-bg-head">Teaching</h3>
-  {% assign dots = dots | plus: jobs.size %}{% assign shift = dots | modulo: 4 %}
-  {% include brick/timeline.html items=site.data.teaching.teaching dots_from=shift full=true %}
+  {% include brick/timeline.html items=site.data.teaching.teaching full=true %}
   </section>
   <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See the full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
   </div>
