@@ -14,7 +14,7 @@ redirect_from:
 <div class="cv-grid">
 <nav class="cv-index" aria-label="On this page">
   <div class="cv-rail">
-  <p class="lbl">On This Page</p>
+  <p class="lbl">On this page</p>
   <ul>
     <li><a href="#education">Education</a></li>
     <li><a href="#research">Research</a><ul><li><a href="#research-experience">Experience</a></li><li><a href="#research-programs">Programs</a></li><li><a href="#research-projects">Projects</a></li></ul></li>

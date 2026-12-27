@@ -269,7 +269,7 @@
   story: |
     During Google's Software Product Sprint, my team built FUNdamentals, a web app that teaches early education concepts. Learners explore the alphabet, colors, and numbers, then practice with games and quizzes.
 
-    **What I Built**
+    **What I built**
 
     - The alphabet page, linked from the colors section
     - Sounds that play each letter aloud when a learner clicks it
@@ -297,7 +297,7 @@
   story: |
     Penny is an Android app that teaches financial literacy by helping young people, from middle school through college, save toward real goals: a phone, a car, or college. Kids set goals, deposit money toward them, and earn badges for good money habits. Parents can monitor their child's progress and approve transactions.
 
-    **What I Built**
+    **What I built**
 
     - The parent allowance system: adding, editing, and deleting a child's allowance, and showing it on the child's profile and the parent's detail view
     - Automatic payment setup, with confirmation steps that feed into each goal's detail page
