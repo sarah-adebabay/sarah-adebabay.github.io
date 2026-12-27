@@ -1,14 +1,14 @@
 {% assign projects = site.data.projects %}
 <h3 class="sub"{% if include.full %} id="leadership"{% endif %}>Leadership</h3>
 {% include brick/timeline.html items=site.data.leadership.leadership full=include.full %}
-{% assign lead_top = site.data.leadership.leadership | where: "top", true %}{% if lead_top.size < site.data.leadership.leadership.size %}{% include brick/see-more.html full=include.full anchor="leadership" count=site.data.leadership.leadership.size noun="roles" %}{% endif %}
-{% comment %} The other roles are listed on the CV only; the home page links to them. {% endcomment %}
+{% comment %} The other roles are listed on the CV only; the home page links to the full list. n counts every role, including those grouped under one organization. {% endcomment %}
 {% if include.full %}<h3 class="sub" id="other-leadership">Other leadership</h3>
 <ul class="plain two-col">
   {% for r in site.data.leadership.other %}<li><strong>{{ r.title }}</strong>{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}</li>
   {% endfor %}
 </ul>
-{% else %}{% include brick/see-more.html anchor="other-leadership" text="See other leadership roles on my CV" %}{% endif %}
+{% else %}{% assign n = site.data.leadership.other.size %}{% for e in site.data.leadership.leadership %}{% if e.roles %}{% assign n = n | plus: e.roles.size %}{% else %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+{% include brick/see-more.html anchor="leadership" count=n noun="leadership roles" %}{% endif %}
 <div class="projects one">
   {% for item in projects %}{% if item.tab == 'service' %}{% if include.full or item.top %}{% include brick/project.html item=item max_topics=4 %}{% endif %}{% endif %}{% endfor %}
 </div>
