@@ -1,4 +1,4 @@
-# Every project on the site, newest first (by end date). This list order is the order on the CV
+# Every project on the site, newest first (by end date), except data-science-day, which leads the research projects. This list order is the order on the CV
 # and in the home page carousels, so the two always match. Each project's own page (/portfolio/<slug>/) and the
 # alt portfolio page read from here too. slug matches the stub file in _portfolio/ and the page URL.
 #
@@ -51,6 +51,36 @@
     I delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, and worked on expanding integrations to more partners.
 
     Because the integration brought new partner data onto member profiles, I also built a data takeout service for that third-party data, handled PII and sensitive data, and kept GDPR and data compliance standards current.
+
+- slug: data-science-day
+  title: "All About STEM: Data Science Day"
+  tab: research
+  color: yellow
+  badge: "co-founded!"
+  role: "Co-Lead Organizer and Curriculum Designer"
+  when: "November 2020 - May 2021"
+  summary: "A justice-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
+  stats:
+    - number: "98"
+      label: "Black K-12 students taught"
+    - number: "16"
+      label: "volunteers trained"
+    - number: "$36K+"
+      label: "raised in grants"
+  topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
+  cover: /images/projects/data-science-day/cover.jpg
+  photos:
+    - src: /images/projects/data-science-day/cover.jpg
+      alt: "Event flyer: UC Berkeley's Black Engineering and Science Student Association (BESSA) presents All About STEM - Data Science Day! Calling all Black K-12 students."
+  highlights:
+    - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
+    - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
+    - "Co-designed with two high school students prior to the event: an original activity using US Census data to visualize income inequalities faced by marginalized communities"
+    - "Surveyed students before and after the event: many did not know what STEM stood for beforehand, and higher percentages reported excitement about pursuing STEM careers and higher education; parents shared it was the first time their children were exposed to people who looked like them in STEM"
+    - "Raised over $36,000 in grants and sponsorships for Chromebooks, hotspots, and care packages, with over $10,000 left to fund two future events"
+    - "Recruited, trained, and managed 16 volunteers to facilitate workshops"
+  story_end: |
+    Advisor: Professor Erin Murphy-Graham
 
 - slug: keats-redesign
   title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
@@ -146,36 +176,6 @@
       caption: "The survey form"
   story: |
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
-
-- slug: data-science-day
-  title: "All About STEM: Data Science Day"
-  tab: research
-  color: yellow
-  badge: "co-founded!"
-  role: "Co-Lead Organizer and Curriculum Designer"
-  when: "November 2020 - May 2021"
-  summary: "A justice-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
-  stats:
-    - number: "98"
-      label: "Black K-12 students taught"
-    - number: "16"
-      label: "volunteers trained"
-    - number: "$36K+"
-      label: "raised in grants"
-  topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
-  cover: /images/projects/data-science-day/cover.jpg
-  photos:
-    - src: /images/projects/data-science-day/cover.jpg
-      alt: "Event flyer: UC Berkeley's Black Engineering and Science Student Association (BESSA) presents All About STEM - Data Science Day! Calling all Black K-12 students."
-  highlights:
-    - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
-    - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
-    - "Co-designed with two high school students prior to the event: an original activity using US Census data to visualize income inequalities faced by marginalized communities"
-    - "Surveyed students before and after the event: many did not know what STEM stood for beforehand, and higher percentages reported excitement about pursuing STEM careers and higher education; parents shared it was the first time their children were exposed to people who looked like them in STEM"
-    - "Raised over $36,000 in grants and sponsorships for Chromebooks, hotspots, and care packages, with over $10,000 left to fund two future events"
-    - "Recruited, trained, and managed 16 volunteers to facilitate workshops"
-  story_end: |
-    Advisor: Professor Erin Murphy-Graham
 
 - slug: aep-research
   title: "Equity-Oriented Pedagogy in CS Classrooms"

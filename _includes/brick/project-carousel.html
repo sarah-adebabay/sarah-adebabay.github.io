@@ -2,7 +2,7 @@
 one at a time on phones, then an end card that links to the full list on the CV.
 include.tab = portfolio tab ("work", "research"), include.anchor = CV anchor, include.label = name read by screen readers.
 Cards here show at most the first 4 topic tags (order them by importance in _data/projects.yml); the CV and project pages show all. {% endcomment %}{% include base_path %}
-{% comment %} Order: the order of _data/projects.yml (newest first), the same as the project grids on the CV. {% endcomment %}
+{% comment %} Order: the list order in _data/projects.yml, the same as the project grids on the CV. {% endcomment %}
 {% assign all = site.data.projects | where: "tab", include.tab %}{% assign shown = all | slice: 0, 5 %}{% assign total = shown.size | plus: 1 %}
 <div class="carousel" role="region" aria-roledescription="carousel" aria-label="{{ include.label }}">
   <ul class="car-track" id="car-{{ include.tab }}" tabindex="0" aria-label="{{ include.label }}, use the arrow keys or swipe to see more">
