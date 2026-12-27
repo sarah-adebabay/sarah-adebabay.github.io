@@ -8,7 +8,7 @@
 ## Project media follow-ups
 
 - [ ] KEATS: add the report PDF.
-  - Put the PDF in `/files/` and set `resources.report: /files/<name>.pdf` on the KEATS entry in `_data/projects.yml`. Then remove the Drive "Read the report" link from its `story`.
+  - Put the PDF in `/files/` and change `resources.report` on the KEATS entry in `_data/projects.yml` from the Drive link to `/files/<name>.pdf`.
 - [ ] KEATS: add the Figma prototype link.
   - Set `resources.prototype:` to the Figma share link (sharing set to "Anyone with the link can view"). Desktop then gets the click-to-load embed.
 - [x] Penny: replace the placeholder photo. Done: the team photo is `images/projects/penny/team.jpg`.
