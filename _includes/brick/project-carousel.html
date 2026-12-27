@@ -11,9 +11,7 @@ Cards here show at most the first 4 topic tags (order them by importance in _dat
     {% endfor %}<li class="car-slide" role="group" aria-roledescription="slide" aria-label="{{ total }} of {{ total }}">
       <a class="card car-end" href="{{ base_path }}/cv/#{{ include.anchor }}">
         <span class="car-studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span class="car-end-title">See all {{ all.size }} projects</span>
-        <span class="car-end-note">Full descriptions on my CV</span>
-        <span class="car-end-arw" aria-hidden="true">→</span>
+        <span class="car-end-row"><span class="car-end-title">See all {{ all.size }} projects</span> <span class="car-end-arw" aria-hidden="true">→</span></span>
       </a>
     </li>
   </ul>
