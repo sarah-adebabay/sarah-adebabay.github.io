@@ -7,7 +7,7 @@
 #   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
-# cover: image on the home page cards and tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
+# cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # summary: the short text on cards. story: the project page text (Markdown).
 # highlights: bullet list on the project page, after story (and under highlights_title, if set).
 #   Timeline entries in research.yml / experience.yml can show the same bullets with "project: <slug>".

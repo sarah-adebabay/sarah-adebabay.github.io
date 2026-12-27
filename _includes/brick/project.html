@@ -1,7 +1,7 @@
 {% comment %} One project, from _data/projects.yml. Used by the home carousels, the CV project grids and the alt portfolio page.
 include.item = the project entry. include.style = card (default), feature (big card with facts), or alt.
-include.cover=true (home carousels) puts the project's cover image on top of a default card: cover: in _data/projects.yml, else its
-first photo; no image file, no cover. Phones hide the summary on cards with a cover.
+include.cover=true (home carousels and CV grids) puts the project's cover image on top of a default card: cover: in _data/projects.yml, else its
+first photo; no image file, no cover. The CV hides the summary on cards with a cover, and so does the home page on phones.
 Default cards leave out the dates (when:); the project's own page shows them.
 For style alt: include.note = the page's note for this project (groups, why, read, draft), include.groups = the page's group list. {% endcomment %}{% include base_path %}
 {% assign item = include.item %}{% capture url %}{{ base_path }}/portfolio/{{ item.slug }}/{% endcapture %}
