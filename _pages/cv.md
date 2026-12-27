@@ -13,6 +13,7 @@ redirect_from:
 {% assign secs = site.data.tabs | where_exp: "t", "t.id != 'about'" %}
 <div class="cv-grid">
 <nav class="cv-index" aria-label="On this page">
+  <div class="cv-rail">
   <p class="lbl">On this page</p>
   <ul>
     <li><a href="#education">Education</a></li>
@@ -23,6 +24,7 @@ redirect_from:
     <li><a href="#awards">Awards</a><ul><li><a href="#awards-and-honors">Awards and honors</a></li><li><a href="#fellowships">Fellowships</a></li></ul></li>
     <li><a href="#skills">Skills and languages</a></li>
   </ul>
+  </div>
 </nav>
 <div class="cv-flow">
 
@@ -53,3 +55,4 @@ redirect_from:
 </section>
 </div>
 </div>
+{% include brick/index-progress.html %}

@@ -86,6 +86,7 @@ jump_nav:
   <div class="cv-grid">
   <h2>Featured Background</h2>
   <nav class="cv-index" aria-label="Background sections">
+    <div class="cv-rail">
     <p class="lbl">In this section</p>
     <ul>
       <li><a href="#education">Education</a></li>
@@ -93,6 +94,7 @@ jump_nav:
       <li><a href="#industry-experience">Industry Experience</a></li>
       <li><a href="#teaching">Teaching</a></li>
     </ul>
+    </div>
   </nav>
   <div class="cv-flow">
   <section class="alt-bg" id="education">
@@ -124,6 +126,8 @@ jump_nav:
   </div>
   </div>
 </section>
+
+{% include brick/index-progress.html %}
 
 <div class="alt-contact">{% include brick/contact.html %}</div>
 
