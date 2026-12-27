@@ -21,5 +21,4 @@
 - [ ] Names Matter: add dates (`when:`) and, if wanted, new page text.
 - [x] Alt portfolio page: fun fact Polaroid beside "About me". Done: the front is the graduation photo, `images/alt/polaroid-front.jpg`, and the back is the podium photo, `images/alt/polaroid-back.jpg`. The captions and fun fact text are final too.
 - [x] Alt portfolio page: photos for the Talks tiles. Done: all five are in `images/talks/` (`intern-panel-2025.jpg`, `trek-2025.jpg`, `engineer-week-2024.jpg`, `trek-2024.jpg`, `history-month-2023.jpg`).
-- [ ] Talks photos (optional): replace the generic photo descriptions that screen readers read out.
-  - Those five talks still say "Photo from the ... talk" or similar. Change `photo_alt:` in each talk's file in `_talks/` to say what the photo shows.
+- [x] Talks photos: replace the generic photo descriptions that screen readers read out. Done: each talk's `photo_alt:` in `_talks/` now says what its photo shows.
