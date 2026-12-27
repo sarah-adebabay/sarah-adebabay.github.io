@@ -1,5 +1,7 @@
 {% comment %} One project, from _data/projects.yml. Used by the home carousels, the CV project grids and the alt portfolio page.
 include.item = the project entry. include.style = card (default), feature (big card with facts), or alt.
+include.cover=true (home carousels) puts the project's cover image on top of a default card: cover: in _data/projects.yml, else its
+first photo; no image file, no cover. Phones hide the summary on cards with a cover.
 For style alt: include.note = the page's note for this project (groups, why, read, draft), include.groups = the page's group list. {% endcomment %}{% include base_path %}
 {% assign item = include.item %}{% capture url %}{{ base_path }}/portfolio/{{ item.slug }}/{% endcapture %}
 {% if include.style == "feature" %}
@@ -26,11 +28,12 @@ For style alt: include.note = the page's note for this project (groups, why, rea
   </div>
   <p class="more"><a href="{{ url }}">See the project</a></p>
 </article>
-{% else %}
-<article class="card{% if item.todo %} todo{% endif %}">
+{% else %}{% assign cover = nil %}{% if include.cover %}{% assign cover_src = item.cover | default: item.photos[0].src %}{% assign cover = site.static_files | where: "path", cover_src | first %}{% endif %}
+<article class="card{% if item.todo %} todo{% endif %}{% if cover %} has-cover{% endif %}">
+  {% if cover %}<div class="card-cover{% unless item.cover %}{% if item.photos[0].fit %} contain{% endif %}{% endunless %}"><img src="{{ base_path }}{{ cover_src }}" alt="" loading="lazy"{% if item.cover_focus %} style="object-position: {{ item.cover_focus }}"{% endif %}></div>{% endif %}
   <h3><a class="card-link" href="{{ url }}">{{ item.title }}</a></h3>
   <p class="meta">{{ item.role }}{% if item.when %}, {{ item.when }}{% endif %}</p>
-  <p>{{ item.summary | strip_html }}</p>
+  <p class="card-summary">{{ item.summary | strip_html }}</p>
   {% if item.topics %}{% assign shown_topics = item.topics %}{% if include.max_topics %}{% assign max_t = item.card_topics | default: include.max_topics %}{% assign shown_topics = item.topics | slice: 0, max_t %}{% endif %}<ul class="stickers small" aria-label="Topics">{% for t in shown_topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
 </article>
 {% endif %}

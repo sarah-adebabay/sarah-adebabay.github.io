@@ -8,6 +8,7 @@
 #   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
+# cover: image on the home page cards and tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # summary: the short text on cards. story: the project page text (Markdown).
 # highlights: bullet list on the project page, after story (and under highlights_title, if set).
 #   Timeline entries in research.yml / experience.yml can show the same bullets with "project: <slug>".
@@ -147,7 +148,6 @@
       alt: "The Names Data Collection survey form, explaining the audit of autocorrect technology and asking for consent to record information about each person's name."
       fit: contain
       caption: "The survey form"
-  card_topics: 5 # show all tags on cards (fills the space), not just the first 4
   story: |
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
 
@@ -168,7 +168,6 @@
     - number: "$36K+"
       label: "raised in grants"
   topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
-  card_topics: 6 # show all tags on cards (fills the space), not just the first 4
   cover: /images/projects/data-science-day/cover.jpg
   photos:
     - src: /images/projects/data-science-day/cover.jpg
@@ -294,6 +293,7 @@
   when: "June 2019 - August 2019"
   summary: "An Android app that helps young people set realistic savings goals, with a parent portal for approvals and allowances."
   topics: ["Financial Literacy", "Android Development", "Java", "Youth Learning"]
+  cover_focus: top # keeps everyone's heads in the photo when a card crops it
   photos:
     - src: /images/projects/penny/team.jpg
       alt: "Sarah and three teammates standing together in front of a wall of comic book covers"
