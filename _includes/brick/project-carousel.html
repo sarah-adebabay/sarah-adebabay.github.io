@@ -7,7 +7,7 @@ Cards here show at most the first 4 topic tags (order them by importance in _dat
 {% assign all = site.data.projects | where: "tab", include.tab %}{% assign pinned = all | where_exp: "p", "p.carousel and p.carousel != true" | sort: "carousel" %}{% assign rest = all | where_exp: "p", "p.carousel == nil" %}{% assign shown = pinned | concat: rest | slice: 0, 5 %}{% assign total = shown.size | plus: 1 %}
 <div class="carousel" role="region" aria-roledescription="carousel" aria-label="{{ include.label }}">
   <ul class="car-track" id="car-{{ include.tab }}" tabindex="0" aria-label="{{ include.label }}, use the arrow keys or swipe to see more">
-    {% for item in shown %}<li class="car-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ total }}">{% include brick/project.html item=item max_topics=4 %}</li>
+    {% for item in shown %}<li class="car-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ total }}">{% include brick/project.html item=item max_topics=4 cover=true %}</li>
     {% endfor %}<li class="car-slide" role="group" aria-roledescription="slide" aria-label="{{ total }} of {{ total }}">
       <a class="card car-end" href="{{ base_path }}/cv/#{{ include.anchor }}">
         <span class="car-studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
