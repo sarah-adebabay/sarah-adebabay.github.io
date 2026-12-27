@@ -893,12 +893,15 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .car-slide:nth-child(even) > .card { transform: rotate(0.8deg); }
 .car-slide > .card:hover { transform: rotate(0) translate(-3px, -3px); box-shadow: 9px 9px 0 var(--line); }
 .car-slide > .card .stickers, .projects > .card .stickers { justify-content: center; } /* project cards on home and CV: tags centered (Sarah) */
-/* Cover image across the top of a project card in the home carousels. Phones drop the summary to keep these cards short. */
+/* Cover image across the top of a project card in the home carousels and the CV grids. The CV drops the summary, and so do the carousels on phones, to keep cards short. */
 .card-cover { margin: -22px -22px 16px; aspect-ratio: 2 / 1; border-bottom: 2.5px solid var(--line); border-radius: 5px 5px 0 0; overflow: hidden; background: var(--soft); }
 .card-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .card-cover.contain { background: #fff; }
 .card-cover.contain img { object-fit: contain; }
-@media (max-width: 767px) { .has-cover .card-summary { display: none; } }
+@media (max-width: 767px) { .car-slide > .has-cover .card-summary { display: none; } }
+/* CV: photo cards without the summary, to keep the page short (it is on the project page). Printed: summary, no photo, since lazy images may not have loaded. */
+@media screen { .projects > .has-cover .card-summary { display: none; } }
+@media print { .projects .card-cover { display: none; } }
 /* End card: a dashed "ghost brick" with four studs (red, yellow, blue, green) that links to the full list. */
 .car-end {
   display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 6px;

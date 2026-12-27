@@ -1,14 +1,13 @@
-# Every project on the site, newest first (by end date). This list order is the order on the CV.
-# The home page carousels, the CV project grids, each project's own page (/portfolio/<slug>/) and the
-# alt portfolio page all read from here. slug matches the stub file in _portfolio/ and the page URL.
+# Every project on the site, newest first (by end date), except data-science-day, which leads the research projects. This list order is the order on the CV
+# and in the home page carousels, so the two always match. Each project's own page (/portfolio/<slug>/) and the
+# alt portfolio page read from here too. slug matches the stub file in _portfolio/ and the page URL.
 #
 # tab: research or work (which section and carousel it belongs to).
-# carousel: a number pins it to the front of its home carousel (1, 2, 3...); false leaves it out of the carousel.
 # title: the project's name on cards, tiles and the CV, and in the browser tab and link previews.
 #   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
-# cover: image on the home page cards and tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
+# cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # summary: the short text on cards. story: the project page text (Markdown).
 # highlights: bullet list on the project page, after story (and under highlights_title, if set).
 #   Timeline entries in research.yml / experience.yml can show the same bullets with "project: <slug>".
@@ -53,10 +52,39 @@
 
     Because the integration brought new partner data onto member profiles, I also built a data takeout service for that third-party data, handled PII and sensitive data, and kept GDPR and data compliance standards current.
 
+- slug: data-science-day
+  title: "All About STEM: Data Science Day"
+  tab: research
+  color: yellow
+  badge: "co-founded!"
+  role: "Co-Lead Organizer and Curriculum Designer"
+  when: "November 2020 - May 2021"
+  summary: "A justice-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
+  stats:
+    - number: "98"
+      label: "Black K-12 students taught"
+    - number: "16"
+      label: "volunteers trained"
+    - number: "$36K+"
+      label: "raised in grants"
+  topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
+  cover: /images/projects/data-science-day/cover.jpg
+  photos:
+    - src: /images/projects/data-science-day/cover.jpg
+      alt: "Event flyer: UC Berkeley's Black Engineering and Science Student Association (BESSA) presents All About STEM - Data Science Day! Calling all Black K-12 students."
+  highlights:
+    - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
+    - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
+    - "Co-designed with two high school students prior to the event: an original activity using US Census data to visualize income inequalities faced by marginalized communities"
+    - "Surveyed students before and after the event: many did not know what STEM stood for beforehand, and higher percentages reported excitement about pursuing STEM careers and higher education; parents shared it was the first time their children were exposed to people who looked like them in STEM"
+    - "Raised over $36,000 in grants and sponsorships for Chromebooks, hotspots, and care packages, with over $10,000 left to fund two future events"
+    - "Recruited, trained, and managed 16 volunteers to facilitate workshops"
+  story_end: |
+    Advisor: Professor Erin Murphy-Graham
+
 - slug: keats-redesign
   title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
   tab: research
-  carousel: 2
   color: green
   role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
   when: "September 2021 - December 2021"
@@ -100,7 +128,6 @@
   title: "YedTech: STEM EdTech Hesitancy in K-12 Schools"
   tab: research
   top: true
-  carousel: 4
   color: blue
   role: "Educational Data Science and Learning Engineering Fellowship capstone"
   when: "January 2021 - August 2021"
@@ -123,7 +150,6 @@
   title: "Names Matter: An Audit of Name Recognition Technology"
   tab: research
   top: true
-  carousel: 3
   color: black
   role: "UC Berkeley CS 194-100, group project"
   when: "January 2021 - May 2021"
@@ -151,42 +177,10 @@
   story: |
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
 
-- slug: data-science-day
-  title: "All About STEM: Data Science Day"
-  tab: research
-  carousel: 1
-  color: yellow
-  badge: "co-founded!"
-  role: "Co-Lead Organizer and Curriculum Designer"
-  when: "November 2020 - May 2021"
-  summary: "A justice-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
-  stats:
-    - number: "98"
-      label: "Black K-12 students taught"
-    - number: "16"
-      label: "volunteers trained"
-    - number: "$36K+"
-      label: "raised in grants"
-  topics: ["Curriculum Design", "K-12 Data Science Education", "Co-Design", "Mixed Methods Research", "Justice-Centered Computing", "Data Ethics"]
-  cover: /images/projects/data-science-day/cover.jpg
-  photos:
-    - src: /images/projects/data-science-day/cover.jpg
-      alt: "Event flyer: UC Berkeley's Black Engineering and Science Student Association (BESSA) presents All About STEM - Data Science Day! Calling all Black K-12 students."
-  highlights:
-    - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
-    - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
-    - "Co-designed with two high school students prior to the event: an original activity using US Census data to visualize income inequalities faced by marginalized communities"
-    - "Surveyed students before and after the event: many did not know what STEM stood for beforehand, and higher percentages reported excitement about pursuing STEM careers and higher education; parents shared it was the first time their children were exposed to people who looked like them in STEM"
-    - "Raised over $36,000 in grants and sponsorships for Chromebooks, hotspots, and care packages, with over $10,000 left to fund two future events"
-    - "Recruited, trained, and managed 16 volunteers to facilitate workshops"
-  story_end: |
-    Advisor: Professor Erin Murphy-Graham
-
 - slug: aep-research
   title: "Equity-Oriented Pedagogy in CS Classrooms"
   # No tab: not listed as a project. Its highlights feed the D4E Lab entry in the Research timeline.
   top: true
-  carousel: false
   color: red
   role: "Adaptive Equity-Oriented Pedagogy (AEP) Researcher and Consultant, Design for Equity (D4E) Lab, UC Berkeley"
   when: "August 2018 - May 2019"
@@ -215,7 +209,7 @@
       label: "countries represented"
     - number: "20%"
       label: "community growth"
-  topics: ["Design education", "Community", "Events"]
+  topics: ["Design Education", "Community", "Events"]
   story: |
     I was invited as one of five undergraduate students to build the foundation of Figma’s education presence.
   highlights:
