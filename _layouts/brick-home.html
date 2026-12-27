@@ -41,7 +41,7 @@
       <h2>About</h2>
       {% for para in h.about %}<p{% if forloop.first %} class="lede"{% endif %}>{{ para }}</p>
       {% endfor %}
-      <h3 class="sub">Research interests</h3>
+      <h3 class="sub">Research Interests</h3>
       <ul class="stickers" aria-label="Research interests">
         {% for i in h.interests %}<li>{{ i }}</li>{% endfor %}
       </ul>

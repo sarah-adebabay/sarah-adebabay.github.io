@@ -7,7 +7,7 @@ to show only those; a value of "TODO" shows a greyed-out button that links nowhe
         <div class="contact-body">
         {% assign g0 = h.greetings[0] %}
         <div class="greet-box{% if g0.note == nil or g0.note == "" %} solo{% endif %}">
-        <h2 aria-label="Say hello">
+        <h2 aria-label="Say Hello">
           <span class="greet" aria-hidden="true">{{ h.greetings[0].text }}</span>
           {% for g in h.greetings %}{% if g.fingerspell %}<span class="spell" aria-hidden="true" hidden>{% for c in g.fingerspell %}<img src="{{ base_path }}/assets/asl/{{ c }}.png" alt="" class="hand-{{ c }}">{% endfor %}</span>{% endif %}{% endfor %}
         </h2>

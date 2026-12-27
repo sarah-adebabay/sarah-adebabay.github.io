@@ -2,7 +2,7 @@
 <h3 class="sub"{% if include.full %} id="leadership"{% endif %}>Leadership</h3>
 {% include brick/timeline.html items=site.data.leadership.leadership full=include.full avoid="red" %}
 {% comment %} The other roles are listed on the CV only; the home page links to the full list. n counts every role, including those grouped under one organization. {% endcomment %}
-{% if include.full %}<h3 class="sub" id="other-leadership">Other leadership</h3>
+{% if include.full %}<h3 class="sub" id="other-leadership">Other Leadership</h3>
 <ul class="plain two-col">
   {% for r in site.data.leadership.other %}<li><strong>{{ r.title }}</strong>{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}</li>
   {% endfor %}

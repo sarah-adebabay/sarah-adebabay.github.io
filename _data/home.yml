@@ -99,7 +99,7 @@ photo_spot: left
 
 # The photo brick on top of the stack; tapping it opens this card.
 me:
-  label: "That's me!"
+  label: "That's Me!"
   text: "Software engineer turned learning technologist, building tools for and with young people."
   link: "#research"
   link_text: "More about me"
@@ -133,7 +133,7 @@ bricks:
 
 # Greetings that rotate in the contact block. The first one shows when motion is reduced.
 greetings:
-  - text: "Say hello!"
+  - text: "Say Hello!"
     note: ""
   - text: "ሰላም!"
     note: "Selam, hello in Amharic"

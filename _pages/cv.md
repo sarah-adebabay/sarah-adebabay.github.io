@@ -14,15 +14,15 @@ redirect_from:
 <div class="cv-grid">
 <nav class="cv-index" aria-label="On this page">
   <div class="cv-rail">
-  <p class="lbl">On this page</p>
+  <p class="lbl">On This Page</p>
   <ul>
     <li><a href="#education">Education</a></li>
     <li><a href="#research">Research</a><ul><li><a href="#research-experience">Experience</a></li><li><a href="#research-programs">Programs</a></li><li><a href="#research-projects">Projects</a></li></ul></li>
     <li><a href="#industry-experience">Industry Experience</a><ul><li><a href="#industry-roles">Experience</a></li><li><a href="#projects">Projects</a></li></ul></li>
-    <li><a href="#teaching">Teaching</a><ul><li><a href="#mentorship">Mentorship</a></li><li><a href="#teaching-curriculum">Teaching &amp; curriculum</a></li></ul></li>
-    <li><a href="#service">Service</a><ul><li><a href="#leadership">Leadership</a></li><li><a href="#other-leadership">Other leadership</a></li><li><a href="#talks">Talks</a></li></ul></li>
-    <li><a href="#awards">Awards</a><ul><li><a href="#awards-and-honors">Awards and honors</a></li><li><a href="#fellowships">Fellowships</a></li></ul></li>
-    <li><a href="#skills">Skills and languages</a></li>
+    <li><a href="#teaching">Teaching</a><ul><li><a href="#mentorship">Mentorship</a></li><li><a href="#teaching-curriculum">Teaching &amp; Curriculum</a></li></ul></li>
+    <li><a href="#service">Service</a><ul><li><a href="#leadership">Leadership</a></li><li><a href="#other-leadership">Other Leadership</a></li><li><a href="#talks">Talks</a></li></ul></li>
+    <li><a href="#awards">Awards</a><ul><li><a href="#awards-and-honors">Awards and Honors</a></li><li><a href="#fellowships">Fellowships</a></li></ul></li>
+    <li><a href="#skills">Skills and Languages</a></li>
   </ul>
   </div>
 </nav>
@@ -45,11 +45,11 @@ redirect_from:
 {% endfor %}
 
 <section class="record" id="skills">
-  <h2>Skills and languages</h2>
+  <h2>Skills and Languages</h2>
   <ul class="plain two-col">
-    <li><strong>Data and analytics</strong><small>Pandas, NumPy, scikit-learn, PyTorch, Stata, Jupyter, matplotlib, seaborn, Spark, Kafka, Grafana</small></li>
-    <li><strong>Programming and design</strong><small>Python, SQL, Java, JavaScript, REST APIs, Docker, Git, Figma</small></li>
-    <li><strong>AI tools</strong><small>Claude Code, Cursor, Windsurf, Replit</small></li>
+    <li><strong>Data and Analytics</strong><small>Pandas, NumPy, scikit-learn, PyTorch, Stata, Jupyter, matplotlib, seaborn, Spark, Kafka, Grafana</small></li>
+    <li><strong>Programming and Design</strong><small>Python, SQL, Java, JavaScript, REST APIs, Docker, Git, Figma</small></li>
+    <li><strong>AI Tools</strong><small>Claude Code, Cursor, Windsurf, Replit</small></li>
     <li><strong>Languages</strong><small>American Sign Language (Intermediate), Amharic (Intermediate), Spanish (Beginner)</small></li>
   </ul>
 </section>
