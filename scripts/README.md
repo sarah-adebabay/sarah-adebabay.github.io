@@ -33,6 +33,9 @@ checks that the layout holds together at each width:
 - from 1024px up, the brick stack sits beside the intro, not below it
 - the hero, nav bar and page content start at the same left edge
 
+It also opens every built page and fails if loading it contacts any other site (fonts, scripts, thumbnails),
+so visitors' IP addresses are never sent to another company. Videos load only after a click.
+
 It runs on every pull request that touches the design (`.github/workflows/layout-check.yml`).
 The screenshots are attached to the run as the `layout-shots` artifact and the results
 appear in the run summary. To run it locally:

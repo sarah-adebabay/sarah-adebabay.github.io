@@ -105,7 +105,7 @@ for (const width of WIDTHS) {
   await context.route(`${LIVE}/**`, (route) => {
     const f = fileFor(new URL(route.request().url()).pathname);
     if (!f) return route.fulfill({ status: 404, body: '' });
-    return route.fulfill({ status: 200, contentType: TYPES[path.extname(f)] || 'application/octet-stream', body: fs.readFileSync(f) });
+    return route.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*' }, contentType: TYPES[path.extname(f)] || 'application/octet-stream', body: fs.readFileSync(f) });
   });
   for (const [name, urlPath] of PAGES) {
     if (!fileFor(urlPath)) continue;
@@ -124,11 +124,47 @@ for (const width of WIDTHS) {
   await context.close();
 }
 
+// Privacy: loading a page must never contact another company (that would hand over the visitor's IP address).
+// Opens every built page, scrolls through it, and fails if anything was requested from outside the site.
+function htmlPages(dir) {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
+    const f = path.join(dir, d.name);
+    return d.isDirectory() ? htmlPages(f) : d.name.endsWith('.html') ? [f] : [];
+  });
+}
+const privacy = [];
+const ctx = await browser.newContext({ viewport: { width: 1440, height: SHOT_HEIGHT } });
+let outside = new Set();
+await ctx.route('**/*', (route) => {
+  const url = new URL(route.request().url());
+  if (url.protocol === 'data:' || url.protocol === 'blob:' || url.origin === LOCAL) return route.continue();
+  if (url.origin !== new URL(LIVE).origin) { outside.add(url.origin); return route.abort(); }
+  const f = fileFor(url.pathname);
+  if (!f) return route.fulfill({ status: 404, body: '' });
+  return route.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*' }, contentType: TYPES[path.extname(f)] || 'application/octet-stream', body: fs.readFileSync(f) });
+});
+for (const file of htmlPages(SITE)) {
+  const urlPath = '/' + path.relative(SITE, file).split(path.sep).join('/');
+  if (/http-equiv="refresh"/i.test(fs.readFileSync(file, 'utf8'))) continue; // redirect stubs
+  outside = new Set();
+  const page = await ctx.newPage();
+  await page.goto(LOCAL + urlPath, { waitUntil: 'load', timeout: 30000 });
+  await page.evaluate(async () => {
+    for (let y = 0; y < document.body.scrollHeight; y += 900) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); }
+  });
+  await page.waitForLoadState('networkidle').catch(() => {});
+  if (outside.size) privacy.push(`${urlPath} contacted ${[...outside].join(', ')}`);
+  console.log(`${outside.size ? 'FAIL' : 'ok  '} ${urlPath} outside requests: ${[...outside].join(', ') || 'none'}`);
+  await page.close();
+}
+failures += privacy.length;
+
 await browser.close();
 server.close();
 
 const report = ['# Layout check', '', `Widths: ${WIDTHS.join(', ')}px. ${failures ? `**${failures} problem(s) found.**` : 'All checks passed.'}`, '',
   '| Page | Width | Result |', '| --- | --- | --- |',
-  ...rows.map((r) => `| ${r.name} | ${r.width}px | ${r.problems.length ? r.problems.join('<br>') : 'ok'} |`), ''];
+  ...rows.map((r) => `| ${r.name} | ${r.width}px | ${r.problems.length ? r.problems.join('<br>') : 'ok'} |`), '',
+  '## Outside requests on load', '', ...(privacy.length ? privacy.map((p) => `- ${p}`) : ['None. No page contacts another site when it loads.']), ''];
 fs.writeFileSync(path.join(OUT, 'report.md'), report.join('\n'));
 if (failures) process.exit(1);

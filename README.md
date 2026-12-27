@@ -12,3 +12,4 @@ SEO tags, sitemap, RSS feed, and the GitHub deploy workflow) with a **custom lay
 
 - Site engine: [Academic Pages](https://github.com/academicpages/academicpages.github.io), MIT License.
 - ASL fingerspelling illustrations in `assets/asl/`: adapted (colored) from [All the Ways](https://github.com/davidlwatsonjr/alltheways), MIT License (see `assets/asl/LICENSE`).
+- Fonts in `assets/fonts/brick/`: Bricolage Grotesque, Caveat, Nunito Sans and Noto Sans Ethiopic, SIL Open Font License 1.1 (license files alongside).
