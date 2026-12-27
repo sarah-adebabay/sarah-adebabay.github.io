@@ -10,7 +10,7 @@ redirect_from:
 ---
 
 {% include base_path %}
-{% assign secs = site.data.tabs | where_exp: "t", "t.id != 'about'" %}
+{% assign secs = site.data.tabs | where_exp: "t", "t.id != 'about' and t.id != 'education'" %}
 <div class="cv-grid">
 <nav class="cv-index" aria-label="On this page">
   <div class="cv-rail">

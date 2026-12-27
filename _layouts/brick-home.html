@@ -34,26 +34,24 @@
 
     {% comment %}
     ABOUT SECTION HIDDEN (2026-11-25) until Sarah rewrites her bio.
-    To restore: delete this comment wrapper, uncomment `about:` and `interests:` in _data/home.yml,
+    To restore: delete this comment wrapper, uncomment `about:` in _data/home.yml,
     and uncomment the About entry in _data/tabs.yml.
-    Education lives inside this section, so it is hidden on the home page too (the CV still shows it).
     <section id="about">
       <h2>About</h2>
       {% for para in h.about %}<p{% if forloop.first %} class="lede"{% endif %}>{{ para }}</p>
       {% endfor %}
-      <h3 class="sub">Research Interests</h3>
-      <ul class="stickers" aria-label="Research interests">
-        {% for i in h.interests %}<li>{{ i }}</li>{% endfor %}
-      </ul>
-      <h3 class="sub">Education</h3>
+      {{ content }}
+    </section>
+    {% endcomment %}
+
+    <section id="education">
+      <h2>Education</h2>
       <ul class="plain">
         {% for e in h.education %}<li class="edu"><div class="edu-top"><strong>{{ e.school }}</strong><small>{{ e.degree }}</small><small class="edu-when">{{ e.dates }}</small></div>{% include brick/scholarship.html s=e.scholarship %}</li>
         {% endfor %}
       </ul>
       {% include brick/see-more.html anchor="education" count=h.education.size noun="schools" %}
-      {{ content }}
     </section>
-    {% endcomment %}
 
     <section id="research">
       <span class="anchor" id="projects"></span>

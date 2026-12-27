@@ -2,6 +2,8 @@
 # About is hidden until Sarah rewrites her bio. Uncomment to restore.
 # - id: about
 #   label: "About"
+- id: education
+  label: "Education"
 - id: research
   label: "Research"
 - id: industry-experience

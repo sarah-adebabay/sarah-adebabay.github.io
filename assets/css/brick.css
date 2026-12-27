@@ -481,7 +481,7 @@ p { margin: 0 0 16px; }
 .sch-plus { width: 11px; height: 11px; flex: none; margin-left: 2px; }
 .sch[aria-expanded="true"] .sch-plus { transform: rotate(45deg); }
 /* "See all N things" link under each home subsection, underlined in the section's stud color. */
-#about, #service { --acc: var(--pink); } #research, #skills { --acc: var(--mint); } #industry-experience, #awards { --acc: var(--sky); } #teaching { --acc: var(--sun); }
+#about, #education, #service { --acc: var(--pink); } #research, #skills { --acc: var(--mint); } #industry-experience, #awards { --acc: var(--sky); } #teaching { --acc: var(--sun); }
 .sub-more { margin: 16px 0 0; }
 .timeline + .sub-more { margin-top: 4px; }
 .sub-more a { font: 700 .98rem var(--display); color: var(--ink); text-decoration: none; border-bottom: 3px solid var(--acc); padding-bottom: 1px; }
@@ -489,11 +489,11 @@ p { margin: 0 0 16px; }
 .sub-more .arw { display: inline-block; margin-left: 5px; transition: transform .15s ease; }
 .sub-more a:hover .arw, .sub-more a:focus-visible .arw { transform: translateX(3px); }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) #about, :root:not([data-theme="light"]) #service { --acc: #FF7A6B; }
+  :root:not([data-theme="light"]) #about, :root:not([data-theme="light"]) #education, :root:not([data-theme="light"]) #service { --acc: #FF7A6B; }
   :root:not([data-theme="light"]) #research, :root:not([data-theme="light"]) #skills { --acc: #6FCB8D; }
   :root:not([data-theme="light"]) #industry-experience, :root:not([data-theme="light"]) #awards { --acc: #6FA8FF; }
 }
-:root[data-theme="dark"] #about, :root[data-theme="dark"] #service { --acc: #FF7A6B; }
+:root[data-theme="dark"] #about, :root[data-theme="dark"] #education, :root[data-theme="dark"] #service { --acc: #FF7A6B; }
 :root[data-theme="dark"] #research, :root[data-theme="dark"] #skills { --acc: #6FCB8D; }
 :root[data-theme="dark"] #industry-experience, :root[data-theme="dark"] #awards { --acc: #6FA8FF; }
 .page-main > .section-body { max-width: none; margin-top: 12px; }
