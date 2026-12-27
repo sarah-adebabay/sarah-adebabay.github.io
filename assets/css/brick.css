@@ -519,7 +519,7 @@ p { margin: 0 0 16px; }
   .cv-index .cv-rail > ul { display: grid; gap: 12px; }
   .cv-index .cv-rail > ul > li > a { padding: 0; border: 0; background: none; font-size: 1rem; }
   .cv-index .cv-rail > ul > li > a:hover { color: var(--grape); }
-  .cv-index ul ul { display: grid; gap: 4px; margin: 6px 0 0; }
+  .cv-index ul ul { display: grid; gap: 4px; margin: 6px 0 0; padding-left: 16px; } /* indented under their section */
   .cv-index ul ul a { color: var(--muted); font-weight: 600; font-size: .9rem; text-decoration: none; }
   .cv-index ul ul a:hover { color: var(--grape); text-decoration: underline; }
   /* Scroll progress (index-progress.html): the line fills in the section's color behind a stud, and the current entry stands out. */
