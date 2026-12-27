@@ -2,6 +2,7 @@
 Used by the home page and, with hero: true in front matter, by other pages (brick-page layout).
 include.thesis = intro text (default: thesis in _data/home.yml); include.contact = Say hello link (default #contact); include.site_link = true swaps Say hello for a link to the home page. include.links = optional list of {label, link, link_text} that replaces a brick's link on that page (label "me" = the photo brick). {% endcomment %}{% include base_path %}{% assign h = site.data.home %}
 <header class="hero">
+  <svg class="hero-grid" aria-hidden="true" focusable="false"><line x1="0" y1="0" x2="100%" y2="0"/><line x1="0" y1="0" x2="0" y2="100%"/></svg>
   <div class="hero-inner">
     <div>
       <div class="hello-row">
