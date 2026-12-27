@@ -1,6 +1,7 @@
 # Leadership experience and other leadership, newest first. Shown in the Service section.
 # An entry with "roles" groups several roles under one organization.
 # Entries marked "top: true" show on the home page (up to 6 per section, with every bullet); every entry is on the CV page.
+# The "other" list shows on the CV page only; the home page links to it.
 leadership:
   - org: "Black Engineering and Science Student Association (BESSA), UC Berkeley’s NSBE Chapter"
     top: true
@@ -25,7 +26,6 @@ other:
   - title: "Games Production Assistant, SUPERB Productions"
     detail: "2019 - 2021"
   - title: "Staff Member (Diversity in STEM), Associated Students of the University of California (ASUC)"
-    top: true
     detail: "2019 - 2020"
   - title: "Treasurer, Somali, Ethiopian, Eritrean, South Sudanese, and Sudanese Association (SEESSA)"
     detail: "2018 - 2019"
