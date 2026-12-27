@@ -112,7 +112,7 @@ brick_caption: "Four pieces of my story. Click one to learn more!"
 bricks:
   - label: "Teaching"
     color: red
-    text: "I’ve taught math from middle school algebra to college calculus. I also co-led and designed the curriculum for All About STEM: Data Science Day, which reached 98 K-12 students."
+    text: "I’ve taught math from middle school geometry to college calculus. I also co-led and designed the curriculum for All About STEM: Data Science Day, which reached 98 K-12 students."
     link: "#teaching"
     link_text: "See teaching"
   - label: "Engineering"
