@@ -180,23 +180,6 @@
   story: |
     - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
 
-- slug: aep-research
-  title: "Equity-Oriented Pedagogy in CS Classrooms"
-  # No tab: not listed as a project. Its highlights feed the D4E Lab entry in the Research timeline.
-  top: true
-  color: red
-  role: "Adaptive Equity-Oriented Pedagogy (AEP) Researcher and Consultant, Design for Equity (D4E) Lab, UC Berkeley"
-  when: "August 2018 - May 2019"
-  summary: "Mixed-methods research on Adaptive Equity-Oriented Pedagogy (AEP) in computer science courses, from classroom field notes to significance testing in Stata."
-  topics: ["Learning sciences", "Mixed methods", "Equity"]
-  story: |
-    With UC Berkeley's Design for Equity (D4E) Lab, I studied Adaptive Equity-Oriented Pedagogy (AEP) in computer science classrooms.
-  highlights:
-    - "Researched AEP’s effectiveness in reducing stereotype threat and boosting academic achievement in undergraduate STEM courses; advised EECS faculty on applying AEP"
-    - "Recorded qualitative field notes in classes and coded them for student-instructor interactions and student engagement"
-    - "Conducted statistical analyses in Stata comparing AEP and control classroom test scores"
-    - "Translated mixed-methods findings, including student surveys, into weekly feedback to adapt instruction"
-
 - slug: camp-figma
   title: "Camp Figma: A Global Design Jam for Joy and Accessibility"
   tab: work
