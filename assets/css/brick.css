@@ -58,12 +58,15 @@ a { color: var(--grape); text-underline-offset: .28em; text-decoration-skip-ink:
 /* ---------- Hero ---------- */
 .hero {
   background-color: var(--hero);
-  background-image:
-    linear-gradient(var(--hero-grid) 1.5px, transparent 1.5px),
-    linear-gradient(90deg, var(--hero-grid) 1.5px, transparent 1.5px);
-  background-size: 32px 32px;
+  position: relative; isolation: isolate;
   overflow: hidden;
 }
+/* The 32px grid behind the hero, drawn as two dashed lines thick enough to cover it, each dash being one grid line.
+   It is an SVG rather than a tiled background gradient because Safari on Mac can drop the tiled one when it redraws
+   the hero, leaving the background plain. */
+.hero-grid { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+.hero-grid line { stroke: var(--hero-grid); stroke-width: 8000px; stroke-dasharray: 1.5 30.5; shape-rendering: crispEdges; }
+@media (max-resolution: 1.49dppx) { .hero-grid line { stroke-dasharray: 1 31; } } /* standard screens can't show half a pixel, so the line is one pixel there */
 .hero-inner {
   max-width: var(--container);
   margin: 0 auto;
@@ -648,6 +651,7 @@ footer .hand { font-size: 1.3rem; }
 }
 @media print {
   .hero { background: none; }
+  .hero-grid { display: none; }
   .sectionnav, .theme-toggle, .actions, .playground { display: none; }
   .wrap { grid-template-columns: 1fr; }
   .card, .plain > li, .contact { box-shadow: none; }
