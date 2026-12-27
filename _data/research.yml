@@ -13,7 +13,11 @@ experience:
     org: "Design for Equity (D4E) Lab, UC Berkeley"
     where: "Berkeley, California"
     when: "August 2018 - May 2019"
-    project: aep-research
+    bullets:
+      - "Researched AEP’s effectiveness in reducing stereotype threat and boosting academic achievement in undergraduate STEM courses; advised EECS faculty on applying AEP"
+      - "Recorded qualitative field notes in classes and coded them for student-instructor interactions and student engagement"
+      - "Conducted statistical analyses in Stata comparing AEP and control classroom test scores"
+      - "Translated mixed-methods findings, including student surveys, into weekly feedback to adapt instruction"
 programs:
   - title: "Educational Data Science and Learning Engineering Fellow"
     top: true
