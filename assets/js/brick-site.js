@@ -170,7 +170,7 @@
 // Highlight the section tab for whatever is on screen, show how far through it you are,
 // and keep the active tab visible in the phone top bar.
 (function () {
-  var bar = document.querySelector('.bar-top, .bar-bottom, nav.side');
+  var bar = document.querySelector('.bar-top, .bar-bottom, .jumpbar, nav.side');
   var links = Array.prototype.slice.call(document.querySelectorAll('.sectionnav .tabs a[data-tab]'));
   if (!bar || !links.length) return;
   var sections = links.map(function (a) { return document.getElementById(a.dataset.tab); });
