@@ -14,8 +14,7 @@
 - [ ] YedTech: upload the business proposal and pitch deck PDFs.
   - Put them in `/files/` (e.g. `files/yedtech-proposal.pdf` and `files/yedtech-pitch-deck.pdf`). Then add `resources.pdfs` to the YedTech entry in `_data/projects.yml`, each with a `label` ("Read the proposal", "View the pitch deck") and `src`.
 - [ ] YedTech (optional): send numbers for metric bricks (e.g. teachers interviewed, competitors analyzed).
-- [ ] Names Matter: upload the report PDF.
-  - Put it in `files/` (e.g. `files/names-matter-report.pdf`), then change `resources.report` on the Names Matter entry in `_data/projects.yml` from the Drive link to `/files/names-matter-report.pdf`.
+- [x] Names Matter: report. Done: the "Read the report" button opens the Drive link on purpose, so no PDF is needed.
 - [ ] Names Matter: add dates (`when:`) and, if wanted, new page text.
 - [x] Alt portfolio page: fun fact Polaroid beside "About me". Done: the front is the graduation photo, `images/alt/polaroid-front.jpg`, and the back is the podium photo, `images/alt/polaroid-back.jpg`. The captions and fun fact text are final too.
 - [x] Alt portfolio page: photos for the Talks tiles. Done: all five are in `images/talks/` (`intern-panel-2025.jpg`, `trek-2025.jpg`, `engineer-week-2024.jpg`, `trek-2024.jpg`, `history-month-2023.jpg`).
