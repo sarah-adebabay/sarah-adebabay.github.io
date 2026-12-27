@@ -23,7 +23,7 @@ tagline:
   - Community Builder
 thesis: "I'm a UC Berkeley Computer Science graduate (minor in Education) with four years of experience as a software engineer at LinkedIn, building backend APIs and LLM integrations, and a background in education research, user design, teaching, mentoring, and curriculum development."
 
-# About section text, hidden until Sarah rewrites her bio (see TODO.md).
+# About section text, hidden until Sarah rewrites her bio.
 # Used only by the About section in _layouts/brick-home.html. Uncomment both lists to restore.
 # about:
 #   - "I work where software engineering meets the learning sciences. I spent four years as a backend engineer at LinkedIn, building APIs and LLM-powered features used at scale. My longer arc is education: designing generative AI tools that help young people ask their own questions, test their own ideas, and use data to speak up about their world, and working with schools so those tools are adopted and sustained."

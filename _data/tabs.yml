@@ -1,5 +1,5 @@
 # The six sections in the site navigation, in order. id is the anchor on the home page.
-# About is hidden until Sarah rewrites her bio (see TODO.md). Uncomment to restore.
+# About is hidden until Sarah rewrites her bio. Uncomment to restore.
 # - id: about
 #   label: "About"
 - id: research
