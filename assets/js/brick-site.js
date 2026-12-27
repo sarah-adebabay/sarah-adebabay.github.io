@@ -272,3 +272,20 @@
     update();
   });
 })();
+
+// Section and page titles: when a title wraps, its box is wider than its longest line. --stud-trim is that difference,
+// so the row of studs under the title ends where the text does. Without this script the row just runs to the box edge.
+(function () {
+  var titles = Array.prototype.slice.call(document.querySelectorAll('h2, .alt-bg-head, .page-title'));
+  function trim() {
+    var gaps = titles.map(function (t) {
+      var range = document.createRange(); range.selectNodeContents(t);
+      var ends = Array.prototype.map.call(range.getClientRects(), function (r) { return r.right; });
+      return ends.length ? Math.max(0, t.getBoundingClientRect().right - Math.max.apply(null, ends)) : 0;
+    });
+    titles.forEach(function (t, i) { t.style.setProperty('--stud-trim', gaps[i] + 'px'); });
+  }
+  trim();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(trim);
+  window.addEventListener('resize', trim);
+})();
