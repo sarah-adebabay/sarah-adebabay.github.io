@@ -219,11 +219,11 @@
   photos:
     - src: /images/projects/camp-figma/01.jpg
       alt: "Camp Figma banner: colorful design shapes above the words Camp Figma, Let's create together, Figma's Design Jam"
-      caption: "Camp Figma, Figma's design jam"
+      caption: "Event banner"
       fit: contain
     - src: /images/projects/camp-figma/02.jpg
       alt: "Four Camp Figma badges in blue, orange, green and purple with mountains, a pen tool and the dates Aug 22 - 23"
-      caption: "Camp Figma badges"
+      caption: "Event badges"
       fit: contain
   resources:
     links:
@@ -249,7 +249,7 @@
     - src: /images/projects/fundamentals/alphabet-poster.jpg
       video: /images/projects/fundamentals/alphabet.mp4
       alt: "Video: clicking letters on the alphabet page, each one playing its sound"
-      caption: "Alphabet page: click a letter to hear it (with sound)"
+      caption: "Interactive alphabet: click a letter to hear its sound"
       fit: contain
     - src: /images/projects/fundamentals/03.jpg
       alt: "Alphabet Soup quiz with an audio player and four letter tiles to choose from"
@@ -257,11 +257,11 @@
       fit: contain
     - src: /images/projects/fundamentals/04.jpg
       alt: "Colors page: eight color tiles from red to black with a Test Me button"
-      caption: "Colors page"
+      caption: "Colors"
       fit: contain
     - src: /images/projects/fundamentals/05.jpg
       alt: "Numbers page: tiles for the numbers 1 to 10 with a Test Me button"
-      caption: "Numbers page"
+      caption: "Numbers"
       fit: contain
   story: |
     As part of Google's Software Product Sprint (SPS), a program for high-potential aspiring technologists, my team and I designed and built FUNdamentals, a website that teaches young children the alphabet, colors, and numbers through interactive pages and games.
