@@ -7,7 +7,7 @@
   when: "August 2022 - September 2026"
   bullets:
     - "Designed backend APIs for profile features serving 1.2B+ professionals, including creator tools, content-first profiles, and profile completion for new and non-verified members"
-    - "Delivered a reliable backend for Profile’s first third-party integration, with Duolingo, laying the foundation for 25+ more partners"
+    - "Delivered a reliable backend for Profile’s first third-party integration, with Duolingo, laying the foundation for 25+ partners"
     - "Applied in-house LLMs to extract skills from uploaded resumes for Resume to Profile, validating output quality before populating profiles, and expanded the feature to more parts of LinkedIn"
     - "Triaged and resolved major site incidents as an on-call engineer, representing the team in a company-wide review of a high-severity, multi-day incident, and improved alerts and documentation as prevention"
     - "Developed a data takeout service for third-party data connected to LinkedIn, compliant with GDPR and privacy standards"
