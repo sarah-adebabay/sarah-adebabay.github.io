@@ -336,12 +336,12 @@
     - src: /images/projects/penpal/05.webp
       clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: viewing and editing a profile with languages, bio and interests"
-      caption: "Profile and interests"
+      caption: "Edit your profile and interests"
       fit: phone
     - src: /images/projects/penpal/06.webp
       clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: settings, privacy and security options, and logging out"
-      caption: "Settings and privacy"
+      caption: "Manage settings and privacy"
       fit: phone
   resources:
     links:
