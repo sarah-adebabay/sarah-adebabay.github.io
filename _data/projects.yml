@@ -89,7 +89,7 @@
   title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
   tab: research
   color: green
-  line: "Redesign and prototype of KEATS, King’s College London’s academic dashboard, shaped by student interviews and a usability study"
+  line: "Interactive prototype of a dashboard for King’s College London students, shaped by interviews and a usability study"
   when: "September 2021 - December 2021"
   summary: "A redesign and interactive prototype of KEATS, the academic dashboard used by students at King’s College London\n\nMy team and I interviewed students, coded their responses into themes and personas, and designed the prototype, which we refined through a usability study."
   topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
