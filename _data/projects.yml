@@ -7,6 +7,7 @@
 #   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
+# page_role: false hides the role line on the project's own page; cards still show it.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # when: the project's dates, for the record and for keeping this list in order. Not shown anywhere on the site.
 # summary: the short text on cards. story: the project page text (Markdown).
@@ -20,6 +21,7 @@
   top: true
   color: blue
   role: "Software Engineer, LinkedIn"
+  page_role: false
   summary: "An LLM-based feature that extracts content from a member's uploaded resume. I built the skills extraction component and ran A/B experiments to evaluate the feature's use and its impact on company metrics."
   topics: ["Generative AI", "Large Language Models", "A/B Testing", "Backend Engineering"]
   story: |
