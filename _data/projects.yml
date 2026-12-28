@@ -139,14 +139,14 @@
   tab: research
   top: true
   color: blue
-  line: "Pitch for teacher edtech review platform, shaped by interviews with K-12 teachers and administrators"
+  line: "Pitch for a teacher edtech review platform, shaped by interviews with K-12 teachers and administrators"
   when: "January 2021 - August 2021"
-  summary: "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, drawing on interviews with K-12 teachers and administrators."
+  summary: "A pitch for a teacher review and recommendation platform for edtech products and companies\n\nMy team and I interviewed K-12 teachers and administrators about their hesitancy toward adopting STEM edtech, built a market strategy and competitive analysis, and pitched YedTech to Schmidt Futures."
   topics: ["EdTech Adoption", "Teacher-Centered Design", "Stakeholder Research", "Learning Engineering"]
   story: |
     I was one of 30 undergraduate students selected nationwide for UC Berkeley's Educational Data Science and Learning Engineering Fellowship program, hosted by the Computational Approaches to Human Learning Lab and Schmidt Futures. I participated in virtual cohort sessions on equitable AI, NLP and cognitive learning sciences, HCI, and intelligent tutoring systems.
 
-    For the final capstone project, in a team of three, I pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures. We built a market strategy and competitive analysis, drawing on user interviews with K-12 teachers and administrators to address their hesitancy toward STEM edtech.
+    For the final capstone project, my team and I pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures. We interviewed K-12 teachers and administrators to understand their hesitancy toward adopting STEM edtech, and used what we learned to build a market strategy and competitive analysis.
   cover: /images/projects/stem-edtech-hesitancy/cover.jpg
   photos:
     - src: /images/projects/stem-edtech-hesitancy/01.jpg
