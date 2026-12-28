@@ -58,13 +58,13 @@
 
 - slug: data-science-day
   title: "All About STEM: Data Science Day"
-  line: "Justice-centered data science event for 98 Black K-12 students, with a pre/post research study"
+  line: "Justice-centered virtual data science program for 98 Black K-12 students, with a pre/post research study"
   tab: research
   color: yellow
   badge: "co-founded!"
   page_lines: ["Co-Lead Organizer and Curriculum Designer", "Faculty Advisor: Professor Erin Murphy-Graham"]
   when: "November 2020 - May 2021"
-  summary: "A K-12 outreach event that taught 98 Black students data science and machine learning through a justice-centered curriculum\n\nI co-led the event, designed the workshops, and conducted pre- and post-event surveys with students."
+  summary: "A virtual K-12 outreach program that taught 98 Black students data science and machine learning through a justice-centered curriculum\n\nI co-led the program, designed the workshops, and conducted pre- and post-program surveys with students."
   stats:
     - number: "98"
       label: "Black K-12 students taught"
@@ -139,7 +139,7 @@
   tab: research
   top: true
   color: blue
-  role: "Educational Data Science and Learning Engineering Fellowship capstone"
+  line: "Pitch for teacher edtech review platform, shaped by interviews with K-12 teachers and administrators"
   when: "January 2021 - August 2021"
   summary: "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, drawing on interviews with K-12 teachers and administrators."
   topics: ["EdTech Adoption", "Teacher-Centered Design", "Stakeholder Research", "Learning Engineering"]
