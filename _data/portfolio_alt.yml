@@ -111,7 +111,7 @@ job_articles:
     title: "Reflections on Figma’s Inaugural Student Fellowship"
     source: "Article on the Figma blog"
     href: "https://www.figma.com/blog/figmas-inaugural-student-fellowship/"
-    cover: /images/projects/camp-figma/02.jpg
+    cover: /images/projects/camp-figma/article-cover.png
 background: []
 
 # Extra cards under Background > Education, after the schools from _data/home.yml. detail is optional.

@@ -31,7 +31,7 @@ include.avoid = colors the first dot must not have (yellow, red, green, blue; co
       <span class="alt-tile-body"><a class="alt-tile-title" href="{{ base_path }}/portfolio/{{ proj.slug }}/">{{ proj.title }}</a><span class="alt-tile-meta">{{ proj.line | default: proj.role }}</span></span>
     </article>
     {% assign arts = include.articles | where: "project", job.project %}{% for a in arts %}<article class="alt-tile static">
-      <a class="alt-tile-cover{% if a.cover %} contain{% else %} empty{% endif %}" href="{{ a.href }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{% if a.cover %}<img src="{{ base_path }}{{ a.cover }}" alt="" loading="lazy">{% endif %}</a>
+      <a class="alt-tile-cover{% unless a.cover %} empty{% endunless %}" href="{{ a.href }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{% if a.cover %}<img src="{{ base_path }}{{ a.cover }}" alt="" loading="lazy">{% endif %}</a>
       <span class="alt-tile-body"><a class="alt-tile-title" href="{{ a.href }}" target="_blank" rel="noopener">{{ a.title }}&nbsp;<span aria-hidden="true">↗</span></a><span class="alt-tile-meta">{{ a.source }}</span></span>
     </article>{% endfor %}</div>{% endif %}
     {% endif %}
