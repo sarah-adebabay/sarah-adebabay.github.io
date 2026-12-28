@@ -1232,6 +1232,14 @@ button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; 
 .alt-tile:has(.alt-tile-btns) .alt-tile-body { flex: 1; }
 .alt-tile-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px; }
 .alt-tile-btns .btn { font-size: .85rem; padding: 7px 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+/* Talk tiles in a grid (alt page and CV): tight text and buttons, and the space saved goes to the photo (Sarah). */
+@media (min-width: 1024px) {
+  .alt-tiles > .static .alt-tile-cover { aspect-ratio: 16 / 9; }
+  .alt-tiles > .static .alt-tile-body { padding: 11px 16px 14px; }
+  .alt-tiles > .static .alt-tile-meta { line-height: 1.35; }
+  .alt-tiles > .static .alt-tile-btns { padding-top: 6px; }
+  .alt-tiles > .static .alt-tile-btns .btn { padding: 5px 12px; }
+}
 @media print { .alt-tile-btns { display: none; } }
 /* Featured tiles: the project title is the link (the cover links too, for mouse users). */
 a.alt-tile-title { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; }
