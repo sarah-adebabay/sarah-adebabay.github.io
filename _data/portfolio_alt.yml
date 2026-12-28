@@ -86,6 +86,7 @@ featured:
     read: "A fellowship capstone on a team of three. The interviews are the research; the pitch is what we did with them."
   - slug: fundamentals
   - slug: penny
+    title_note: "Facebook University Internship Project"
     cover_focus: top # keeps the top of the photo when the tile crops it
 
 # Where the hero bricks' links go on this page: each scrolls to its matching section here.

@@ -19,7 +19,7 @@
 
 - slug: resume-to-profile
   title: "Resume to Profile: Extracting Content with Generative AI"
-  line: "Skills extraction with in-house LLMs at LinkedIn"
+  line: "Skills extraction with in-house LLMs at LinkedIn, evaluated through A/B experiments"
   tab: work
   top: true
   color: blue
@@ -276,7 +276,7 @@
 
 - slug: penny
   title: "Penny: Financial Planning for Kids"
-  line: "Android app to teach kids financial literacy"
+  line: "Android app to teach kids financial literacy through planning and saving for purchases"
   tab: work
   top: true
   when: "June 2019 - August 2019"
