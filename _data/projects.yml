@@ -198,7 +198,7 @@
   color: red
   line: "Design jam with 260+ attendees from 8+ countries"
   when: "July 2020 - September 2020"
-  summary: "Organized and hosted Camp Figma, the company’s first global design jam on using design to spark joy and improve accessibility, with over 260 attendees from 8+ countries."
+  summary: "Organized and hosted Camp Figma, the company’s first global design jam with the theme of using design to spark joy and improve accessibility, bringing together over 260 attendees from 8+ countries."
   stats:
     - number: "260+"
       label: "attendees"
@@ -210,7 +210,7 @@
   story: |
     I was one of five undergraduate students invited to build the foundation of Figma’s educational presence. As an inaugural student fellow at Figma, I:
   highlights:
-    - "Organized and hosted Camp Figma, the company’s first global design jam on using design to spark joy and improve accessibility, with over 260 attendees from 8+ countries, leading to a 20% increase in Figma’s Virtual Campus community, to 1,195 members"
+    - "Organized and hosted Camp Figma, the company’s first global design jam with the theme of using design to spark joy and improve accessibility, bringing together over 260 attendees from 8+ countries and leading to a 20% increase in Figma’s Virtual Campus community, to 1,195 members"
     - "Co-led hackathon partnerships; compiled a CRM of 100 North American hackathons and created principles, strategy, and budget allocation for the upcoming cycle"
   cover: /images/projects/camp-figma/cover.jpg
   photos:
