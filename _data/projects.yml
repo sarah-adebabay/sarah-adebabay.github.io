@@ -181,11 +181,11 @@
       fit: contain
       caption: "The survey form"
   story: |
-    In the UC Berkeley course Electrical Engineering and Computer Science (EECS) for All: Social Justice in EECS, my team of four audited how well products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures.
+    While I was a student at UC Berkeley, I took Electrical Engineering and Computer Science (EECS) for All: Social Justice in EECS with Professor John Canny. For the final project, my team and I audited how well products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures.
 
-    I recruited survey participants and helped write the project proposal and final report. I was also a designer in our co-design session, where I oriented our co-designer.
+    I recruited survey participants and was a designer in our co-design session with community members. In our survey of 101 participants, 85% had their names incorrectly autocorrected or underlined in red, and 75% experienced both. We found that name recognition technology favors names of Western European and biblical origin.
 
-    In our survey of 101 participants, 85% have had their name incorrectly autocorrected or underlined in red, and 75% have experienced both. We found that the technology favors names of Western European and biblical origin.
+    Our final report contains detailed findings from the survey and co-design session.
 
 - slug: camp-figma
   title: "Camp Figma: A Global Design Jam for Joy and Accessibility"
