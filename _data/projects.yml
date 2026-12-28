@@ -270,27 +270,20 @@
 
 - slug: penny
   title: "Penny: Financial Planning for Kids"
+  line: "Android development for a kids' savings app at Facebook University (FBU)"
   tab: work
   top: true
-  role: "Facebook University (FBU) Software Engineering Intern, team project"
   when: "June 2019 - August 2019"
-  summary: "An Android app that helps young people set realistic savings goals, with a parent portal for approvals and allowances."
+  summary: "An Android app that helps young people plan and save for purchases. As a Facebook University (FBU) intern, I built goal editing and cancellation, automatic payments, badge rewards, and a parent allowance manager."
   topics: ["Financial Literacy", "Android Development", "Java", "Youth Learning"]
   cover_focus: top # keeps everyone's heads in the photo when a card crops it
   photos:
     - src: /images/projects/penny/team.jpg
       alt: "Sarah and three teammates standing together in front of a wall of comic book covers"
   story: |
-    Penny is an Android app that teaches financial literacy by helping young people, from middle school through college, save toward real goals: a phone, a car, or college. Kids set goals, deposit money toward them, and earn badges for good money habits. Parents can monitor their child's progress and approve transactions.
+    As a Facebook University (FBU) software engineering intern, I worked on a team to develop Penny, a financial literacy Android app that helps young people plan and save for purchases.
 
-    **What I built**
-
-    - The parent allowance system: adding, editing, and deleting a child's allowance, and showing it on the child's profile and the parent's detail view
-    - Automatic payment setup, with confirmation steps that feed into each goal's detail page
-    - Deposits toward goals and goal cancellation
-    - A cleaner layout for the goal detail page
-
-    **Built with** Java, Android, Parse, and Firebase Cloud Messaging.
+    I designed and built features for goal editing and cancellation with money transfers between goals, deposits toward goals, automatic payments, badge rewards, and a parent allowance manager. I also gave the goal detail page a cleaner layout. We built the app with Java, Parse, and Firebase Cloud Messaging.
   resources:
     links:
       - label: "View the code"
