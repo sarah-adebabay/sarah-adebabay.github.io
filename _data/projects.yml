@@ -197,9 +197,9 @@
   tab: work
   top: true
   color: red
-  line: "Design jam with 260+ attendees from 8+ countries"
+  line: "Figma’s first global design jam, with 260+ attendees from 8+ countries and 20% community growth"
   when: "July 2020 - September 2020"
-  summary: "Figma’s first global design jam, themed around using design to spark joy and improve accessibility\n\nAs an inaugural student fellow at Figma, I organized and hosted the event for over 260 attendees from 8+ countries."
+  summary: "Figma’s first global design jam, themed around using design to spark joy and improve accessibility\n\nAs an inaugural student fellow at Figma, I organized and hosted the event for over 260 attendees from 8+ countries, leading to a 20% increase in Figma’s Virtual Campus community."
   stats:
     - number: "260+"
       label: "attendees"
