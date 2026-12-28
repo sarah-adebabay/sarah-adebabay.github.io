@@ -27,7 +27,7 @@
 
     The work combined backend API development with experimentation: I evaluated LLM-powered features through A/B experiments and used SQL to analyze the results. It is where I learned how generative AI behaves at scale, and what it takes to make it trustworthy for real people.
   photos:
-    - src: /images/projects/resume-to-profile/01.gif
+    - src: /images/projects/resume-to-profile/01.webp
       alt: "Phone screen recording: a member uploads their resume, reviews it, and gets suggested skills to add to their profile"
       fit: phone
   resources:
@@ -306,27 +306,27 @@
     - Created a high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers
   cover: /images/projects/penpal/cover.jpg
   photos:
-    - src: /images/projects/penpal/01.gif
+    - src: /images/projects/penpal/01.webp
       alt: "Prototype recording: logging in and signing up"
       caption: "Log in and sign up"
       fit: phone
-    - src: /images/projects/penpal/02.gif
+    - src: /images/projects/penpal/02.webp
       alt: "Prototype recording: searching a world map for a country and sending a pen pal request to someone in Italy"
       caption: "Find a new pen pal by country"
       fit: phone
-    - src: /images/projects/penpal/03.gif
+    - src: /images/projects/penpal/03.webp
       alt: "Prototype recording: reviewing and accepting new pen pal matches"
       caption: "Accept new matches"
       fit: phone
-    - src: /images/projects/penpal/04.gif
+    - src: /images/projects/penpal/04.webp
       alt: "Prototype recording: a chat where each message shows a real-time translation, with suggested conversation starters"
       caption: "Chat with real-time translation"
       fit: phone
-    - src: /images/projects/penpal/05.gif
+    - src: /images/projects/penpal/05.webp
       alt: "Prototype recording: viewing and editing a profile with languages, bio and interests"
       caption: "Profile and interests"
       fit: phone
-    - src: /images/projects/penpal/06.gif
+    - src: /images/projects/penpal/06.webp
       alt: "Prototype recording: settings, privacy and security options, and logging out"
       caption: "Settings and privacy"
       fit: phone
