@@ -281,9 +281,11 @@
     - src: /images/projects/penny/team.jpg
       alt: "Sarah and three teammates standing together in front of a wall of comic book covers"
   story: |
-    As a Facebook University (FBU) software engineering intern, I worked on a team to develop Penny, a financial literacy Android app that helps young people plan and save for purchases.
+    As a Facebook University (FBU) software engineering intern, I worked on a team of three to develop Penny, an Android app that promotes financial literacy for kids by teaching them how to plan and save for purchases.
 
-    I designed and built features for goal editing and cancellation with money transfers between goals, deposits toward goals, automatic payments, badge rewards, and a parent allowance manager. I also gave the goal detail page a cleaner layout. We built the app with Java, Parse, and Firebase Cloud Messaging.
+    I designed and built features for editing goals, canceling goals and transferring the money to other goals, making deposits toward goals, setting up automatic payments, earning badge rewards, and managing allowances as a parent. I also redesigned the goal detail page with a cleaner layout.
+
+    My team and I built the app with Java, Parse, and Firebase Cloud Messaging, with mentorship from CodePath instructors and Facebook engineers.
   resources:
     links:
       - label: "View the code"
