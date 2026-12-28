@@ -15,7 +15,7 @@ module ProjectPages
         next unless slug
         p = by_slug[slug] or raise "#{doc.relative_path}: no entry with slug '#{slug}' in _data/projects.yml"
         FIELDS.each { |f| doc.data[f] = p[f] if p.key?(f) }
-        doc.data['excerpt'] = p['summary']
+        doc.data['excerpt'] = p['summary'].to_s.split.join(' ')
         doc.content = ProjectPages.story(p)
       end
     end

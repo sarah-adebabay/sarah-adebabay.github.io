@@ -23,7 +23,7 @@
   tab: work
   top: true
   color: blue
-  summary: "An LLM-based feature that extracts content from a member's uploaded resume. I built the skills extraction component and ran A/B experiments to evaluate the feature's use and its impact on company metrics."
+  summary: "An LLM-based feature that extracts content from a member's uploaded resume.\n\nI built the skills extraction component and ran A/B experiments to evaluate the feature's use and its impact on company metrics."
   topics: ["Generative AI", "Large Language Models", "A/B Testing", "Backend Engineering"]
   story: |
     As a software engineer at LinkedIn, I worked on the Resume to Profile feature, which applied in-house LLMs to extract content from a member's uploaded resume. The feature was developed to help members build their profiles. I built the skills extraction component, which identified skills in a member's resume, formatted them, and suggested them for the member's profile.
@@ -45,7 +45,7 @@
   tab: work
   top: true
   color: green
-  summary: "A feature that allows LinkedIn members to show their language proficiency by linking their Duolingo Score to their LinkedIn profile. I built the backend, including storage and a third-party data takeout service, laying the foundation for 25+ partners."
+  summary: "A feature that allows LinkedIn members to show their language proficiency by linking their Duolingo Score to their LinkedIn profile.\n\nI built the backend, including storage and a third-party data takeout service, laying the foundation for 25+ partners."
   topics: ["Backend Engineering", "API Integrations", "Data Modeling", "Skills-Based Credentials", "Third-Party Partnerships", "Data Privacy & GDPR"]
   cover: /images/projects/third-party-profile-integration/cover.jpg
   video:
@@ -64,7 +64,7 @@
   badge: "co-founded!"
   page_lines: ["Co-Lead Organizer and Curriculum Designer", "Faculty Advisor: Professor Erin Murphy-Graham"]
   when: "November 2020 - May 2021"
-  summary: "A K-12 outreach event that taught 98 Black students data science and machine learning through a justice-centered curriculum. I co-led the event, designed the workshops, and conducted pre- and post-event surveys with students."
+  summary: "A K-12 outreach event that taught 98 Black students data science and machine learning through a justice-centered curriculum.\n\nI co-led the event, designed the workshops, and conducted pre- and post-event surveys with students."
   stats:
     - number: "98"
       label: "Black K-12 students taught"
@@ -159,7 +159,7 @@
   color: black
   line: "Audit of name bias in autocorrect tools, with a co-design session and survey of 101 participants"
   when: "January 2021 - May 2021"
-  summary: "An audit of how text-based products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures. My team and I surveyed 101 participants and found that the technology favors names of Western European and biblical origin. We later ran a co-design session to identify ways to improve the products we audited."
+  summary: "An audit of how text-based products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures.\n\nMy team and I surveyed 101 participants and found that the technology favors names of Western European and biblical origin. We later ran a co-design session to identify ways to improve the products we audited."
   topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
   resources:
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
@@ -231,7 +231,7 @@
   tab: work
   top: true
   when: "Summer 2020"
-  summary: "A website that teaches young children the alphabet, colors, and numbers. During Google's Software Product Sprint (SPS), I built the alphabet game that plays sounds for each letter."
+  summary: "A website that teaches young children the alphabet, colors, and numbers.\n\nDuring Google's Software Product Sprint (SPS), I built the alphabet game that plays sounds for each letter."
   topics: ["Early Childhood Education", "Web Development", "JavaScript", "Google App Engine"]
   cover: /images/projects/fundamentals/cover.jpg
   photos:
@@ -275,7 +275,7 @@
   tab: work
   top: true
   when: "June 2019 - August 2019"
-  summary: "An Android app that helps young people plan and save for purchases. As a Facebook University (FBU) intern, I built goal editing and cancellation, automatic payments, badge rewards, and a parent allowance manager."
+  summary: "An Android app that helps young people plan and save for purchases.\n\nAs a Facebook University (FBU) intern, I built goal editing and cancellation, automatic payments, badge rewards, and a parent allowance manager."
   topics: ["Financial Literacy", "Android Development", "Java", "Youth Learning"]
   cover_focus: top # keeps everyone's heads in the photo when a card crops it
   photos:
