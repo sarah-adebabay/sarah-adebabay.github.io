@@ -20,7 +20,7 @@
   top: true
   color: blue
   role: "Software Engineer, LinkedIn"
-  summary: "An LLM-based feature that extracts skills from uploaded resumes to help members build their profiles, later expanded to more parts of the site."
+  summary: "An LLM-based feature that extracts content from a member's uploaded resume. I built the skills extraction component and ran A/B experiments to evaluate the feature's use and its impact on company metrics."
   topics: ["Generative AI", "Large Language Models", "A/B Testing", "Backend Engineering"]
   story: |
     As a software engineer at LinkedIn, I worked on the Resume to Profile feature, which applied in-house LLMs to extract content from a member's uploaded resume. The feature was developed to help members build their profiles. I built the skills extraction component, which identified skills in a member's resume, formatted them, and suggested them for the member's profile.
