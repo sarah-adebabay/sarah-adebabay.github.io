@@ -56,10 +56,8 @@ groups:
 # Featured work, in the order it appears. slug matches an entry in _data/projects.yml.
 # groups lists which of the groups above it is relevant to.
 # The text under each title is line: in _data/projects.yml, else role: there.
-# title_note: optional context in italics right under a title that takes one line; it fills the room kept for a second line.
 featured:
   - slug: data-science-day
-    title_note: "Research Capstone for Education Minor"
     groups: [personal-robots, social-algorithms]
     why: "A justice-centered data science and machine learning curriculum for 98 Black K-12 students, co-designed with two high school students. It is my closest work to AI literacy for young learners: students worked with real data, tested their own hypotheses, and asked whether the data behind a claim is fair."
     read: "The curriculum and the pre/post study are the work. The event was the delivery, not the outcome."

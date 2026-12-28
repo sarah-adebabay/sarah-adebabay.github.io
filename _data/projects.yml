@@ -8,6 +8,7 @@
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
 # line: optional short phrase on what I did, under the title on the CV's cards and the alt portfolio page's tiles in place of role. Not shown on the home page or project page.
+# title_note: optional context in italics right under a title that takes one line, on cards and tiles (not the project page); it fills the room kept for a second line.
 # role: optional line under the title on cards and the project's own page. Leave it out to show none.
 # page_lines: optional lines under the title on the project's own page only, not on cards.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
@@ -59,6 +60,7 @@
 
 - slug: data-science-day
   title: "All About STEM: Data Science Day"
+  title_note: "Research Capstone for Education Minor"
   line: "Justice-centered virtual data science program for 98 Black K-12 students, with a pre/post research study"
   tab: research
   color: yellow
