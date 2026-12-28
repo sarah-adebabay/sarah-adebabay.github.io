@@ -905,8 +905,8 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .card-summary p { margin: 0; }
 .card-summary p + p { margin-top: .6rem; } /* blank line in summary: = new paragraph */
 .card-summary p:first-child:not(:last-child) { font-style: italic; color: var(--muted); } /* the opening phrase, when more text follows (Sarah) */
-.card h3 + .card-summary { margin-top: .75rem; } /* cards without a role line: space under the title */
-.car-slide > .card h3 + .meta, .projects > .card h3 + .meta { margin-top: 8px; } /* line under the title: clear of the title underline (Sarah) */
+.card h3 + .card-summary { margin-top: 18px; } /* cards without a role line: space under the title */
+.car-slide > .card h3 + .meta, .projects > .card h3 + .meta { margin-top: 14px; } /* line under the title: clear of the title underline (Sarah) */
 .car-slide > .card .stickers, .projects > .card .stickers { justify-content: center; } /* project cards on home and CV: tags centered (Sarah) */
 /* Project cards on home and CV: tags sit two per row wherever the card is wide enough for the longest pair (Sarah). The ::before is an empty full-width item that ends the first row. */
 .car-slide, .projects > .card { container-type: inline-size; }
@@ -919,6 +919,15 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .car-slide > .card .stickers { row-gap: 4px; }
   .car-slide > .card .stickers::before { content: ""; order: 1; flex-basis: 100%; }
   .car-slide > .card .stickers li:nth-child(n+3) { order: 2; }
+}
+.car-slide > .card .card-summary, .projects > .card h3 + .meta, a.alt-tile-title ~ .alt-tile-meta { line-height: 1.45; } /* descriptions on project cards: lines closer together (Sarah) */
+.nb { white-space: nowrap; } /* keeps "K-12" on one line in project titles */
+.card-note { display: block; margin-top: 4px; font: italic 400 1rem/1.3 var(--body); } /* title_note: on home and CV cards, inside the room kept for a second title line */
+/* Side by side, project cards keep each part at the same height (Sarah): every title gets room for two lines, so the text under it starts level, and tags sit at the bottom of the card. */
+@media screen and (min-width: 768px) {
+  .car-slide > .has-cover, .projects:not(.one) > .has-cover { display: flex; flex-direction: column; }
+  .car-slide > .has-cover h3, .projects:not(.one) > .has-cover h3, a.alt-tile-title { min-height: 2lh; }
+  .car-slide > .has-cover .stickers, .projects:not(.one) > .has-cover .stickers { margin-top: auto; padding-top: 14px; }
 }
 /* Cover image across the top of a project card in the home carousels and the CV grids. The CV drops the summary, and so do the carousels on phones, to keep cards short. */
 .card-cover { margin: -22px -22px 16px; aspect-ratio: 2 / 1; border-bottom: 2.5px solid var(--line); border-radius: 5px 5px 0 0; overflow: hidden; background: var(--soft); }
@@ -1227,6 +1236,11 @@ button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; 
 /* Featured tiles: the project title is the link (the cover links too, for mouse users). */
 a.alt-tile-title { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; }
 a.alt-tile-title:hover { color: #0055BF; }
+a.alt-tile-title ~ .alt-tile-meta { margin-top: 6px; }
+/* title_note: context under a one-line title, one title line tall, so the text below stays level with the other tiles. */
+.alt-tile-note { position: relative; top: 4px; font-style: italic; font-size: .95rem; line-height: 1.495rem; margin-top: -6px; }
+a.alt-tile-title:has(+ .alt-tile-note) { min-height: 0; }
+@media (min-width: 1024px) { .alt-tile-note { font-size: .88rem; line-height: 1.3rem; margin-top: -4px; } }
 /* Tiles under a job in a timeline (its project, then an article), about as wide as Featured tiles: side by side from 768px. */
 .tl-tiles { display: grid; gap: 24px; max-width: 824px; margin-top: 18px; }
 @media (min-width: 768px) { .tl-tiles { grid-template-columns: 1fr 1fr; } }

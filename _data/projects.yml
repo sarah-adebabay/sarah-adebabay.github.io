@@ -8,6 +8,7 @@
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
 # line: optional short phrase on what I did, under the title on the CV's cards and the alt portfolio page's tiles in place of role. Not shown on the home page or project page.
+# title_note: optional context in italics right under a title that takes one line, on cards and tiles (not the project page); it fills the room kept for a second line.
 # role: optional line under the title on cards and the project's own page. Leave it out to show none.
 # page_lines: optional lines under the title on the project's own page only, not on cards.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
@@ -19,7 +20,7 @@
 
 - slug: resume-to-profile
   title: "Resume to Profile: Extracting Content with Generative AI"
-  line: "Skills extraction with in-house LLMs at LinkedIn"
+  line: "Skills extraction with in-house LLMs at LinkedIn, evaluated through A/B experiments"
   tab: work
   top: true
   color: blue
@@ -59,6 +60,7 @@
 
 - slug: data-science-day
   title: "All About STEM: Data Science Day"
+  title_note: "Research Capstone for Education Minor"
   line: "Justice-centered virtual data science program for 98 Black K-12 students, with a pre/post research study"
   tab: research
   color: yellow
@@ -197,9 +199,9 @@
   tab: work
   top: true
   color: red
-  line: "Design jam with 260+ attendees from 8+ countries"
+  line: "Figma’s first global design jam, with 260+ attendees from 8+ countries and 20% community growth"
   when: "July 2020 - September 2020"
-  summary: "Figma’s first global design jam, themed around using design to spark joy and improve accessibility\n\nAs an inaugural student fellow at Figma, I organized and hosted the event for over 260 attendees from 8+ countries."
+  summary: "Figma’s first global design jam, themed around using design to spark joy and improve accessibility\n\nAs an inaugural student fellow at Figma, I organized and hosted the event for over 260 attendees from 8+ countries, leading to a 20% increase in Figma’s Virtual Campus community."
   stats:
     - number: "260+"
       label: "attendees"
@@ -275,8 +277,8 @@
         href: "/images/projects/fundamentals/alphabet.mp4"
 
 - slug: penny
-  title: "Penny: Financial Planning for Kids"
-  line: "Android app to teach kids financial literacy"
+  title: "Penny: Financial Planning and Goal Setting for Kids"
+  line: "Android app to teach kids financial literacy through planning and saving for purchases"
   tab: work
   top: true
   when: "June 2019 - August 2019"
