@@ -128,7 +128,11 @@
       caption: "Staff Profile screen"
       fit: contain
   story: |
-    - Conducted student interviews, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study
+    While I was a student at King’s College London, my team and I redesigned KEATS, the university’s academic dashboard, and built an interactive prototype.
+
+    We interviewed students, coded their responses into themes and personas, and refined the prototype through a usability study.
+
+    Our final report contains detailed findings from the interviews and usability study.
 
 - slug: stem-edtech-hesitancy
   title: "YedTech: STEM EdTech Hesitancy in K-12 Schools"
