@@ -86,6 +86,7 @@ featured:
     read: "A design prototype, not a shipped product."
   - slug: camp-figma
   - slug: fundamentals
+    line: "Google Software Product Sprint (SPS), team project"
   - slug: penny
     line: "Facebook University (FBU) Software Engineering Intern, team project"
     cover_focus: top # keeps the top of the photo when the tile crops it
