@@ -103,7 +103,7 @@ brick_links:
     link_text: "See community engagement"
 
 # Extra jobs under Background > Industry Experience, after the latest job (newest first): job_projects lists the project: of jobs in
-# _data/experience.yml; background holds jobs written out here, with the same fields as that file.
+# _data/experience.yml, each shown with its project's tile; background holds jobs written out here, with the same fields as that file.
 job_projects: [camp-figma]
 background: []
 
