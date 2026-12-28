@@ -319,6 +319,7 @@ button.hello:active { transform: rotate(-4deg) scale(.97); }
 nav.side { position: sticky; top: 28px; align-self: start; padding-top: 64px; }
 main { max-width: var(--reading); padding-bottom: 88px; }
 section { padding-top: 72px; }
+.has-profile main > section { padding-top: 36px; } /* home page: half the gap between sections (Sarah) */
 h2, .alt-bg-head {
   font-family: var(--display);
   font-weight: 800;
@@ -633,6 +634,7 @@ footer .hand { font-size: 1.3rem; }
   .note { left: 4px; }
   .note svg { margin-left: 24px; }
   section { padding-top: 56px; }
+  .has-profile main > section { padding-top: 28px; }
   .facts, .two-col, .projects { grid-template-columns: 1fr; }
   .card, .contact { padding: 22px; }
   .contact .doodle { width: 100px; }
@@ -810,7 +812,7 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   /* With the profile column beside it, the main column fills the rest of the container instead of stopping at
      --reading, so long organization names and roles fit on one line. */
   .has-profile .wrap.no-side > main { max-width: none; }
-  .has-profile .profile { display: flex; flex-direction: column; gap: 20px; position: sticky; top: 92px; align-self: start; margin-top: 80px; }
+  .has-profile .profile { display: flex; flex-direction: column; gap: 20px; position: sticky; top: 92px; align-self: start; margin-top: 44px; }
   .has-profile .bar-top .nav-buttons { display: none; }
 }
 @media (max-width: 1023px), (hover: none), (pointer: coarse) {
