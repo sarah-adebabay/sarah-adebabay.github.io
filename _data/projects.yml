@@ -52,9 +52,9 @@
     youtube: "https://www.youtube.com/watch?v=b7BKXFsi4qQ"
     title: "Launch video"
   story: |
-    I delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, and worked on expanding integrations to more partners.
+    As a software engineer at LinkedIn, I delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, laying the foundation for 25+ more partners.
 
-    Because the integration brought new partner data onto member profiles, I also built a data takeout service for that third-party data, handled PII and sensitive data, and kept GDPR and data compliance standards current.
+    As part of this work, I built the storage for members' third-party data and a data takeout service for it, handling their personal data in line with GDPR and privacy standards.
 
 - slug: data-science-day
   title: "All About STEM: Data Science Day"
