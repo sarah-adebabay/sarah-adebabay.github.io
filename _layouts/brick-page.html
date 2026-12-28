@@ -32,19 +32,24 @@
 </header>{% endif %}{% endif %}
 
 <main id="main" class="page-main">
-  {% if page.section %}<p class="crumb"><a href="{{ base_path }}/{% if page.section != 'cv' %}#{{ page.section }}{% endif %}">Back to home</a></p>{% endif %}
+  {% if page.section %}<p class="crumb" id="back-crumb"><a href="{{ base_path }}/{% if page.section != 'cv' %}#{{ page.section }}{% endif %}">Back to home</a></p>{% endif %}
   {% if page.collection == 'portfolio' %}{% if page.tab == 'work' %}<p class="crumb" id="back-crumb"><a href="{{ base_path }}/#industry-experience">Back to Industry Experience</a></p>{% else %}<p class="crumb" id="back-crumb"><a href="{{ base_path }}/#{{ page.tab | default: 'research' }}">Back to {{ page.tab | default: 'research' | capitalize }}</a></p>{% endif %}{% endif %}
-  {% if page.collection == 'portfolio' %}<script>
-  /* If this tab came here from the alt portfolio page (it saved its path in sessionStorage), point "Back to" there instead. */
+  {% if page.collection == 'portfolio' or page.section == 'cv' %}<script>
+  /* Point "Back to" at the page the visitor came from. The HTML holds the home page link; a visit from the CV or the alt portfolio page
+     (which saves its path in this tab's sessionStorage) changes it. */
   (function () {
     try {
-      var back = sessionStorage.getItem('altReturn');
-      if (!back || !document.referrer) return;
-      var ref = new URL(document.referrer);
-      if (ref.origin !== location.origin || ref.pathname !== back.split('#')[0]) return;
-      var a = document.querySelector('#back-crumb a');
-      a.href = back;
-      a.textContent = 'Back to portfolio';
+      if (!document.referrer) return;
+      var ref = new URL(document.referrer), base = '{{ site.baseurl }}/';
+      if (ref.origin !== location.origin) return;
+      var from = ref.pathname, saved = sessionStorage.getItem('altReturn'), a = document.querySelector('#back-crumb a');
+      var known = from === base || from === base + 'cv/' || from.indexOf(base + 'portfolio/') === 0;
+      function go(href, label) { a.href = href; a.textContent = 'Back to ' + label; }
+      {% if page.section == 'cv' %}if (!known) go(from, 'portfolio');
+      else if (saved && from.indexOf(base + 'portfolio/') === 0) go(saved.split('#')[0], 'portfolio'); // alt page, then a project, then here
+      {% else %}if (from === base + 'cv/') go(from + '#{% if page.tab == 'work' %}projects{% else %}research-projects{% endif %}', 'CV');
+      else if (!known) go(saved && saved.split('#')[0] === from ? saved : from, 'portfolio');
+      {% endif %}
     } catch (err) {}
   })();
   </script>{% endif %}
