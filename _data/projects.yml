@@ -94,7 +94,7 @@
   color: green
   line: "Dashboard prototype for King’s College London students, shaped by interviews and a usability study"
   when: "September 2021 - December 2021"
-  summary: "A redesign and interactive prototype of KEATS, the academic dashboard used by students at King’s College London\n\nAs a team, we interviewed students, coded their responses into themes and personas, and designed the prototype, which we refined through a usability study."
+  summary: "A redesign and interactive prototype of KEATS, the academic dashboard used by students at King’s College London\n\nMy team and I interviewed students, coded their responses into themes and personas, and designed the prototype, which we refined through a usability study."
   topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
   resources:
     report: https://drive.google.com/file/d/1mdh3AiwFK1PgOrATRRN27RW4j14KuZ0U/view
@@ -144,12 +144,12 @@
   color: blue
   line: "Pitch for a teacher edtech review platform, shaped by interviews with K-12 teachers and administrators"
   when: "January 2021 - August 2021"
-  summary: "A pitch for a teacher review and recommendation platform for edtech products and companies\n\nFor our fellowship capstone, we interviewed K-12 teachers and administrators about their hesitancy toward adopting STEM edtech, built a market strategy and competitive analysis, and pitched YedTech to Schmidt Futures."
+  summary: "A pitch for a teacher review and recommendation platform for edtech products and companies\n\nMy team and I interviewed K-12 teachers and administrators about their hesitancy toward adopting STEM edtech, built a market strategy and competitive analysis, and pitched YedTech to Schmidt Futures."
   topics: ["EdTech Adoption", "Teacher-Centered Design", "Stakeholder Research", "Learning Engineering"]
   story: |
     I was one of 30 undergraduate students selected nationwide for UC Berkeley's Educational Data Science and Learning Engineering Fellowship program, hosted by the Computational Approaches to Human Learning Lab and Schmidt Futures. I participated in virtual cohort sessions on equitable AI, NLP and cognitive learning sciences, HCI, and intelligent tutoring systems.
 
-    For the final capstone project, our team of three pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures. We interviewed K-12 teachers and administrators to understand their hesitancy toward adopting STEM edtech, and used what we learned to build a market strategy and competitive analysis.
+    For the final capstone project, my team and I pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures. We interviewed K-12 teachers and administrators to understand their hesitancy toward adopting STEM edtech, and used what we learned to build a market strategy and competitive analysis.
   cover: /images/projects/stem-edtech-hesitancy/cover.jpg
   photos:
     - src: /images/projects/stem-edtech-hesitancy/01.jpg
@@ -166,7 +166,7 @@
   color: black
   line: "Audit of name bias in autocorrect tools, with a co-design session and survey of 101 participants"
   when: "January 2021 - May 2021"
-  summary: "An audit of how text-based products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures\n\nIn a survey of 101 participants, we found that the technology favors names of Western European and biblical origin. We later ran a co-design session to identify ways to improve the products we audited."
+  summary: "An audit of how text-based products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures\n\nMy team and I surveyed 101 participants and found that the technology favors names of Western European and biblical origin. We later ran a co-design session to identify ways to improve the products we audited."
   topics: ["Algorithmic Auditing", "Co-Design", "Algorithmic Bias", "Survey Research", "Natural Language Processing"]
   resources:
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
@@ -188,7 +188,7 @@
       fit: contain
       caption: "The survey form"
   story: |
-    While I was a student at UC Berkeley, I took Electrical Engineering and Computer Science (EECS) for All: Social Justice in EECS with Professor John Canny. For the final project, our team of four audited how well products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures.
+    While I was a student at UC Berkeley, I took Electrical Engineering and Computer Science (EECS) for All: Social Justice in EECS with Professor John Canny. For the final project, my team and I audited how well products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures.
 
     I recruited survey participants and was a designer in our co-design session with community members. In our survey of 101 participants, 85% had their names incorrectly autocorrected or underlined in red, and 75% experienced both. We found that name recognition technology favors names of Western European and biblical origin.
 
@@ -293,7 +293,7 @@
 
     I designed and built features for editing goals, canceling goals and transferring the money to other goals, making deposits toward goals, setting up automatic payments, earning badge rewards, and managing allowances as a parent. I also redesigned the goal detail page with a cleaner layout.
 
-    We built the app with Java, Parse, and Firebase Cloud Messaging, with mentorship from CodePath instructors and Facebook engineers.
+    My team and I built the app with Java, Parse, and Firebase Cloud Messaging, with mentorship from CodePath instructors and Facebook engineers.
   resources:
     links:
       - label: "View the code"
@@ -305,12 +305,12 @@
   color: blue
   line: "High-fidelity prototype of an app that connects young adults across the globe through real-time translation"
   when: "June 2019 - August 2019"
-  summary: "A high-fidelity prototype of an app that helps young adults make friends around the world\n\nOur team designed the app in Figma, from finding a pen pal by country to chatting with AI real-time translation that overcomes language barriers."
+  summary: "A high-fidelity prototype of an app that helps young adults make friends around the world\n\nMy team and I designed the app in Figma, from finding a pen pal by country to chatting with AI real-time translation that overcomes language barriers."
   topics: ["Human-Computer Interaction", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
   story: |
     Penpal is an app concept that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers.
 
-    Our team designed a high-fidelity prototype in Figma. In it, people can find a pen pal by country, accept new matches, and chat with each message translated in real time, with suggested conversation starters to help them get talking.
+    My team and I designed a high-fidelity prototype in Figma. In it, people can find a pen pal by country, accept new matches, and chat with each message translated in real time, with suggested conversation starters to help them get talking.
   cover: /images/projects/penpal/cover.webp # moving: three of the recordings below side by side
   photos:
     - src: /images/projects/penpal/01.webp
