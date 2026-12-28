@@ -279,7 +279,7 @@
   cover_focus: top # keeps everyone's heads in the photo when a card crops it
   photos:
     - src: /images/projects/penny/team.jpg
-      alt: "Sarah and three teammates standing together in front of a wall of comic book covers"
+      alt: "Sarah, two teammates and their mentor standing together in front of a wall of comic book covers"
   story: |
     As a Facebook University (FBU) software engineering intern, I worked on a team of three to develop Penny, an Android app that promotes financial literacy for kids by teaching them how to plan and save for purchases.
 
