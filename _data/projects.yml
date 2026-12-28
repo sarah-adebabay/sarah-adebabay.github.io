@@ -139,7 +139,7 @@
   tab: research
   top: true
   color: blue
-  role: "Educational Data Science and Learning Engineering Fellowship capstone"
+  line: "Pitch for teacher edtech review platform, shaped by interviews with K-12 teachers and administrators"
   when: "January 2021 - August 2021"
   summary: "Pitched YedTech, a teacher review and recommendation platform for edtech products and companies, to Schmidt Futures, drawing on interviews with K-12 teachers and administrators."
   topics: ["EdTech Adoption", "Teacher-Centered Design", "Stakeholder Research", "Learning Engineering"]

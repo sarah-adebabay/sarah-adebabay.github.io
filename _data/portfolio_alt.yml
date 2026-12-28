@@ -78,6 +78,7 @@ featured:
     why: "The backend for LinkedIn Profile's first third-party integration, bringing members' Duolingo language learning onto their profiles, plus a data takeout service for that partner data. It sits where learning, identity and platform data meet: what a learning app knows about you becomes part of how employers see you, and members need control over that data."
     read: "Shipped industry work. The integration laid the groundwork for 25+ more partners; the takeout service and GDPR compliance are the privacy side of the same project."
   - slug: stem-edtech-hesitancy
+    line: "Educational Data Science and Learning Engineering Fellowship capstone"
     groups: [personal-robots]
     why: "Interviews with K-12 teachers and administrators on why they hesitate to adopt STEM edtech, which became YedTech, a teacher review platform we pitched to Schmidt Futures. Any learning companion or classroom robot has to get past these same teachers."
     read: "A fellowship capstone on a team of three. The interviews are the research; the pitch is what we did with them."
