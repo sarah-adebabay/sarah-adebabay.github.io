@@ -29,6 +29,7 @@
     As a software engineer at LinkedIn, I worked on the Resume to Profile feature, which applied in-house LLMs to extract content from a member's uploaded resume. The feature was developed to help members build their profiles. I built the skills extraction component, which identified skills in a member's resume, formatted them, and suggested them for the member's profile.
 
     Once the project was launched, I built additional entry points across the site, including notifications, to increase usage. I also ran A/B experiments to evaluate use of Resume to Profile and its impact on metrics such as revenue and profile quality. This project taught me how generative AI can be used at a large scale and how to evaluate whether it helps members showcase their professional identities.
+  cover: /images/projects/resume-to-profile/cover.webp # moving: three steps of the recording side by side
   photos:
     - src: /images/projects/resume-to-profile/01.webp
       alt: "Phone screen recording: a member uploads their resume, reviews it, and gets suggested skills to add to their profile"
@@ -308,7 +309,7 @@
     Penpal is an app concept that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers.
 
     My team and I designed a high-fidelity prototype in Figma. In it, people can find a pen pal by country, accept new matches, and chat with each message translated in real time, with suggested conversation starters to help them get talking.
-  cover: /images/projects/penpal/cover.jpg
+  cover: /images/projects/penpal/cover.webp # moving: three of the recordings below side by side
   photos:
     - src: /images/projects/penpal/01.webp
       clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
