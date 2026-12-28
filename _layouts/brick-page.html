@@ -53,6 +53,7 @@
   {% elsif page.hero %}{% comment %} the hero already has the h1 {% endcomment %}
   {% else %}<h1 class="page-title">{{ page.page_title | default: page.title }}</h1>{% endif %}
   {% if page.role %}<p class="meta">{{ page.role }}</p>{% endif %}
+  {% for l in page.page_lines %}<p class="meta">{{ l }}</p>{% endfor %}
   {% if page.topics %}<ul class="stickers small" aria-label="Topics">{% for t in page.topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
   {% endcapture %}
   {% if page.stats %}
