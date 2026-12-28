@@ -2,7 +2,7 @@
 include.poster = image shown before it plays (the project's cover:); without one the frame stays plain, because YouTube's own thumbnail would contact Google on load.
 Shows the cover image with a play button; the YouTube player loads only when clicked (privacy-enhanced mode), so the page stays fast.
 Or a video file hosted on the site: src (the .mp4), poster (still image), title, ratio (e.g. "16 / 10", default 16 / 9). It loads only when clicked, too. {% endcomment %}
-{% include base_path %}{% assign v = include.v %}{% if v.src %}
+{% include base_path %}{% assign v = include.v %}{% assign poster = v.poster | default: include.poster %}{% unless v.src %}{% assign poster = include.poster %}{% endunless %}{% comment %} The poster is a CSS background, which browsers find late; ask for it up front. {% endcomment %}{% if poster %}<link rel="preload" as="image" href="{{ base_path }}{{ poster }}" fetchpriority="high">{% endif %}{% if v.src %}
 <figure class="proj-video">
   <div class="video-frame has-poster" data-file="{{ base_path }}{{ v.src }}" style="{% if v.ratio %}aspect-ratio: {{ v.ratio }}; {% endif %}background-image: url('{{ base_path }}{{ v.poster | default: include.poster }}')">
     <button type="button" class="video-play" aria-label="Play video: {{ v.title | escape }}"><span aria-hidden="true"></span></button>
