@@ -7,6 +7,7 @@
 #   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
+# page_role: false hides the role line on the project's own page; cards still show it.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # when: the project's dates, for the record and for keeping this list in order. Not shown anywhere on the site.
 # summary: the short text on cards. story: the project page text (Markdown).
@@ -20,12 +21,13 @@
   top: true
   color: blue
   role: "Software Engineer, LinkedIn"
-  summary: "An LLM-based feature that extracts skills from uploaded resumes to help members build their profiles, later expanded to more parts of the site."
+  page_role: false
+  summary: "An LLM-based feature that extracts content from a member's uploaded resume. I built the skills extraction component and ran A/B experiments to evaluate the feature's use and its impact on company metrics."
   topics: ["Generative AI", "Large Language Models", "A/B Testing", "Backend Engineering"]
   story: |
-    At LinkedIn I worked on Resume to Profile, an LLM-based feature that extracts skills from a member's uploaded resume so they can build out their profile faster. I then expanded it to more parts of the site.
+    As a software engineer at LinkedIn, I worked on the Resume to Profile feature, which applied in-house LLMs to extract content from a member's uploaded resume. The feature was developed to help members build their profiles. I built the skills extraction component, which identified skills in a member's resume, formatted them, and suggested them for the member's profile.
 
-    The work combined backend API development with experimentation: I evaluated LLM-powered features through A/B experiments and used SQL to analyze the results. It is where I learned how generative AI behaves at scale, and what it takes to make it trustworthy for real people.
+    Once the project was launched, I built additional entry points across the site, including notifications, to increase usage. I also ran A/B experiments to evaluate use of Resume to Profile and its impact on metrics such as revenue and profile quality. This project taught me how generative AI can be used at a large scale and how to evaluate whether it helps members showcase their professional identities.
   photos:
     - src: /images/projects/resume-to-profile/01.gif
       alt: "Phone screen recording: a member uploads their resume, reviews it, and gets suggested skills to add to their profile"
