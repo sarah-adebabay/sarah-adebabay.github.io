@@ -157,9 +157,9 @@
   tab: research
   top: true
   color: black
-  role: "UC Berkeley CS 194-100, group project"
+  line: "Survey of 101 students on name bias in autocorrect tools"
   when: "January 2021 - May 2021"
-  summary: "Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people."
+  summary: "An audit of how well products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures. I helped run a co-design session and a survey of 101 students, which found that the technology favors names of Western European and Biblical origin."
   topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
   resources:
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
@@ -181,7 +181,11 @@
       fit: contain
       caption: "The survey form"
   story: |
-    - Audited name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, surveying 101 people and finding that the technology favors names of Western European and Biblical origin
+    In a UC Berkeley computer science course (CS 194-100), my team of four audited how well products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures.
+
+    I helped write the project proposal and final report. I was also a designer in our co-design session, where I oriented our co-designer, and I recruited survey participants through my personal platform.
+
+    In our survey of 101 students, 85% have had their name incorrectly autocorrected or underlined in red, and 75% have experienced both. We found that the technology favors names of Western European and Biblical origin.
 
 - slug: camp-figma
   title: "Camp Figma: A Global Design Jam for Joy and Accessibility"
