@@ -104,31 +104,31 @@
   photos:
     - src: /images/projects/keats-redesign/01.jpg
       alt: "Prototype screen: My Courses page listing modules with progress bars, a timetable panel and an approaching deadlines panel"
-      caption: "My Courses screen"
+      caption: "My Courses"
       fit: contain
     - src: /images/projects/keats-redesign/02.jpg
       alt: "Prototype screen: Human Computer Interaction course page with week-by-week sections and checkable lecture materials"
-      caption: "Course Page screen"
+      caption: "Course page"
       fit: contain
     - src: /images/projects/keats-redesign/03.jpg
       alt: "Prototype screen: Assignments page listing coursework with due dates, completion checkboxes, feedback buttons and filter tags"
-      caption: "Assignments screen"
+      caption: "Assignments"
       fit: contain
     - src: /images/projects/keats-redesign/04.jpg
       alt: "Prototype screen: monthly calendar for February 2021 with color-coded events and filter tags"
-      caption: "Calendar screen"
+      caption: "Calendar"
       fit: contain
     - src: /images/projects/keats-redesign/05.jpg
       alt: "Prototype screen: Forums page with a card for each module showing lecturers, discussions, users and last activity"
-      caption: "Forums screen"
+      caption: "Forums"
       fit: contain
     - src: /images/projects/keats-redesign/06.jpg
       alt: "Prototype screen: Human Computer Interaction forum with student questions, tags, likes, replies and a filter tags panel"
-      caption: "Module Forum screen"
+      caption: "Module forum"
       fit: contain
     - src: /images/projects/keats-redesign/07.jpg
       alt: "Prototype screen: lecturer profile page with photo, role, send message and send email buttons, about section and publications"
-      caption: "Staff Profile screen"
+      caption: "Staff profile"
       fit: contain
   story: |
     While I was a student at King’s College London, my team and I redesigned KEATS, the university’s academic dashboard, and built an interactive prototype.
