@@ -86,6 +86,7 @@ featured:
   - slug: camp-figma
   - slug: fundamentals
   - slug: penny
+    line: "Facebook University (FBU) Software Engineering Intern, team project"
     cover_focus: top # keeps the top of the photo when the tile crops it
 
 # Where the hero bricks' links go on this page: each scrolls to its matching section here.
