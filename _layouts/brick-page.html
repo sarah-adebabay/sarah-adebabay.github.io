@@ -51,7 +51,7 @@
   {% capture head %}
   {% if page.pdf %}<div class="page-head"><h1 class="page-title">{{ page.title }}</h1><a class="btn primary" href="{{ base_path }}{{ page.pdf }}">Download PDF</a></div>
   {% elsif page.hero %}{% comment %} the hero already has the h1 {% endcomment %}
-  {% else %}<h1 class="page-title">{{ page.page_title | default: page.title }}</h1>{% endif %}
+  {% else %}<h1 class="page-title">{{ page.page_title | default: page.title | replace: 'K-12', '<span class="nb">K-12</span>' }}</h1>{% endif %}
   {% if page.role %}<p class="meta">{{ page.role }}</p>{% endif %}
   {% for l in page.page_lines %}<p class="meta">{{ l }}</p>{% endfor %}
   {% if page.topics %}<ul class="stickers small" aria-label="Topics">{% for t in page.topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}

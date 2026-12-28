@@ -920,6 +920,7 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .car-slide > .card .stickers::before { content: ""; order: 1; flex-basis: 100%; }
   .car-slide > .card .stickers li:nth-child(n+3) { order: 2; }
 }
+.nb { white-space: nowrap; } /* keeps "K-12" on one line in project titles */
 /* Side by side, project cards keep each part at the same height (Sarah): every title gets room for two lines, so the text under it starts level, and tags sit at the bottom of the card. */
 @media screen and (min-width: 768px) {
   .car-slide > .has-cover, .projects:not(.one) > .has-cover { display: flex; flex-direction: column; }
