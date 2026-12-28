@@ -927,6 +927,8 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 @media screen and (min-width: 768px) {
   .car-slide > .has-cover, .projects:not(.one) > .has-cover { display: flex; flex-direction: column; }
   .car-slide > .has-cover h3, .projects:not(.one) > .has-cover h3, a.alt-tile-title { min-height: 2lh; }
+  .car-slide > .has-cover .card-summary p:first-child:not(:last-child) { min-height: 3lh; } /* the italic phrase gets three lines (four on narrower cards), so the sentences under it start level too */
+  @container (max-width: 401px) { .car-slide > .has-cover .card-summary p:first-child:not(:last-child) { min-height: 4lh; } }
   .car-slide > .has-cover .stickers, .projects:not(.one) > .has-cover .stickers { margin-top: auto; padding-top: 14px; }
 }
 /* Cover image across the top of a project card in the home carousels and the CV grids. The CV drops the summary, and so do the carousels on phones, to keep cards short. */
