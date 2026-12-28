@@ -303,7 +303,7 @@
   line: "High-fidelity prototype of an app that connects young adults across the globe through real-time translation"
   when: "June 2019 - August 2019"
   summary: "A high-fidelity prototype of an app that helps young adults make friends around the world\n\nMy team and I designed the app in Figma, from finding a pen pal by country to chatting with AI real-time translation that overcomes language barriers."
-  topics: ["HCI", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
+  topics: ["Human-Computer Interaction", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
   story: |
     Penpal is an app concept that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers.
 
