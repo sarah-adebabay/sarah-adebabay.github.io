@@ -920,6 +920,12 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .car-slide > .card .stickers::before { content: ""; order: 1; flex-basis: 100%; }
   .car-slide > .card .stickers li:nth-child(n+3) { order: 2; }
 }
+/* Side by side, project cards keep each part at the same height (Sarah): every title gets room for two lines, so the text under it starts level, and tags sit at the bottom of the card. */
+@media screen and (min-width: 768px) {
+  .car-slide > .has-cover, .projects:not(.one) > .has-cover { display: flex; flex-direction: column; }
+  .car-slide > .has-cover h3, .projects:not(.one) > .has-cover h3, a.alt-tile-title { min-height: 2lh; }
+  .car-slide > .has-cover .stickers, .projects:not(.one) > .has-cover .stickers { margin-top: auto; padding-top: 14px; }
+}
 /* Cover image across the top of a project card in the home carousels and the CV grids. The CV drops the summary, and so do the carousels on phones, to keep cards short. */
 .card-cover { margin: -22px -22px 16px; aspect-ratio: 2 / 1; border-bottom: 2.5px solid var(--line); border-radius: 5px 5px 0 0; overflow: hidden; background: var(--soft); }
 .card-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
