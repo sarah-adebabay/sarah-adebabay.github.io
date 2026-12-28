@@ -9,7 +9,7 @@
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
 # line: optional short phrase on what I did, under the title on the CV's cards in place of role. Not shown on the home page or project page.
 # role: optional line under the title on cards and the project's own page. Leave it out to show none.
-# advisor: optional line under the title (after role) on the project's own page only.
+# page_lines: optional lines under the title on the project's own page only, not on cards.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # when: the project's dates, for the record and for keeping this list in order. Not shown anywhere on the site.
 # summary: the short text on cards. story: the project page text (Markdown).
@@ -58,13 +58,13 @@
 
 - slug: data-science-day
   title: "All About STEM: Data Science Day"
+  line: "Justice-centered data science event for 98 Black K-12 students, from design to research"
   tab: research
   color: yellow
   badge: "co-founded!"
-  role: "Co-Lead Organizer and Curriculum Designer"
-  advisor: "Faculty Advisor: Professor Erin Murphy-Graham"
+  page_lines: ["Co-Lead Organizer and Curriculum Designer", "Faculty Advisor: Professor Erin Murphy-Graham"]
   when: "November 2020 - May 2021"
-  summary: "A justice-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
+  summary: "A K-12 outreach event that taught 98 Black students data science and machine learning through a justice-centered curriculum. I co-led the event, designed the workshops, and surveyed students before and after."
   stats:
     - number: "98"
       label: "Black K-12 students taught"

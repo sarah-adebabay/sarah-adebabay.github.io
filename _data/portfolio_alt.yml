@@ -58,6 +58,7 @@ groups:
 # line: optional text under the title on this page's tile; without it the tile shows the project's role.
 featured:
   - slug: data-science-day
+    line: "Co-Lead Organizer and Curriculum Designer"
     groups: [personal-robots, social-algorithms]
     why: "A justice-centered data science and machine learning curriculum for 98 Black K-12 students, co-designed with two high school students. It is my closest work to AI literacy for young learners: students worked with real data, tested their own hypotheses, and asked whether the data behind a claim is fair."
     read: "The curriculum and the pre/post study are the work. The event was the delivery, not the outcome."
