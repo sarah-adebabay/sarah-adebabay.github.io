@@ -165,15 +165,15 @@
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
   photos:
     - src: /images/projects/name-recognition-audit/01.jpg
-      alt: "Survey results from 101 students: 85% have had their name incorrectly autocorrected or red-underlined, and 75% have experienced both. Pie charts: 79.2% said yes to name autocorrected, 81.2% said yes to a red underline under their name."
+      alt: "Survey results from 101 participants: 85% have had their name incorrectly autocorrected or red-underlined, and 75% have experienced both. Pie charts: 79.2% said yes to name autocorrected, 81.2% said yes to a red underline under their name."
       fit: contain
-      caption: "Survey results from 101 students"
+      caption: "Survey results from 101 participants"
     - src: /images/projects/name-recognition-audit/02.jpg
-      alt: "Bar chart, The Numbers by Region: share of students who said yes to having their name autocorrected or red-underlined, by the region their name comes from. Middle Eastern and North African and Sub-Saharan African names were at 100% on both, South Asian about 83% and 92%, South American about 69% and 77%, Western European about 54% and 46%."
+      alt: "Bar chart, The Numbers by Region: share of participants who said yes to having their name autocorrected or red-underlined, by the region their name comes from. Middle Eastern and North African and Sub-Saharan African names were at 100% on both, South Asian about 83% and 92%, South American about 69% and 77%, Western European about 54% and 46%."
       fit: contain
       caption: "Results by region of name origin"
     - src: /images/projects/name-recognition-audit/03.jpg
-      alt: "Bar chart, The Numbers by Religion: Quranic names were autocorrected and red-underlined for 100% of students, Biblical names about 45% and 54%, and names with neither origin about 80% and 82%."
+      alt: "Bar chart, The Numbers by Religion: Quranic names were autocorrected and red-underlined for 100% of participants, Biblical names about 45% and 54%, and names with neither origin about 80% and 82%."
       fit: contain
       caption: "Results by religious origin of name"
     - src: /images/projects/name-recognition-audit/04.jpg
