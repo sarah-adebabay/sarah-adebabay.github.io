@@ -930,8 +930,10 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .car-slide > .has-cover .stickers, .projects:not(.one) > .has-cover .stickers { margin-top: auto; padding-top: 14px; }
 }
 /* Cover image across the top of a project card in the home carousels and the CV grids. The CV drops the summary, and so do the carousels on phones, to keep cards short. */
-.card-cover { margin: -22px -22px 16px; aspect-ratio: 2 / 1; border-bottom: 2.5px solid var(--line); border-radius: 5px 5px 0 0; overflow: hidden; background: var(--soft); }
-.card-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* The 16:9 height comes from padding, not aspect-ratio: Safari works that out before the negative side margins widen the cover, so the
+   cover came out too short and cut the image off. 56.25% is of the card's inner width; 24.75px covers the 44px the margins add. */
+.card-cover { flex: none; position: relative; box-sizing: border-box; margin: -22px -22px 16px; padding-top: calc(56.25% + 24.75px); border-bottom: 2.5px solid var(--line); border-radius: 5px 5px 0 0; overflow: hidden; background: var(--soft); }
+.card-cover img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 .card-cover.contain { background: #fff; }
 .card-cover.contain img { object-fit: contain; }
 @media (max-width: 767px) { .car-slide > .has-cover .card-summary { display: none; } }
@@ -1194,8 +1196,8 @@ body:has(.jumpbar) .record, body:has(.jumpbar) .record h3[id] { scroll-margin-to
   transition: transform .15s ease, box-shadow .15s ease; }
 .alt-tile:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--line); }
 .alt-tile.static:hover { transform: none; box-shadow: 6px 6px 0 var(--line); } /* talk tiles are not links */
-.alt-tile-cover { display: block; aspect-ratio: 16 / 9; background: var(--soft); border-bottom: 3px solid var(--line); overflow: hidden; }
-.alt-tile-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.alt-tile-cover { display: block; flex: none; position: relative; aspect-ratio: 16 / 9; background: var(--soft); border-bottom: 3px solid var(--line); overflow: hidden; }
+.alt-tile-cover img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 .alt-tile-cover.empty { background-color: var(--g);
   background-image: radial-gradient(circle at center, rgba(255,255,255,.28) 0 13px, rgba(0,0,0,.18) 14px 16px, transparent 17px);
   background-size: 56px 56px; background-position: 14px 14px; }
@@ -1204,10 +1206,9 @@ body:has(.jumpbar) .record, body:has(.jumpbar) .record h3[id] { scroll-margin-to
 .alt-tile-meta { color: var(--muted); font-size: .95rem; }
 .alt-tile-cover.contain { background: #fff; }
 .alt-tile-cover.contain img { object-fit: contain; }
-/* Featured tiles: three columns on laptops and up, with smaller titles and shorter covers, so all tiles fit on one laptop screen. */
+/* Featured tiles: three columns on laptops and up, with smaller titles. */
 @media (min-width: 1024px) {
   .alt-tiles { grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .alt-tile-cover { aspect-ratio: 2 / 1; }
   .alt-tile-body { padding: 14px 16px 16px; gap: 4px; }
   .alt-tile-title { font-size: 1rem; }
   .alt-tile-meta { font-size: .88rem; }
@@ -1234,11 +1235,10 @@ button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; 
 .alt-tile-btns .btn { font-size: .85rem; padding: 7px 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
 /* Talk tiles in a grid (alt page and CV): tight text and buttons, and the space saved goes to the photo (Sarah). */
 @media (min-width: 1024px) {
-  .alt-tiles > .static .alt-tile-cover { aspect-ratio: 16 / 9; }
-  .alt-tiles > .static .alt-tile-body { padding: 11px 16px 14px; }
-  .alt-tiles > .static .alt-tile-meta { line-height: 1.35; }
-  .alt-tiles > .static .alt-tile-btns { padding-top: 6px; }
-  .alt-tiles > .static .alt-tile-btns .btn { padding: 5px 12px; }
+  .alt-tiles > .static:has(.alt-tile-date) .alt-tile-body { padding: 11px 16px 14px; }
+  .alt-tiles > .static:has(.alt-tile-date) .alt-tile-meta { line-height: 1.35; }
+  .alt-tiles > .static:has(.alt-tile-date) .alt-tile-btns { padding-top: 6px; }
+  .alt-tiles > .static:has(.alt-tile-date) .alt-tile-btns .btn { padding: 5px 12px; }
 }
 @media print { .alt-tile-btns { display: none; } }
 /* Featured tiles: the project title is the link (the cover links too, for mouse users). */
