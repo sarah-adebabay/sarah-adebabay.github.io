@@ -62,7 +62,6 @@ featured:
     why: "A justice-centered data science and machine learning curriculum for 98 Black K-12 students, co-designed with two high school students. It is my closest work to AI literacy for young learners: students worked with real data, tested their own hypotheses, and asked whether the data behind a claim is fair."
     read: "The curriculum and the pre/post study are the work. The event was the delivery, not the outcome."
   - slug: name-recognition-audit
-    line: "UC Berkeley CS 194-100, group project"
     groups: [social-algorithms, cyborg-psychology]
     why: "An audit of name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, with a survey of 101 people. The technology favors names of Western European and Biblical origin, so the same product works worse for the people least often in the training data."
     read: "A class group project. The full report is linked on the project page."
