@@ -45,7 +45,7 @@
   color: green
   role: "Software Engineer, LinkedIn"
   page_role: false
-  summary: "Delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, plus a data takeout service for the new partner data."
+  summary: "A feature that allows LinkedIn members to show their language proficiency by linking their Duolingo Score to their LinkedIn profile. I built the backend, including storage and a third-party data takeout service, laying the foundation for 25+ additional partners."
   topics: ["Backend Engineering", "API Integrations", "Data Modeling", "Skills-Based Credentials", "Third-Party Partnerships", "Data Privacy & GDPR"]
   cover: /images/projects/third-party-profile-integration/cover.jpg
   video:
