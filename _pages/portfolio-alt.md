@@ -115,7 +115,9 @@ jump_nav:
   </section>
   <section class="alt-bg" id="industry-experience">
   <h3 class="alt-bg-head">Industry Experience</h3>
-  {% assign jobs = site.data.experience | slice: 0, 1 | concat: alt.background %}
+  {% assign jobs = site.data.experience | slice: 0, 1 %}
+  {% for p in alt.job_projects %}{% assign more = site.data.experience | where: "project", p %}{% assign jobs = jobs | concat: more %}{% endfor %}
+  {% assign jobs = jobs | concat: alt.background %}
   {% include brick/timeline.html items=jobs full=true avoid="blue,yellow" %}
   </section>
   <section class="alt-bg" id="teaching">

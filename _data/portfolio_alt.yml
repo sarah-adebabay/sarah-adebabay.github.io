@@ -81,7 +81,7 @@ featured:
     groups: [cyborg-psychology]
     why: "A high-fidelity prototype of an app that helps young adults make friends across the world, with AI real-time translation removing the language barrier. It asks what a genuine connection feels like when AI sits in the middle of it."
     read: "A design prototype, not a shipped product."
-  - slug: camp-figma
+  - slug: keats-redesign
   - slug: fundamentals
   - slug: penny
     cover_focus: top # keeps the top of the photo when the tile crops it
@@ -102,7 +102,9 @@ brick_links:
     link: "#leadership"
     link_text: "See community engagement"
 
-# Extra jobs under Background > Industry Experience, after the latest job (newest first). Same fields as _data/experience.yml.
+# Extra jobs under Background > Industry Experience, after the latest job (newest first): job_projects lists the project: of jobs in
+# _data/experience.yml; background holds jobs written out here, with the same fields as that file.
+job_projects: [camp-figma]
 background: []
 
 # Extra cards under Background > Education, after the schools from _data/home.yml. detail is optional.
