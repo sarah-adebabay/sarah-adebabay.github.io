@@ -7,7 +7,7 @@ A slide can be a video hosted on the site: add video: (the .mp4); src is then it
   <ul class="car-track" id="car-photos" tabindex="0" aria-label="Photos, use the arrow keys or swipe to see more">
     {% for ph in photos %}<li class="car-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ total }}">
       <figure class="photo">
-        <div class="photo-frame{% if ph.fit == 'contain' %} contain{% elsif ph.fit == 'phone' %} phone{% endif %}"><img src="{{ base_path }}{{ ph.src }}" alt="{{ ph.alt | escape }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async">{% if ph.video %}<button type="button" class="video-play photo-play" data-file="{{ base_path }}{{ ph.video }}" aria-label="Play video: {{ ph.alt | escape }}"><span aria-hidden="true"></span></button>{% endif %}</div>
+        <div class="photo-frame{% if ph.fit == 'contain' %} contain{% elsif ph.fit == 'phone' %} phone{% endif %}"><img src="{{ base_path }}{{ ph.src }}" alt="{{ ph.alt | escape }}" {% if forloop.first %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">{% if ph.video %}<button type="button" class="video-play photo-play" data-file="{{ base_path }}{{ ph.video }}" aria-label="Play video: {{ ph.alt | escape }}"><span aria-hidden="true"></span></button>{% endif %}</div>
         {% if ph.caption %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}
       </figure>
     </li>

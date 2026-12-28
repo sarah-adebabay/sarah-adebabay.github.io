@@ -95,6 +95,20 @@ def clean_gif(data):
     return b"".join(out) + b";"
 
 
+def clean_webp(data):
+    out, i = b"", 12
+    while i + 8 <= len(data):
+        kind, size = data[i:i + 4], int.from_bytes(data[i + 4:i + 8], "little")
+        end = i + 8 + size + (size & 1)
+        chunk = data[i:end]
+        if kind == b"VP8X":
+            chunk = chunk[:8] + bytes([chunk[8] & ~0x0C]) + chunk[9:]  # clear the "has EXIF" and "has XMP" flags
+        if kind in (b"VP8X", b"ICCP", b"ANIM", b"ANMF", b"ALPH", b"VP8 ", b"VP8L"):
+            out += chunk
+        i = end
+    return b"RIFF" + (len(out) + 4).to_bytes(4, "little") + b"WEBP" + out
+
+
 def clean_video(data, ext):
     with tempfile.TemporaryDirectory() as tmp:
         src, dst = os.path.join(tmp, "in" + ext), os.path.join(tmp, "out" + ext)
@@ -128,11 +142,13 @@ def clean(path, data):
         return clean_png(data)
     if data[:4] == b"GIF8":
         return clean_gif(data)
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return clean_webp(data)
     if ext in (".mp4", ".mov", ".m4v"):
         return clean_video(data, ext)
     if data[:5] == b"%PDF-":
         return clean_pdf(data)
-    if ext in (".webp", ".heic", ".heif", ".avif", ".tif", ".tiff", ".webm"):
+    if ext in (".heic", ".heif", ".avif", ".tif", ".tiff", ".webm"):
         sys.exit(f"{path}: this type can't be cleaned here. Convert it to JPG, PNG or MP4 first.")
     return data
 

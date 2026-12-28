@@ -9,7 +9,7 @@ include.thesis = intro text (default: thesis in _data/home.yml); include.contact
         <button class="hello" type="button" aria-label="{{ h.hero_greetings[0].label }}. Tap to change language">
           {% for g in h.hero_greetings %}
           <span class="variant" data-label="{{ g.label }}" aria-hidden="true"{% unless forloop.first %} hidden{% endunless %}>
-            {% if g.kind == 'asl' %}<span class="hands">{% for c in g.letters %}<img src="{{ base_path }}/assets/asl/{{ c }}.png" alt="" style="--n: {{ forloop.index0 }}">{% endfor %}</span>{{ g.after }}
+            {% if g.kind == 'asl' %}<span class="hands">{% for c in g.letters %}<img src="{{ base_path }}/assets/asl/{{ c }}.png" alt="" style="--n: {{ forloop.index0 }}" fetchpriority="low">{% endfor %}</span>{{ g.after }}
             {% elsif g.kind == 'amharic' %}<span class="am">{{ g.text }}</span>
             {% else %}{{ g.text }}{% endif %}
             {% if forloop.first %}<span class="wave">👋🏽</span>{% endif %}
@@ -20,7 +20,7 @@ include.thesis = intro text (default: thesis in _data/home.yml); include.contact
       </div>
       {% if h.photo_spot == 'left' %}
       <div class="name-row">
-        <div class="me-brick"><span class="stud" aria-hidden="true"></span><span class="stud" aria-hidden="true"></span><img src="{{ base_path }}{{ h.photo }}" alt="{{ h.photo_alt }}"></div>
+        <div class="me-brick"><span class="stud" aria-hidden="true"></span><span class="stud" aria-hidden="true"></span><img src="{{ base_path }}{{ h.photo }}" alt="{{ h.photo_alt }}" fetchpriority="high"></div>
         <div class="name-block">
           <h1><span>Sarah</span><span>Adebabay</span></h1>
           {% if h.tagline %}<p class="tagline">{% for t in h.tagline %}<span>{{ t }}</span> {% endfor %}</p>{% endif %}
@@ -49,7 +49,7 @@ include.thesis = intro text (default: thesis in _data/home.yml); include.contact
           {% if h.photo_spot != 'left' %}
           <button class="brick photo-brick" type="button" aria-pressed="false" aria-controls="brick-info-me" data-i="me" style="--d: 4" aria-label="Photo of Sarah. {{ h.me.label }}">
             <span class="stud" aria-hidden="true"></span><span class="stud" aria-hidden="true"></span>
-            <img src="{{ base_path }}{{ h.photo }}" alt="">
+            <img src="{{ base_path }}{{ h.photo }}" alt="" fetchpriority="high">
           </button>
           {% endif %}
           {% assign n = h.bricks | size %}

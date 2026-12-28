@@ -40,7 +40,7 @@
   where: "Seattle, Washington"
   when: "June 2019 - August 2019"
   bullets:
-    - "Developed Penny, a financial literacy Android app for youth to plan and save for purchases, on a team using Parse, Java, and Heroku"
+    - "Developed Penny, a financial literacy Android app for youth to plan and save for purchases, on a team using Parse, Java, and Firebase"
     - "Designed and built features for goal editing and cancellation with money transfers between goals, automatic payments, badge rewards, and a parent allowance manager"
     - "Completed four other Android apps individually, including a Twitter client and an Instagram-style app using Parse"
     - "Studied Android development under the mentorship of Facebook engineers and CodePath instructors"

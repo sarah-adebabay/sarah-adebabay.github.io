@@ -289,3 +289,43 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(trim);
   window.addEventListener('resize', trim);
 })();
+
+// ----- Images ready before you reach them -----
+// Images below the first screen are loading="lazy" in the HTML, so they never compete with the hero. Once the page has
+// loaded, this fetches them in page order, two at a time, instead of waiting for each one to come near the screen.
+// Project photo carousels can hold several large recordings, so those stay two slides ahead rather than loading them all.
+// Skipped when the visitor asked to save data or is on a very slow connection: images then load as they scroll.
+(function () {
+  var AT_ONCE = 2, AHEAD = 2;
+  var net = navigator.connection;
+  if (net && (net.saveData || /2g/.test(net.effectiveType || ''))) return;
+
+  var queue = [], active = 0;
+  function pump() {
+    while (active < AT_ONCE && queue.length) {
+      var img = queue.shift();
+      if (img.complete && img.naturalWidth) continue; // already here
+      active++;
+      img.addEventListener('load', done, { once: true });
+      img.addEventListener('error', done, { once: true });
+      img.loading = 'eager';
+    }
+  }
+  function done() { active--; pump(); }
+  function add(imgs) { queue = queue.concat(imgs); pump(); }
+  function lazy(root) { return Array.prototype.slice.call(root.querySelectorAll('img[loading="lazy"]')); }
+
+  function start() {
+    add(lazy(document).filter(function (img) { return !img.closest('.photo-car'); }));
+    Array.prototype.forEach.call(document.querySelectorAll('.photo-car .car-track'), function (track) {
+      var slides = Array.prototype.slice.call(track.children), reached = 0;
+      function ahead() {
+        var now = Math.round(track.scrollLeft / Math.max(1, track.clientWidth)) + AHEAD;
+        for (; reached < slides.length && reached <= now; reached++) add(lazy(slides[reached]));
+      }
+      track.addEventListener('scroll', ahead, { passive: true });
+      ahead();
+    });
+  }
+  if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+})();
