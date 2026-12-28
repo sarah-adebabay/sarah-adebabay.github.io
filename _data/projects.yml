@@ -198,7 +198,7 @@
   color: red
   line: "Design jam with 260+ attendees from 8+ countries"
   when: "July 2020 - September 2020"
-  summary: "Figma’s first global design jam, themed around using design to spark joy and improve accessibility\n\nAs an inaugural student fellow at Figma for Education, I organized and hosted the event for over 260 attendees from 8+ countries."
+  summary: "Figma’s first global design jam, themed around using design to spark joy and improve accessibility\n\nAs an inaugural student fellow, I organized and hosted the event for over 260 attendees from 8+ countries."
   stats:
     - number: "260+"
       label: "attendees"
@@ -208,7 +208,7 @@
       label: "community growth"
   topics: ["Design Education", "Virtual Learning Communities", "Education Partnerships", "Event Design", "Hackathon Organizing", "Community Building"]
   story: |
-    I was one of five undergraduate students invited to build the foundation of Figma’s educational presence. As an inaugural student fellow at Figma for Education, I:
+    I was one of five undergraduate students invited to build the foundation of Figma’s educational presence. As an inaugural student fellow at Figma, I:
   highlights:
     - "Organized and hosted Camp Figma, the company’s first global design jam, themed around using design to spark joy and improve accessibility. The event brought together over 260 attendees from more than eight countries, leading to a 20% increase in Figma’s Virtual Campus community (1,195 members)."
     - "Co-led hackathon partnerships; compiled a CRM of 100 North American hackathons and created principles, strategy, and budget allocation for the upcoming cycle"
