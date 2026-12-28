@@ -223,11 +223,11 @@
 
 - slug: fundamentals
   title: "FUNdamentals: Early Childhood Education Games and Quizzes"
+  line: "Website to teach kids the alphabet, colors, and numbers"
   tab: work
   top: true
-  role: "Google Software Product Sprint (SPS), team project"
   when: "Summer 2020"
-  summary: "A web app that teaches early learners the alphabet, colors, and numbers through interactive pages, games, and quizzes."
+  summary: "A website that teaches young children the alphabet, colors, and numbers. During Google's Software Product Sprint (SPS), I built the alphabet page and the sounds that play each letter aloud."
   topics: ["Early Childhood Education", "Web Development", "JavaScript", "Google App Engine"]
   cover: /images/projects/fundamentals/cover.jpg
   photos:
@@ -253,14 +253,11 @@
       caption: "Numbers page"
       fit: contain
   story: |
-    During Google's Software Product Sprint, my team built FUNdamentals, a web app that teaches early education concepts. Learners explore the alphabet, colors, and numbers, then practice with games and quizzes.
+    As part of Google's Software Product Sprint (SPS), a program for high-potential aspiring technologists, I worked on a team to design and build FUNdamentals, a website that teaches young children the alphabet, colors, and numbers through interactive pages, games, and quizzes.
 
-    **What I built**
+    I built the alphabet page and added sounds that play each letter aloud when a child clicks it.
 
-    - The alphabet page, linked from the colors section
-    - Sounds that play each letter aloud when a learner clicks it
-
-    **Built with** HTML, CSS, and JavaScript, deployed on Google App Engine.
+    My team and I built the website with HTML, CSS, and JavaScript, and deployed it on Google App Engine.
   resources:
     links:
       - label: "View the code"
