@@ -7,7 +7,8 @@
 #   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
-# page_role: false hides the role line on the project's own page; cards still show it.
+# line: optional short phrase on what I did, under the title on the CV's cards in place of role. Not shown on the home page or project page.
+# role: optional line under the title on cards and the project's own page. Leave it out to show none.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # when: the project's dates, for the record and for keeping this list in order. Not shown anywhere on the site.
 # summary: the short text on cards. story: the project page text (Markdown).
@@ -17,11 +18,10 @@
 
 - slug: resume-to-profile
   title: "Resume to Profile: Extracting Content with Generative AI"
+  line: "Skills extraction with in-house LLMs at LinkedIn"
   tab: work
   top: true
   color: blue
-  role: "Software Engineer, LinkedIn"
-  page_role: false
   summary: "An LLM-based feature that extracts content from a member's uploaded resume. I built the skills extraction component and ran A/B experiments to evaluate the feature's use and its impact on company metrics."
   topics: ["Generative AI", "Large Language Models", "A/B Testing", "Backend Engineering"]
   story: |
@@ -39,21 +39,21 @@
 
 - slug: third-party-profile-integration
   title: "Duolingo on LinkedIn: Profile's First Third-Party Integration"
+  line: "Backend and data privacy for Duolingo integration, the foundation for 25+ partners"
   page_title: "LinkedIn Profile's First Third-Party Integration with Duolingo"
   tab: work
   top: true
   color: green
-  role: "Software Engineer, LinkedIn"
-  summary: "Delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, plus a data takeout service for the new partner data."
+  summary: "A feature that allows LinkedIn members to show their language proficiency by linking their Duolingo Score to their LinkedIn profile. I built the backend, including storage and a third-party data takeout service, laying the foundation for 25+ partners."
   topics: ["Backend Engineering", "API Integrations", "Data Modeling", "Skills-Based Credentials", "Third-Party Partnerships", "Data Privacy & GDPR"]
   cover: /images/projects/third-party-profile-integration/cover.jpg
   video:
     youtube: "https://www.youtube.com/watch?v=b7BKXFsi4qQ"
     title: "Launch video"
   story: |
-    I delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, and worked on expanding integrations to more partners.
+    As a software engineer at LinkedIn, I delivered the backend for LinkedIn Profile's first third-party integration, with Duolingo, laying the foundation for 25+ partners.
 
-    Because the integration brought new partner data onto member profiles, I also built a data takeout service for that third-party data, handled PII and sensitive data, and kept GDPR and data compliance standards current.
+    As part of this work, I built the storage for members' third-party data and a data takeout service for it, handling their personal data in line with GDPR and privacy standards.
 
 - slug: data-science-day
   title: "All About STEM: Data Science Day"
