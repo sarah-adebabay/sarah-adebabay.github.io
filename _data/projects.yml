@@ -89,9 +89,9 @@
   title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
   tab: research
   color: green
-  role: "King’s E-learning and Teaching Service (KEATS), King’s College London"
+  line: "Dashboard prototype for King’s College London students, shaped by interviews and a usability study"
   when: "September 2021 - December 2021"
-  summary: "Interviewed students, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study."
+  summary: "A redesign and interactive prototype of KEATS, the academic dashboard used by students at King’s College London\n\nMy team and I interviewed students, coded their responses into themes and personas, and designed the prototype, which we refined through a usability study."
   topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
   resources:
     report: https://drive.google.com/file/d/1mdh3AiwFK1PgOrATRRN27RW4j14KuZ0U/view
@@ -128,7 +128,11 @@
       caption: "Staff Profile screen"
       fit: contain
   story: |
-    - Conducted student interviews, coded responses into themes and personas, and prototyped a learning experience for King’s College London students, refined through a usability study
+    While I was a student at King’s College London, my team and I redesigned KEATS, the university’s academic dashboard, and built an interactive prototype.
+
+    We interviewed students, coded their responses into themes and personas, and refined the prototype through a usability study.
+
+    Our final report contains detailed findings from the interviews and usability study.
 
 - slug: stem-edtech-hesitancy
   title: "YedTech: STEM EdTech Hesitancy in K-12 Schools"
@@ -193,9 +197,8 @@
   top: true
   color: red
   line: "Design jam with 260+ attendees from 8+ countries"
-  role: "Inaugural Student Fellow, Figma for Education Team"
   when: "July 2020 - September 2020"
-  summary: "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with over 260 attendees from 8+ countries."
+  summary: "Figma’s first global design jam, themed around using design to spark joy and improve accessibility\n\nAs an inaugural student fellow at Figma, I organized and hosted the event for over 260 attendees from 8+ countries."
   stats:
     - number: "260+"
       label: "attendees"
@@ -205,9 +208,9 @@
       label: "community growth"
   topics: ["Design Education", "Virtual Learning Communities", "Education Partnerships", "Event Design", "Hackathon Organizing", "Community Building"]
   story: |
-    I was invited as one of five undergraduate students to build the foundation of Figma’s education presence.
+    I was one of five undergraduate students invited to build the foundation of Figma’s educational presence. As an inaugural student fellow at Figma, I:
   highlights:
-    - "Organized and hosted Camp Figma, the first global design jam on using design to spark joy and improve accessibility, with over 260 attendees from 8+ countries, leading to a 20% increase in Figma’s Virtual Campus community, to 1,195 members"
+    - "Organized and hosted Camp Figma, the company’s first global design jam, themed around using design to spark joy and improve accessibility. The event brought together over 260 attendees from more than eight countries, leading to a 20% increase in Figma’s Virtual Campus community (1,195 members)."
     - "Co-led hackathon partnerships; compiled a CRM of 100 North American hackathons and created principles, strategy, and budget allocation for the upcoming cycle"
   cover: /images/projects/camp-figma/cover.jpg
   photos:
