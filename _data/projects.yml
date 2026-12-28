@@ -227,7 +227,7 @@
   tab: work
   top: true
   when: "Summer 2020"
-  summary: "A website that teaches young children the alphabet, colors, and numbers. During Google's Software Product Sprint (SPS), I built the alphabet page and the sounds that play each letter aloud."
+  summary: "A website that teaches young children the alphabet, colors, and numbers. During Google's Software Product Sprint (SPS), I helped brainstorm and design the website, and built the sounds that play each letter aloud."
   topics: ["Early Childhood Education", "Web Development", "JavaScript", "Google App Engine"]
   cover: /images/projects/fundamentals/cover.jpg
   photos:
@@ -255,7 +255,7 @@
   story: |
     As part of Google's Software Product Sprint (SPS), a program for high-potential aspiring technologists, I worked on a team to design and build FUNdamentals, a website that teaches young children the alphabet, colors, and numbers through interactive pages, games, and quizzes.
 
-    I built the alphabet page and added sounds that play each letter aloud when a child clicks it.
+    I helped brainstorm and design the website, and built the sounds that play each letter aloud when a child clicks it.
 
     My team and I built the website with HTML, CSS, and JavaScript, and deployed it on Google App Engine.
   resources:
