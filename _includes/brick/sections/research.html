@@ -7,7 +7,7 @@
 {% include brick/see-more.html full=include.full anchor="research-programs" count=site.data.research.programs.size noun="programs" %}
 <h3 class="sub"{% if include.full %} id="research-projects"{% endif %}>{% if include.full %}Research Projects{% else %}Selected Research Projects{% endif %}</h3>
 {% if include.full %}<div class="projects">
-  {% for item in projects %}{% if item.tab == 'research' %}{% if include.full or item.top %}{% include brick/project.html item=item max_topics=4 cover=true %}{% endif %}{% endif %}{% endfor %}
+  {% for item in projects %}{% if item.tab == 'research' %}{% if include.full or item.top %}{% include brick/project.html item=item max_topics=4 cover=true line=true %}{% endif %}{% endif %}{% endfor %}
 </div>
 {% else %}{% include brick/project-carousel.html tab="research" anchor="research-projects" label="Selected Research Projects" %}
 {% endif %}

@@ -901,6 +901,8 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .car-slide:nth-child(odd) > .card { transform: rotate(-0.8deg); }
 .car-slide:nth-child(even) > .card { transform: rotate(0.8deg); }
 .car-slide > .card:hover { transform: rotate(0) translate(-3px, -3px); box-shadow: 9px 9px 0 var(--line); }
+.card h3 + .card-summary { margin-top: .75rem; } /* cards without a role line: space under the title */
+.car-slide > .card h3 + .meta, .projects > .card h3 + .meta { margin-top: 8px; } /* line under the title: clear of the title underline (Sarah) */
 .car-slide > .card .stickers, .projects > .card .stickers { justify-content: center; } /* project cards on home and CV: tags centered (Sarah) */
 /* Cover image across the top of a project card in the home carousels and the CV grids. The CV drops the summary, and so do the carousels on phones, to keep cards short. */
 .card-cover { margin: -22px -22px 16px; aspect-ratio: 2 / 1; border-bottom: 2.5px solid var(--line); border-radius: 5px 5px 0 0; overflow: hidden; background: var(--soft); }
