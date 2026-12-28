@@ -9,6 +9,7 @@
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
 # line: optional short phrase on what I did, under the title on the CV's cards in place of role. Not shown on the home page or project page.
 # role: optional line under the title on cards and the project's own page. Leave it out to show none.
+# advisor: optional line under the title (after role) on the project's own page only.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # when: the project's dates, for the record and for keeping this list in order. Not shown anywhere on the site.
 # summary: the short text on cards. story: the project page text (Markdown).
@@ -61,6 +62,7 @@
   color: yellow
   badge: "co-founded!"
   role: "Co-Lead Organizer and Curriculum Designer"
+  advisor: "Faculty Advisor: Professor Erin Murphy-Graham"
   when: "November 2020 - May 2021"
   summary: "A justice-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
   stats:
@@ -75,8 +77,6 @@
   photos:
     - src: /images/projects/data-science-day/cover.jpg
       alt: "Event flyer: UC Berkeley's Black Engineering and Science Student Association (BESSA) presents All About STEM - Data Science Day! Calling all Black K-12 students."
-  story: |
-    Faculty Advisor: Professor Erin Murphy-Graham
   highlights:
     - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including <em>Hidden Figures</em> and <em>Coded Bias</em> screenings, guided discussions, and an undergraduate and industry panel"
     - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
