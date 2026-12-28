@@ -47,7 +47,7 @@
   tab: work
   top: true
   color: green
-  summary: "A feature that allows LinkedIn members to show their language proficiency by linking their Duolingo Score to their LinkedIn profile\n\nI built the backend, including storage and a third-party data takeout service, laying the foundation for 25+ partners."
+  summary: "A feature that allows LinkedIn members to show their Duolingo Score on their profile\n\nI built the backend, including storage and a third-party data takeout service, laying the foundation for 25+ partners."
   topics: ["Backend Engineering", "API Integrations", "Data Modeling", "Skills-Based Credentials", "Third-Party Partnerships", "Data Privacy & GDPR"]
   cover: /images/projects/third-party-profile-integration/cover.jpg
   video:
@@ -67,7 +67,7 @@
   badge: "co-founded!"
   page_lines: ["Co-Lead Organizer and Curriculum Designer", "Faculty Advisor: Professor Erin Murphy-Graham"]
   when: "November 2020 - May 2021"
-  summary: "A virtual K-12 outreach program that taught 98 Black students data science and machine learning through a justice-centered curriculum\n\nI co-led the program, designed the workshops, and conducted pre- and post-program surveys with students."
+  summary: "A justice-centered program that taught data science and machine learning to 98 Black students\n\nI co-led the program, designed the workshops, and conducted pre- and post-program surveys with students."
   stats:
     - number: "98"
       label: "Black K-12 students taught"
@@ -94,7 +94,7 @@
   color: green
   line: "Dashboard prototype for King’s College London students, shaped by interviews and a usability study"
   when: "September 2021 - December 2021"
-  summary: "A redesign and interactive prototype of KEATS, the academic dashboard used by students at King’s College London\n\nMy team and I interviewed students, coded their responses into themes and personas, and designed the prototype, which we refined through a usability study."
+  summary: "A redesign and interactive prototype of King’s College London’s academic dashboard\n\nMy team and I interviewed students, coded their responses into themes and personas, and designed the prototype, which we refined through a usability study."
   topics: ["Learning Experience Design", "UX Research", "Usability Testing", "Prototyping", "Human-Centered Design"]
   resources:
     report: https://drive.google.com/file/d/1mdh3AiwFK1PgOrATRRN27RW4j14KuZ0U/view
@@ -166,7 +166,7 @@
   color: black
   line: "Audit of name bias in autocorrect tools, with a co-design session and survey of 101 participants"
   when: "January 2021 - May 2021"
-  summary: "An audit of how text-based products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures\n\nMy team and I surveyed 101 participants and found that the technology favors names of Western European and biblical origin. We later ran a co-design session to identify ways to improve the products we audited."
+  summary: "An audit of how Microsoft, Google, Grammarly, IBM, and Apple products recognize names\n\nMy team and I surveyed 101 participants and found that the technology favors names of Western European and biblical origin. We later ran a co-design session to identify ways to improve the products we audited."
   topics: ["Algorithmic Auditing", "Co-Design", "Algorithmic Bias", "Survey Research", "Natural Language Processing"]
   resources:
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
