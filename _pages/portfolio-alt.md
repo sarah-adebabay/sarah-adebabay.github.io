@@ -124,9 +124,9 @@ jump_nav:
   <h3 class="alt-bg-head">Teaching</h3>
   {% include brick/timeline.html items=site.data.teaching.teaching full=true avoid="yellow" %}
   </section>
+  </div>
+  </div>
   <p class="alt-end-btns"><a class="btn primary" href="{{ base_path }}/cv/">See my full CV <span aria-hidden="true">→</span></a> <a class="btn" href="{{ base_path }}/">Visit my main site <span aria-hidden="true">→</span></a></p>
-  </div>
-  </div>
 </section>
 
 {% include brick/index-progress.html %}
