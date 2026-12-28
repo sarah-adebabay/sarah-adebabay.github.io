@@ -29,6 +29,7 @@
     As a software engineer at LinkedIn, I worked on the Resume to Profile feature, which applied in-house LLMs to extract content from a member's uploaded resume. The feature was developed to help members build their profiles. I built the skills extraction component, which identified skills in a member's resume, formatted them, and suggested them for the member's profile.
 
     Once the project was launched, I built additional entry points across the site, including notifications, to increase usage. I also ran A/B experiments to evaluate use of Resume to Profile and its impact on metrics such as revenue and profile quality. This project taught me how generative AI can be used at a large scale and how to evaluate whether it helps members showcase their professional identities.
+  cover: /images/projects/resume-to-profile/cover.webp # moving: three steps of the recording side by side
   photos:
     - src: /images/projects/resume-to-profile/01.webp
       alt: "Phone screen recording: a member uploads their resume, reviews it, and gets suggested skills to add to their profile"
@@ -300,35 +301,43 @@
   title: "Penpal: Cross-Cultural Connections Through Real-Time Translation"
   tab: work
   color: blue
-  role: "App design, high-fidelity prototype"
+  line: "High-fidelity prototype of an app that connects young adults across the globe through real-time translation"
   when: "June 2019 - August 2019"
-  summary: "A high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers."
-  topics: ["HCI", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
+  summary: "A high-fidelity prototype of an app that helps young adults make friends around the world\n\nMy team and I designed the app in Figma, from finding a pen pal by country to chatting with AI real-time translation that overcomes language barriers."
+  topics: ["Human-Computer Interaction", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
   story: |
-    - Created a high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers
-  cover: /images/projects/penpal/cover.jpg
+    Penpal is an app concept that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers.
+
+    My team and I designed a high-fidelity prototype in Figma. In it, people can find a pen pal by country, accept new matches, and chat with each message translated in real time, with suggested conversation starters to help them get talking.
+  cover: /images/projects/penpal/cover.webp # moving: three of the recordings below side by side
   photos:
     - src: /images/projects/penpal/01.webp
+      clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: logging in and signing up"
       caption: "Log in and sign up"
       fit: phone
     - src: /images/projects/penpal/02.webp
+      clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: searching a world map for a country and sending a pen pal request to someone in Italy"
       caption: "Find a new pen pal by country"
       fit: phone
     - src: /images/projects/penpal/03.webp
+      clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: reviewing and accepting new pen pal matches"
       caption: "Accept new matches"
       fit: phone
     - src: /images/projects/penpal/04.webp
+      clip: "inset(0.17% 1.2% 0.33% 0 round 9.2% 10% 10% 9.2% / 4.6%)"
       alt: "Prototype recording: a chat where each message shows a real-time translation, with suggested conversation starters"
       caption: "Chat with real-time translation"
       fit: phone
     - src: /images/projects/penpal/05.webp
+      clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: viewing and editing a profile with languages, bio and interests"
       caption: "Profile and interests"
       fit: phone
     - src: /images/projects/penpal/06.webp
+      clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: settings, privacy and security options, and logging out"
       caption: "Settings and privacy"
       fit: phone
