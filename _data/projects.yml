@@ -75,6 +75,8 @@
   photos:
     - src: /images/projects/data-science-day/cover.jpg
       alt: "Event flyer: UC Berkeley's Black Engineering and Science Student Association (BESSA) presents All About STEM - Data Science Day! Calling all Black K-12 students."
+  story: |
+    Faculty Advisor: Professor Erin Murphy-Graham
   highlights:
     - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
     - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
@@ -82,8 +84,6 @@
     - "Surveyed students before and after the event: many did not know what STEM stood for beforehand, and higher percentages reported excitement about pursuing STEM careers and higher education; parents shared it was the first time their children were exposed to people who looked like them in STEM"
     - "Raised over $36,000 in grants and sponsorships for Chromebooks, hotspots, and care packages, with over $10,000 left to fund two future events"
     - "Recruited, trained, and managed 16 volunteers to facilitate workshops"
-  story_end: |
-    Advisor: Professor Erin Murphy-Graham
 
 - slug: keats-redesign
   title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
