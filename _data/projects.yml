@@ -104,31 +104,31 @@
   photos:
     - src: /images/projects/keats-redesign/01.jpg
       alt: "Prototype screen: My Courses page listing modules with progress bars, a timetable panel and an approaching deadlines panel"
-      caption: "My Courses screen"
+      caption: "My Courses"
       fit: contain
     - src: /images/projects/keats-redesign/02.jpg
       alt: "Prototype screen: Human Computer Interaction course page with week-by-week sections and checkable lecture materials"
-      caption: "Course Page screen"
+      caption: "Course page"
       fit: contain
     - src: /images/projects/keats-redesign/03.jpg
       alt: "Prototype screen: Assignments page listing coursework with due dates, completion checkboxes, feedback buttons and filter tags"
-      caption: "Assignments screen"
+      caption: "Assignments"
       fit: contain
     - src: /images/projects/keats-redesign/04.jpg
       alt: "Prototype screen: monthly calendar for February 2021 with color-coded events and filter tags"
-      caption: "Calendar screen"
+      caption: "Calendar"
       fit: contain
     - src: /images/projects/keats-redesign/05.jpg
       alt: "Prototype screen: Forums page with a card for each module showing lecturers, discussions, users and last activity"
-      caption: "Forums screen"
+      caption: "Forums"
       fit: contain
     - src: /images/projects/keats-redesign/06.jpg
       alt: "Prototype screen: Human Computer Interaction forum with student questions, tags, likes, replies and a filter tags panel"
-      caption: "Module Forum screen"
+      caption: "Module forum"
       fit: contain
     - src: /images/projects/keats-redesign/07.jpg
       alt: "Prototype screen: lecturer profile page with photo, role, send message and send email buttons, about section and publications"
-      caption: "Staff Profile screen"
+      caption: "Staff profile"
       fit: contain
   story: |
     While I was a student at King’s College London, my team and I redesigned KEATS, the university’s academic dashboard, and built an interactive prototype.
@@ -178,15 +178,15 @@
     - src: /images/projects/name-recognition-audit/02.jpg
       alt: "Bar chart, The Numbers by Region: share of participants who said yes to having their name autocorrected or red-underlined, by the region their name comes from. Middle Eastern and North African and Sub-Saharan African names were at 100% on both, South Asian about 83% and 92%, South American about 69% and 77%, Western European about 54% and 46%."
       fit: contain
-      caption: "Results by region of name origin"
+      caption: "Results by region"
     - src: /images/projects/name-recognition-audit/03.jpg
-      alt: "Bar chart, The Numbers by Religion: Quranic names were autocorrected and red-underlined for 100% of participants, Biblical names about 45% and 54%, and names with neither origin about 80% and 82%."
+      alt: "Bar chart, The Numbers by Religion: Quranic names were autocorrected and red-underlined for 100% of participants, biblical names about 45% and 54%, and names with neither origin about 80% and 82%."
       fit: contain
-      caption: "Results by religious origin of name"
+      caption: "Results by religion"
     - src: /images/projects/name-recognition-audit/04.jpg
       alt: "The Names Data Collection survey form, explaining the audit of autocorrect technology and asking for consent to record information about each person's name."
       fit: contain
-      caption: "The survey form"
+      caption: "Survey form"
   story: |
     While I was a student at UC Berkeley, I took Electrical Engineering and Computer Science (EECS) for All: Social Justice in EECS with Professor John Canny. For the final project, my team and I audited how well products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures.
 
@@ -219,11 +219,11 @@
   photos:
     - src: /images/projects/camp-figma/01.jpg
       alt: "Camp Figma banner: colorful design shapes above the words Camp Figma, Let's create together, Figma's Design Jam"
-      caption: "Camp Figma, Figma's design jam"
+      caption: "Event banner"
       fit: contain
     - src: /images/projects/camp-figma/02.jpg
       alt: "Four Camp Figma badges in blue, orange, green and purple with mountains, a pen tool and the dates Aug 22 - 23"
-      caption: "Camp Figma badges"
+      caption: "Event badges"
       fit: contain
   resources:
     links:
@@ -249,7 +249,7 @@
     - src: /images/projects/fundamentals/alphabet-poster.jpg
       video: /images/projects/fundamentals/alphabet.mp4
       alt: "Video: clicking letters on the alphabet page, each one playing its sound"
-      caption: "Alphabet page: click a letter to hear it (with sound)"
+      caption: "Interactive alphabet: click a letter to hear its sound"
       fit: contain
     - src: /images/projects/fundamentals/03.jpg
       alt: "Alphabet Soup quiz with an audio player and four letter tiles to choose from"
@@ -257,11 +257,11 @@
       fit: contain
     - src: /images/projects/fundamentals/04.jpg
       alt: "Colors page: eight color tiles from red to black with a Test Me button"
-      caption: "Colors page"
+      caption: "Colors"
       fit: contain
     - src: /images/projects/fundamentals/05.jpg
       alt: "Numbers page: tiles for the numbers 1 to 10 with a Test Me button"
-      caption: "Numbers page"
+      caption: "Numbers"
       fit: contain
   story: |
     As part of Google's Software Product Sprint (SPS), a program for high-potential aspiring technologists, my team and I designed and built FUNdamentals, a website that teaches young children the alphabet, colors, and numbers through interactive pages and games.
@@ -336,12 +336,12 @@
     - src: /images/projects/penpal/05.webp
       clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: viewing and editing a profile with languages, bio and interests"
-      caption: "Profile and interests"
+      caption: "Edit your profile and interests"
       fit: phone
     - src: /images/projects/penpal/06.webp
       clip: "inset(0.17% 0.7% 0.33% 0.35% round 10% / 4.8%)"
       alt: "Prototype recording: settings, privacy and security options, and logging out"
-      caption: "Settings and privacy"
+      caption: "Manage settings and privacy"
       fit: phone
   resources:
     links:
