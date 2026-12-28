@@ -253,11 +253,11 @@
       caption: "Numbers page"
       fit: contain
   story: |
-    As part of Google's Software Product Sprint (SPS), a program for high-potential aspiring technologists, I was mentored by a Google software engineer and worked on a team to design and build FUNdamentals, a website that teaches young children the alphabet, colors, and numbers through interactive pages and games.
+    As part of Google's Software Product Sprint (SPS), a program for high-potential aspiring technologists, my team and I designed and built FUNdamentals, a website that teaches young children the alphabet, colors, and numbers through interactive pages and games. We were mentored by a Google software engineer.
 
     I helped brainstorm and design the website, and built the sounds that play each letter aloud when clicked.
 
-    My team and I built the website with HTML, CSS, and JavaScript, and deployed it on Google App Engine.
+    We built the website with HTML, CSS, and JavaScript, and deployed it on Google App Engine.
   resources:
     links:
       - label: "View the code"
