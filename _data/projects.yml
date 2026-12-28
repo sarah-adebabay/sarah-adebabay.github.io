@@ -257,7 +257,7 @@
 
     I helped brainstorm and design the website, and built the sounds that play each letter aloud when clicked.
 
-    We built the website with HTML, CSS, and JavaScript, and deployed it on Google App Engine. Through mentorship from Google software engineers, I learned web app development.
+    We built the website with HTML, CSS, and JavaScript and deployed it on Google App Engine, learning web app development from Google software engineers.
   resources:
     links:
       - label: "View the code"
