@@ -105,6 +105,13 @@ brick_links:
 # Extra jobs under Background > Industry Experience, after the latest job (newest first): job_projects lists the project: of jobs in
 # _data/experience.yml, each shown with its project's tile; background holds jobs written out here, with the same fields as that file.
 job_projects: [camp-figma]
+# Articles shown as a tile next to that project's tile. To change the picture, replace cover: (without it, a colored brick shows).
+job_articles:
+  - project: camp-figma
+    title: "Reflections on Figma’s Inaugural Student Fellowship"
+    source: "Article on the Figma blog"
+    href: "https://www.figma.com/blog/figmas-inaugural-student-fellowship/"
+    cover: /images/projects/camp-figma/02.jpg
 background: []
 
 # Extra cards under Background > Education, after the schools from _data/home.yml. detail is optional.
