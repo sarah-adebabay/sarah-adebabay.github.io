@@ -730,7 +730,6 @@ footer .hand { font-size: 1.3rem; }
   background: var(--surface); color: var(--ink); transition: transform .15s ease, box-shadow .15s ease;
 }
 .nav-btn.cv { background: #0055BF; color: #fff; }
-.nav-btn[aria-current="page"] { background: var(--sun); color: #05131D; }
 .nav-btn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--line); }
 .nav-btn:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--line); }
 .anchor { display: block; position: relative; top: -72px; visibility: hidden; }
