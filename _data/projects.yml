@@ -157,7 +157,7 @@
   tab: research
   top: true
   color: black
-  line: "Co-design session and survey of 101 students on name bias"
+  line: "Co-design session and survey of 101 students on name bias in autocorrect tools"
   when: "January 2021 - May 2021"
   summary: "An audit of how well products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures. I helped run a co-design session and a survey of 101 students, which found that the technology favors names of Western European and Biblical origin."
   topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Qualitative Interviews", "Natural Language Processing"]
