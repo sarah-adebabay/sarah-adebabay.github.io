@@ -160,7 +160,7 @@
   line: "Audit of name bias in autocorrect tools, with a co-design session and survey of 101 participants"
   when: "January 2021 - May 2021"
   summary: "An audit of how text-based products from Microsoft, Google, Grammarly, IBM, and Apple recognize names from different cultures\n\nMy team and I surveyed 101 participants and found that the technology favors names of Western European and biblical origin. We later ran a co-design session to identify ways to improve the products we audited."
-  topics: ["Algorithmic Auditing", "Algorithmic Bias", "Co-Design", "Survey Research", "Natural Language Processing"]
+  topics: ["Algorithmic Auditing", "Co-Design", "Algorithmic Bias", "Survey Research", "Natural Language Processing"]
   resources:
     report: https://drive.google.com/file/d/1qru94UrMXyvJcM-OhNGJkU5A1cakFIjR/view?usp=sharing
   photos:
