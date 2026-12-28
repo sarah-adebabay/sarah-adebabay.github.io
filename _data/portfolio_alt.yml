@@ -55,44 +55,35 @@ groups:
 
 # Featured work, in the order it appears. slug matches an entry in _data/projects.yml.
 # groups lists which of the groups above it is relevant to.
-# line: optional text under the title on this page's tile; without it the tile shows the project's role.
+# The text under each title is line: in _data/projects.yml, else role: there.
 featured:
   - slug: data-science-day
-    line: "Co-Lead Organizer and Curriculum Designer"
     groups: [personal-robots, social-algorithms]
     why: "A justice-centered data science and machine learning curriculum for 98 Black K-12 students, co-designed with two high school students. It is my closest work to AI literacy for young learners: students worked with real data, tested their own hypotheses, and asked whether the data behind a claim is fair."
     read: "The curriculum and the pre/post study are the work. The event was the delivery, not the outcome."
   - slug: name-recognition-audit
-    line: "UC Berkeley CS 194-100, group project"
     groups: [social-algorithms, cyborg-psychology]
     why: "An audit of name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, with a survey of 101 people. The technology favors names of Western European and Biblical origin, so the same product works worse for the people least often in the training data."
     read: "A class group project. The full report is linked on the project page."
   - slug: resume-to-profile
-    line: "Software Engineer, LinkedIn"
     groups: [cyborg-psychology, social-algorithms]
     why: "An LLM feature at LinkedIn that reads a member's resume and writes skills onto their profile, later expanded to more parts of the site. It raised the questions I want to study: when people let AI describe them, what do they accept, what do they correct, and what changes in how they see themselves?"
     read: "Shipped industry work, built on the backend and evaluated through A/B experiments."
   - slug: third-party-profile-integration
-    line: "Software Engineer, LinkedIn"
     groups: [social-algorithms, personal-robots]
     why: "The backend for LinkedIn Profile's first third-party integration, bringing members' Duolingo language learning onto their profiles, plus a data takeout service for that partner data. It sits where learning, identity and platform data meet: what a learning app knows about you becomes part of how employers see you, and members need control over that data."
     read: "Shipped industry work. The integration laid the groundwork for 25+ more partners; the takeout service and GDPR compliance are the privacy side of the same project."
-  - slug: stem-edtech-hesitancy
-    line: "Educational Data Science and Learning Engineering Fellowship capstone"
-    groups: [personal-robots]
-    why: "Interviews with K-12 teachers and administrators on why they hesitate to adopt STEM edtech, which became YedTech, a teacher review platform we pitched to Schmidt Futures. Any learning companion or classroom robot has to get past these same teachers."
-    read: "A fellowship capstone on a team of three. The interviews are the research; the pitch is what we did with them."
+  - slug: keats-redesign
   - slug: penpal
-    line: "App design, high-fidelity prototype"
     groups: [cyborg-psychology]
     why: "A high-fidelity prototype of an app that helps young adults make friends across the world, with AI real-time translation removing the language barrier. It asks what a genuine connection feels like when AI sits in the middle of it."
     read: "A design prototype, not a shipped product."
-  - slug: camp-figma
-    line: "Inaugural Student Fellow, Figma for Education Team"
+  - slug: stem-edtech-hesitancy
+    groups: [personal-robots]
+    why: "Interviews with K-12 teachers and administrators on why they hesitate to adopt STEM edtech, which became YedTech, a teacher review platform we pitched to Schmidt Futures. Any learning companion or classroom robot has to get past these same teachers."
+    read: "A fellowship capstone on a team of three. The interviews are the research; the pitch is what we did with them."
   - slug: fundamentals
-    line: "Google Software Product Sprint (SPS), team project"
   - slug: penny
-    line: "Facebook University (FBU) Software Engineering Intern, team project"
     cover_focus: top # keeps the top of the photo when the tile crops it
 
 # Where the hero bricks' links go on this page: each scrolls to its matching section here.
@@ -111,7 +102,16 @@ brick_links:
     link: "#leadership"
     link_text: "See community engagement"
 
-# Extra jobs under Background > Industry Experience, after the latest job (newest first). Same fields as _data/experience.yml.
+# Extra jobs under Background > Industry Experience, after the latest job (newest first): job_projects lists the project: of jobs in
+# _data/experience.yml, each shown with its project's tile; background holds jobs written out here, with the same fields as that file.
+job_projects: [camp-figma]
+# Articles shown as a tile next to that project's tile. To change the picture, replace cover: (without it, a colored brick shows).
+job_articles:
+  - project: camp-figma
+    title: "Reflections on Figma’s Inaugural Student Fellowship"
+    line: "Read about Camp Figma and the fellowship’s work"
+    href: "https://www.figma.com/blog/figmas-inaugural-student-fellowship/"
+    cover: /images/projects/camp-figma/article-cover.png
 background: []
 
 # Extra cards under Background > Education, after the schools from _data/home.yml. detail is optional.

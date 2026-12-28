@@ -66,7 +66,7 @@ jump_nav:
     {% for f in alt.featured %}{% assign item = site.data.projects | where: "slug", f.slug | first %}{% assign cover = f.cover | default: item.cover | default: item.photos[0].src %}{% assign fit = "" %}{% unless f.cover or item.cover %}{% if item.photos[0].fit %}{% assign fit = " contain" %}{% endif %}{% endunless %}
     {% assign tile_colors = "red,blue,green,yellow" | split: "," %}{% assign ci = forloop.index0 | modulo: 4 %}<article class="alt-tile static c-{{ tile_colors[ci] }}" id="work-{{ item.slug }}">
       <a class="alt-tile-cover{% unless cover %} empty{% endunless %}{{ fit }}" href="{{ base_path }}/portfolio/{{ item.slug }}/" tabindex="-1" aria-hidden="true">{% if cover %}<img src="{{ base_path }}{{ cover }}" alt="" loading="lazy"{% if f.cover_focus %} style="object-position: {{ f.cover_focus }}"{% endif %}>{% endif %}</a>
-      <span class="alt-tile-body"><a class="alt-tile-title" href="{{ base_path }}/portfolio/{{ item.slug }}/">{{ item.title }}</a><span class="alt-tile-meta">{{ f.line | default: item.role }}</span></span>
+      <span class="alt-tile-body"><a class="alt-tile-title" href="{{ base_path }}/portfolio/{{ item.slug }}/">{{ item.title }}</a><span class="alt-tile-meta">{{ item.line | default: item.role }}</span></span>
     </article>
     {% endfor %}
   </div>
@@ -115,8 +115,10 @@ jump_nav:
   </section>
   <section class="alt-bg" id="industry-experience">
   <h3 class="alt-bg-head">Industry Experience</h3>
-  {% assign jobs = site.data.experience | slice: 0, 1 | concat: alt.background %}
-  {% include brick/timeline.html items=jobs full=true avoid="blue,yellow" %}
+  {% assign jobs = site.data.experience | slice: 0, 1 %}
+  {% for p in alt.job_projects %}{% assign more = site.data.experience | where: "project", p %}{% assign jobs = jobs | concat: more %}{% endfor %}
+  {% assign jobs = jobs | concat: alt.background %}
+  {% include brick/timeline.html items=jobs tiles=alt.job_projects articles=alt.job_articles full=true avoid="blue,yellow" %}
   </section>
   <section class="alt-bg" id="teaching">
   <h3 class="alt-bg-head">Teaching</h3>

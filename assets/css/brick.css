@@ -1227,6 +1227,9 @@ button.alt-tile-cover { position: relative; width: 100%; padding: 0; border: 0; 
 /* Featured tiles: the project title is the link (the cover links too, for mouse users). */
 a.alt-tile-title { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; }
 a.alt-tile-title:hover { color: #0055BF; }
+/* Tiles under a job in a timeline (its project, then an article), about as wide as Featured tiles: side by side from 768px. */
+.tl-tiles { display: grid; gap: 24px; max-width: 824px; margin-top: 18px; }
+@media (min-width: 768px) { .tl-tiles { grid-template-columns: 1fr 1fr; } }
 
 /* Alt portfolio page: CV + main site buttons at the end of Background. */
 .alt-end-btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }

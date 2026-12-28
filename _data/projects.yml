@@ -7,7 +7,7 @@
 #   Descriptive, usually "Name: What It Is".
 #   Title Case, with short words (on, at, the, with, for, and, of, a, in, to) lower case unless they come first.
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
-# line: optional short phrase on what I did, under the title on the CV's cards in place of role. Not shown on the home page or project page.
+# line: optional short phrase on what I did, under the title on the CV's cards and the alt portfolio page's tiles in place of role. Not shown on the home page or project page.
 # role: optional line under the title on cards and the project's own page. Leave it out to show none.
 # page_lines: optional lines under the title on the project's own page only, not on cards.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
