@@ -904,6 +904,7 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .car-slide > .card:hover { transform: rotate(0) translate(-3px, -3px); box-shadow: 9px 9px 0 var(--line); }
 .card-summary p { margin: 0; }
 .card-summary p + p { margin-top: .6rem; } /* blank line in summary: = new paragraph */
+.card-summary p:first-child:not(:last-child) { font-style: italic; } /* the opening phrase, when more text follows (Sarah) */
 .card h3 + .card-summary { margin-top: .75rem; } /* cards without a role line: space under the title */
 .car-slide > .card h3 + .meta, .projects > .card h3 + .meta { margin-top: 8px; } /* line under the title: clear of the title underline (Sarah) */
 .car-slide > .card .stickers, .projects > .card .stickers { justify-content: center; } /* project cards on home and CV: tags centered (Sarah) */
