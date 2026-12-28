@@ -198,7 +198,7 @@
   color: red
   line: "Design jam with 260+ attendees from 8+ countries"
   when: "July 2020 - September 2020"
-  summary: "Figma’s first global design jam, on using design to spark joy and improve accessibility\n\nAs an inaugural student fellow, I organized and hosted the event for over 260 attendees from 8+ countries."
+  summary: "Figma’s first global design jam, themed around using design to spark joy and improve accessibility\n\nAs an inaugural student fellow, I organized and hosted the event for over 260 attendees from 8+ countries."
   stats:
     - number: "260+"
       label: "attendees"
