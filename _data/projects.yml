@@ -9,6 +9,7 @@
 # page_title: optional longer heading for the project's own page. Leave it out to use title there too.
 # line: optional short phrase on what I did, under the title on the CV's cards and the alt portfolio page's tiles in place of role. Not shown on the home page or project page.
 # role: optional line under the title on cards and the project's own page. Leave it out to show none.
+# page_lines: optional lines under the title on the project's own page only, not on cards.
 # cover: image on the home page and CV cards and the tiles; without it the first photo is used. cover_focus: part to keep when it is cropped (e.g. top).
 # when: the project's dates, for the record and for keeping this list in order. Not shown anywhere on the site.
 # summary: the short text on cards. story: the project page text (Markdown).
@@ -57,12 +58,13 @@
 
 - slug: data-science-day
   title: "All About STEM: Data Science Day"
+  line: "Justice-centered data science event for 98 Black K-12 students, with a pre/post research study"
   tab: research
   color: yellow
   badge: "co-founded!"
-  role: "Co-Lead Organizer and Curriculum Designer"
+  page_lines: ["Co-Lead Organizer and Curriculum Designer", "Faculty Advisor: Professor Erin Murphy-Graham"]
   when: "November 2020 - May 2021"
-  summary: "A justice-centered data science curriculum for K-12 students in the Bay Area, co-designed with students and evaluated with a pre/post study."
+  summary: "A K-12 outreach event that taught 98 Black students data science and machine learning through a justice-centered curriculum. I co-led the event, designed the workshops, and conducted pre- and post-event surveys with students."
   stats:
     - number: "98"
       label: "Black K-12 students taught"
@@ -76,14 +78,12 @@
     - src: /images/projects/data-science-day/cover.jpg
       alt: "Event flyer: UC Berkeley's Black Engineering and Science Student Association (BESSA) presents All About STEM - Data Science Day! Calling all Black K-12 students."
   highlights:
-    - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including Hidden Figures and Coded Bias screenings, guided discussions, and an undergraduate and industry panel"
+    - "Launched and co-led a K-12 outreach event teaching 98 Black students data science and machine learning through a justice-centered curriculum, including <em>Hidden Figures</em> and <em>Coded Bias</em> screenings, guided discussions, and an undergraduate and industry panel"
     - "Designed workshops, inspired by UCLA’s Introduction to Data Science (IDS) curriculum and Computer Science Teachers Association (CSTA) K-12 CS Standards and built on CODAP and Code.org"
     - "Co-designed with two high school students prior to the event: an original activity using US Census data to visualize income inequalities faced by marginalized communities"
     - "Surveyed students before and after the event: many did not know what STEM stood for beforehand, and higher percentages reported excitement about pursuing STEM careers and higher education; parents shared it was the first time their children were exposed to people who looked like them in STEM"
     - "Raised over $36,000 in grants and sponsorships for Chromebooks, hotspots, and care packages, with over $10,000 left to fund two future events"
     - "Recruited, trained, and managed 16 volunteers to facilitate workshops"
-  story_end: |
-    Advisor: Professor Erin Murphy-Graham
 
 - slug: keats-redesign
   title: "Redesigning KEATS: Developing the Ideal Academic Dashboard"
@@ -279,7 +279,7 @@
   cover_focus: top # keeps everyone's heads in the photo when a card crops it
   photos:
     - src: /images/projects/penny/team.jpg
-      alt: "Sarah and three teammates standing together in front of a wall of comic book covers"
+      alt: "Sarah, two teammates and their mentor standing together in front of a wall of comic book covers"
   story: |
     As a Facebook University (FBU) software engineering intern, I worked on a team of three to develop Penny, an Android app that promotes financial literacy for kids by teaching them how to plan and save for purchases.
 
