@@ -109,7 +109,7 @@ job_projects: [camp-figma]
 job_articles:
   - project: camp-figma
     title: "Reflections on Figma’s Inaugural Student Fellowship"
-    link_text: "Read the article on Figma’s blog"
+    line: "Read about Camp Figma and the fellowship’s work"
     href: "https://www.figma.com/blog/figmas-inaugural-student-fellowship/"
     cover: /images/projects/camp-figma/article-cover.png
 background: []

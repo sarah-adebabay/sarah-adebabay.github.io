@@ -1,6 +1,6 @@
 {% comment %} One timeline list. include.items = entries with title (role), org, where (location), when (dates), note, bullets.
 project: <slug> adds that project's highlights from _data/projects.yml after the entry's own bullets, so the text lives in one place;
-include.tiles = project slugs that also get a cover tile under their bullets; include.articles = articles (project, title, link_text, href, cover) shown as a tile next to it;
+include.tiles = project slugs that also get a cover tile under their bullets; include.articles = articles (project, title, line, href, cover) shown as a tile next to it;
 project_lead: text put before the first of those highlights (e.g. "Capstone: ").
 On the home page (include.full not set) only entries marked top: true show, with all their details (note and every bullet).
 Dot colors carry on from one timeline to the next down the whole page: tl_dots counts the dots drawn so far, so nothing needs setting per section.
@@ -32,7 +32,7 @@ include.avoid = colors the first dot must not have (yellow, red, green, blue; co
     </article>
     {% assign arts = include.articles | where: "project", job.project %}{% for a in arts %}<article class="alt-tile static">
       <a class="alt-tile-cover{% unless a.cover %} empty{% endunless %}" href="{{ a.href }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{% if a.cover %}<img src="{{ base_path }}{{ a.cover }}" alt="" loading="lazy">{% endif %}</a>
-      <span class="alt-tile-body"><a class="alt-tile-title" href="{{ a.href }}" target="_blank" rel="noopener">{{ a.title }}&nbsp;<span aria-hidden="true">↗</span></a><span class="alt-tile-meta"><a href="{{ a.href }}" target="_blank" rel="noopener">{{ a.link_text }}</a></span></span>
+      <span class="alt-tile-body"><a class="alt-tile-title" href="{{ a.href }}" target="_blank" rel="noopener">{{ a.title }}&nbsp;<span aria-hidden="true">↗</span></a><span class="alt-tile-meta">{{ a.line }}</span></span>
     </article>{% endfor %}</div>{% endif %}
     {% endif %}
   </li>
