@@ -73,15 +73,15 @@ featured:
     groups: [social-algorithms, personal-robots]
     why: "The backend for LinkedIn Profile's first third-party integration, bringing members' Duolingo language learning onto their profiles, plus a data takeout service for that partner data. It sits where learning, identity and platform data meet: what a learning app knows about you becomes part of how employers see you, and members need control over that data."
     read: "Shipped industry work. The integration laid the groundwork for 25+ more partners; the takeout service and GDPR compliance are the privacy side of the same project."
-  - slug: stem-edtech-hesitancy
-    groups: [personal-robots]
-    why: "Interviews with K-12 teachers and administrators on why they hesitate to adopt STEM edtech, which became YedTech, a teacher review platform we pitched to Schmidt Futures. Any learning companion or classroom robot has to get past these same teachers."
-    read: "A fellowship capstone on a team of three. The interviews are the research; the pitch is what we did with them."
+  - slug: keats-redesign
   - slug: penpal
     groups: [cyborg-psychology]
     why: "A high-fidelity prototype of an app that helps young adults make friends across the world, with AI real-time translation removing the language barrier. It asks what a genuine connection feels like when AI sits in the middle of it."
     read: "A design prototype, not a shipped product."
-  - slug: keats-redesign
+  - slug: stem-edtech-hesitancy
+    groups: [personal-robots]
+    why: "Interviews with K-12 teachers and administrators on why they hesitate to adopt STEM edtech, which became YedTech, a teacher review platform we pitched to Schmidt Futures. Any learning companion or classroom robot has to get past these same teachers."
+    read: "A fellowship capstone on a team of three. The interviews are the research; the pitch is what we did with them."
   - slug: fundamentals
   - slug: penny
     cover_focus: top # keeps the top of the photo when the tile crops it
