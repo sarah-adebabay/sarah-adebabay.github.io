@@ -83,6 +83,7 @@ featured:
     why: "Interviews with K-12 teachers and administrators on why they hesitate to adopt STEM edtech, which became YedTech, a teacher review platform we pitched to Schmidt Futures. Any learning companion or classroom robot has to get past these same teachers."
     read: "A fellowship capstone on a team of three. The interviews are the research; the pitch is what we did with them."
   - slug: penpal
+    line: "App design, high-fidelity prototype"
     groups: [cyborg-psychology]
     why: "A high-fidelity prototype of an app that helps young adults make friends across the world, with AI real-time translation removing the language barrier. It asks what a genuine connection feels like when AI sits in the middle of it."
     read: "A design prototype, not a shipped product."

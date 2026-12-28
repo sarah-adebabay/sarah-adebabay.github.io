@@ -300,12 +300,14 @@
   title: "Penpal: Cross-Cultural Connections Through Real-Time Translation"
   tab: work
   color: blue
-  role: "App design, high-fidelity prototype"
+  line: "Prototype of an app that connects young adults across the globe through AI real-time translation"
   when: "June 2019 - August 2019"
-  summary: "A high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers."
+  summary: "A high-fidelity prototype of an app that helps young adults make friends around the world\n\nMy team and I designed the app in Figma, from finding a pen pal by country to chatting with AI real-time translation that overcomes language barriers."
   topics: ["HCI", "Prototyping", "Cross-Cultural Communication", "Social Connection", "Accessibility", "Figma"]
   story: |
-    - Created a high-fidelity prototype of an app that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers
+    Penpal is an app concept that enables young adults to make genuine connections across the globe, using AI real-time translation to overcome language barriers.
+
+    My team and I designed a high-fidelity prototype in Figma. In it, people can find a pen pal by country, accept new matches, and chat with each message translated in real time, with suggested conversation starters to help them get talking.
   cover: /images/projects/penpal/cover.jpg
   photos:
     - src: /images/projects/penpal/01.webp
