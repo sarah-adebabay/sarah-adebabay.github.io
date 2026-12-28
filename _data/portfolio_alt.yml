@@ -55,6 +55,7 @@ groups:
 
 # Featured work, in the order it appears. slug matches an entry in _data/projects.yml.
 # groups lists which of the groups above it is relevant to.
+# line: optional text under the title on this page's tile; without it the tile shows the project's role.
 featured:
   - slug: data-science-day
     groups: [personal-robots, social-algorithms]
@@ -65,6 +66,7 @@ featured:
     why: "An audit of name recognition in products from Microsoft, Google, Grammarly, IBM, and Apple, with a survey of 101 people. The technology favors names of Western European and Biblical origin, so the same product works worse for the people least often in the training data."
     read: "A class group project. The full report is linked on the project page."
   - slug: resume-to-profile
+    line: "Skills extraction with in-house LLMs at LinkedIn"
     groups: [cyborg-psychology, social-algorithms]
     why: "An LLM feature at LinkedIn that reads a member's resume and writes skills onto their profile, later expanded to more parts of the site. It raised the questions I want to study: when people let AI describe them, what do they accept, what do they correct, and what changes in how they see themselves?"
     read: "Shipped industry work, built on the backend and evaluated through A/B experiments."
