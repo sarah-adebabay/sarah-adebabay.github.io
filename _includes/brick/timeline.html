@@ -1,6 +1,6 @@
 {% comment %} One timeline list. include.items = entries with title (role), org, where (location), when (dates), note, bullets.
 project: <slug> adds that project's highlights from _data/projects.yml after the entry's own bullets, so the text lives in one place;
-include.tiles = project slugs that also get a cover tile under their bullets; include.articles = articles (project, title, line, href, cover) shown as a tile next to it;
+include.tiles = project slugs that also get a cover tile under their bullets, and an id (job-<slug>) to link to; include.articles = articles (project, title, line, href, cover) shown as a tile next to it;
 project_lead: text put before the first of those highlights (e.g. "Capstone: ").
 On the home page (include.full not set) only entries marked top: true show, with all their details (note and every bullet).
 Dot colors carry on from one timeline to the next down the whole page: tl_dots counts the dots drawn so far, so nothing needs setting per section.
@@ -9,7 +9,7 @@ include.avoid = colors the first dot must not have (yellow, red, green, blue; co
 {% if include.avoid %}{% for i in (1..3) %}{% if include.avoid contains tl_colors[tl_shift] %}{% assign tl_dots = tl_dots | plus: 1 %}{% assign tl_shift = tl_dots | modulo: 4 %}{% endif %}{% endfor %}{% endif %}
 <ol class="timeline dots-from-{{ tl_shift }}">
   {% for job in include.items %}{% if include.full or job.top %}{% assign tl_dots = tl_dots | plus: 1 %}
-  <li>
+  <li{% if job.project and include.tiles contains job.project %} id="job-{{ job.project }}"{% endif %}>
     {% comment %} Laptop and up: two rows, organization | location, then role | dates.
     Phones: one line each, in the order organization, role, location, dates (see .tl-head in brick.css). {% endcomment %}
     {% if job.roles %}{% comment %} Several roles at one organization: organization | location once, then each role | dates with its bullets. {% endcomment %}

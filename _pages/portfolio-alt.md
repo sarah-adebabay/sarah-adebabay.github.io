@@ -51,9 +51,10 @@ jump_nav:
       <span class="alt-band" aria-hidden="true"></span>
       <h3>{{ g.name }}</h3>
       <p class="meta">with {{ g.pi }}</p>
+      {% if g.fit %}<p>{{ g.fit }}</p>{% endif %}
       <p class="alt-start">Most relevant work:</p>
       <ul class="alt-links">
-        {% for slug in g.work %}{% assign item = site.data.projects | where: "slug", slug | first %}{% assign feat = alt.featured | where: "slug", slug | first %}<li><a href="{% if feat %}#work-{{ slug }}{% else %}{{ base_path }}/portfolio/{{ slug }}/{% endif %}">{{ item.title }}</a></li>{% endfor %}
+        {% for slug in g.work %}{% assign item = site.data.projects | where: "slug", slug | first %}{% assign feat = alt.featured | where: "slug", slug | first %}<li><a href="{% if feat %}#work-{{ slug }}{% elsif alt.job_projects contains slug %}#job-{{ slug }}{% else %}{{ base_path }}/portfolio/{{ slug }}/{% endif %}">{{ item.title | replace: 'K-12', '<span class="nb">K-12</span>' }}</a></li>{% endfor %}
       </ul>
     </article>
     {% endfor %}
