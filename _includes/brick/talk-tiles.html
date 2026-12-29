@@ -1,5 +1,6 @@
 {% comment %} Talk tiles (photo, title, buttons) with the click-to-load video pop-up. Used on the alt portfolio page and the CV as a grid,
-and on the home page as a carousel (include.carousel=true) with the same track, buttons and dots as project-carousel.html. {% endcomment %}
+and on the home page as a carousel (include.carousel=true) with the same track, buttons and dots as project-carousel.html.
+A talk with embed: (the post's embed address) opens its link in the same pop-up; nothing loads from the other site until the click. {% endcomment %}
     {% assign talks = site.talks | sort: "order" %}
   {% if include.carousel %}<div class="carousel talk-car" role="region" aria-roledescription="carousel" aria-label="Talks">
   <ul class="car-track" id="car-talks" tabindex="0" aria-label="Talks, use the arrow keys or swipe to see more">{% else %}<div class="alt-tiles">{% endif %}
@@ -10,7 +11,7 @@ and on the home page as a carousel (include.carousel=true) with the same track, 
       {% if t.video %}<button type="button" class="alt-tile-cover video-cover{% unless t_photo %} empty{% endunless %}" data-video="{{ t.video }}" data-title="{{ t.title | escape }}, {{ t.when }}" aria-label="Play the video: {{ t.title | escape }}, {{ t.when }}{% if t_photo and t.photo_alt %}. {{ t.photo_alt | escape }}{% endif %}">{{ t_cover }}<span class="video-play-brick" aria-hidden="true"></span></button>
       {% else %}<span class="alt-tile-cover{% unless t_photo %} empty{% endunless %}">{{ t_cover }}</span>{% endif %}
       <span class="alt-tile-body"><span class="alt-tile-title">{{ t.title }}</span><span class="alt-tile-meta">{{ t.role }}</span><span class="alt-tile-meta alt-tile-date">{{ t.when }}</span>
-        {% if t.video or t.link %}<span class="alt-tile-btns">{% if t.video %}<button type="button" class="btn primary video-cover" data-video="{{ t.video }}" data-title="{{ t.title | escape }}, {{ t.when }}">Watch the video <span aria-hidden="true">▶</span></button>{% endif %}{% if t.link %}<a class="btn{% unless t.video %} primary{% endunless %}" href="{{ t.link }}" target="_blank" rel="noopener">{{ t.link_label | default: "See the event" }} <span aria-hidden="true">↗</span></a>{% endif %}</span>{% endif %}
+        {% if t.video or t.link %}<span class="alt-tile-btns">{% if t.video %}<button type="button" class="btn primary video-cover" data-video="{{ t.video }}" data-title="{{ t.title | escape }}, {{ t.when }}">Watch the video <span aria-hidden="true">▶</span></button>{% endif %}{% if t.link %}<a class="btn{% unless t.video %} primary{% endunless %}" href="{{ t.link }}" target="_blank" rel="noopener"{% if t.embed %} data-video="{{ t.embed }}" data-title="{{ t.title | escape }}, {{ t.when }}" aria-haspopup="dialog"{% endif %}>{{ t.link_label | default: "See the event" }}{% unless t.embed %} <span aria-hidden="true">↗</span>{% endunless %}</a>{% endif %}</span>{% endif %}
       </span>
     </div>{% if include.carousel %}</li>{% endif %}
     {% endfor %}
@@ -21,16 +22,18 @@ and on the home page as a carousel (include.carousel=true) with the same track, 
     <button type="button" class="car-btn car-next" aria-controls="car-talks" aria-label="Next talks"><span aria-hidden="true">→</span></button>
   </div>
   </div>{% else %}</div>{% endif %}
-<dialog class="video-dialog" aria-label="Video">
-  <button type="button" class="video-dialog-close" aria-label="Close the video">×</button>
+<dialog class="video-dialog" aria-label="Video or post">
+  <button type="button" class="video-dialog-close" aria-label="Close">×</button>
   <div class="video-dialog-frame"></div>
 </dialog>
 <script>
   (function () {
     var dlg = document.querySelector('.video-dialog'); if (!dlg) return;
     var box = dlg.querySelector('.video-dialog-frame');
-    document.querySelectorAll('.video-cover').forEach(function (btn) {
-      btn.addEventListener('click', function () {
+    document.querySelectorAll('.alt-tile [data-video]').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return; // a post link still opens in a new tab this way
+        e.preventDefault();
         var f = document.createElement('iframe');
         f.src = btn.getAttribute('data-video'); f.title = btn.getAttribute('data-title');
         f.allow = 'autoplay; encrypted-media; fullscreen'; f.setAttribute('allowfullscreen', '');
