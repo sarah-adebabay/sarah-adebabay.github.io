@@ -92,7 +92,7 @@ jump_nav:
       <li><a href="#education">Education</a></li>
       <li><a href="#research">Research</a><ul><li><a href="#research-experience">Experience</a></li><li><a href="#research-programs">Programs</a></li></ul></li>
       <li><a href="#industry-experience">Industry Experience</a></li>
-      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#teaching">Teaching</a><ul><li><a href="#mentorship">Mentorship</a></li><li><a href="#teaching-curriculum">Teaching &amp; Curriculum</a></li></ul></li>
     </ul>
     </div>
   </nav>
@@ -122,7 +122,10 @@ jump_nav:
   </section>
   <section class="alt-bg" id="teaching">
   <h3 class="alt-bg-head">Teaching</h3>
-  {% include brick/timeline.html items=site.data.teaching.teaching full=true avoid="yellow" %}
+  <h4 class="sub" id="mentorship">Mentorship</h4>
+  {% include brick/timeline.html items=site.data.teaching.mentorship full=true avoid="yellow" %}
+  <h4 class="sub" id="teaching-curriculum">Teaching &amp; Curriculum Development</h4>
+  {% include brick/timeline.html items=site.data.teaching.teaching full=true %}
   </section>
   </div>
   </div>
