@@ -32,19 +32,24 @@
 </header>{% endif %}{% endif %}
 
 <main id="main" class="page-main">
-  {% if page.section %}<p class="crumb"><a href="{{ base_path }}/{% if page.section != 'cv' %}#{{ page.section }}{% endif %}">Back to home</a></p>{% endif %}
-  {% if page.collection == 'portfolio' %}{% if page.tab == 'work' %}<p class="crumb" id="back-crumb"><a href="{{ base_path }}/#industry-experience">Back to Industry Experience</a></p>{% else %}<p class="crumb" id="back-crumb"><a href="{{ base_path }}/#{{ page.tab | default: 'research' }}">Back to {{ page.tab | default: 'research' | capitalize }}</a></p>{% endif %}{% endif %}
-  {% if page.collection == 'portfolio' %}<script>
-  /* If this tab came here from the alt portfolio page (it saved its path in sessionStorage), point "Back to" there instead. */
+  {% if page.section %}<p class="crumb" id="back-crumb"><a href="{{ base_path }}/{% if page.section != 'cv' %}#{{ page.section }}{% endif %}">Back to home</a></p>{% endif %}
+  {% if page.collection == 'portfolio' %}<p class="crumb" id="back-crumb"><a href="{{ base_path }}/#{% if page.tab == 'work' %}home-projects{% else %}home-research-projects{% endif %}">Back to home</a></p>{% endif %}
+  {% if page.collection == 'portfolio' or page.section == 'cv' %}<script>
+  /* "Back to" has three landing places, each at the section the visitor left: home, the CV or the alt portfolio page.
+     The HTML holds the home link, for visitors who arrive from elsewhere. back-spot.html saves the section. */
   (function () {
     try {
-      var back = sessionStorage.getItem('altReturn');
-      if (!back || !document.referrer) return;
-      var ref = new URL(document.referrer);
-      if (ref.origin !== location.origin || ref.pathname !== back.split('#')[0]) return;
-      var a = document.querySelector('#back-crumb a');
-      a.href = back;
-      a.textContent = 'Back to portfolio';
+      if (!document.referrer) return;
+      var ref = new URL(document.referrer), base = '{{ site.baseurl }}/';
+      if (ref.origin !== location.origin) return;
+      var from = ref.pathname, a = document.querySelector('#back-crumb a');
+      if (from.indexOf(base + 'portfolio/') === 0) from = sessionStorage.getItem('backFrom') || base; // the CV, opened from a project
+      var spot = sessionStorage.getItem('backSpot:' + from);
+      if (from === base) { if (spot !== null) a.href = base + spot; return; }
+      {% if page.section == 'cv' %}if (spot === null) return; // such as the 404 page
+      {% endif %}if (from === base + 'cv/' && spot === null) spot = '#{% if page.tab == 'work' %}projects{% else %}research-projects{% endif %}';
+      a.href = from + (spot || '');
+      a.textContent = 'Back to ' + (from === base + 'cv/' ? 'CV' : 'portfolio');
     } catch (err) {}
   })();
   </script>{% endif %}
@@ -87,6 +92,7 @@
   {% endif %}
 </main>
 
+{% if page.section == 'cv' or page.hero %}{% include brick/back-spot.html %}{% endif %}
 {% include brick/footer.html %}
 <script src="{{ base_path }}/assets/js/brick-site.js?v={{ site.time | date: "%s" }}" defer></script>
 </body>

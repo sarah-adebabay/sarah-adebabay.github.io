@@ -132,18 +132,3 @@ jump_nav:
 {% include brick/index-progress.html %}
 
 <div class="alt-contact">{% include brick/contact.html %}</div>
-
-<script>
-/* Remember that project pages were opened from this page, so their "Back to" link can return here.
-   The return path lives only in this tab's sessionStorage; it never appears in any other page's HTML. */
-(function () {
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href*="/portfolio/"]');
-    if (!a) return;
-    try {
-      var t = a.closest('[id^="work-"]');
-      sessionStorage.setItem('altReturn', location.pathname + (t ? '#' + t.id : ''));
-    } catch (err) {}
-  });
-})();
-</script>
