@@ -1,0 +1,19 @@
+<script>
+/* Remember the section a project page or the CV was opened from, so its "Back to" link can return there.
+   Kept only in this tab's sessionStorage. brick-page.html reads it. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a || a.origin !== location.origin || a.pathname === location.pathname || !/\/(portfolio|cv)\//.test(a.pathname)) return;
+  try {
+    var spot = a.closest('[id^="work-"]');
+    if (!spot) {
+      var inPage = a.closest('main'); // a link in a menu bar counts for the section on screen
+      document.querySelectorAll('main section[id], main h3[id], main h4[id]').forEach(function (el) {
+        if (inPage ? el.contains(a) || el.compareDocumentPosition(a) & 4 : el.getBoundingClientRect().top < innerHeight / 3) spot = el;
+      });
+    }
+    sessionStorage.setItem('backSpot:' + location.pathname, spot ? '#' + spot.id : '');
+    if (location.pathname !== '{{ site.baseurl }}/cv/') sessionStorage.setItem('backFrom', location.pathname);
+  } catch (err) {}
+});
+</script>
