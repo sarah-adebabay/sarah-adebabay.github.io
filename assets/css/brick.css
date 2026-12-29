@@ -1266,6 +1266,16 @@ a.alt-tile-title:has(+ .alt-tile-note) { min-height: 0; }
 .talk-car .alt-tile-body { padding: 14px 16px 16px; }
 .talk-car .alt-tile-btns { gap: 6px; }
 .talk-car .alt-tile-btns .btn { font-size: .75rem; padding: 6px; gap: 3px; white-space: nowrap; }
+/* Talks between phone and tablet widths, such as a narrowed desktop window: two per view from 560px, and below that a single
+   tile stops at 400px, so a photo never fills the window. The first pair is the carousel, the second the alt page and CV grid. */
+@media screen and (max-width: 767px) {
+  .talk-car .car-slide { flex-basis: min(86%, 400px); }
+  .talk-tiles > .alt-tile { width: 100%; max-width: 400px; }
+}
+@media screen and (min-width: 560px) and (max-width: 767px) {
+  .talk-car .car-slide { flex-basis: calc((100% - var(--car-gap)) / 2); }
+  .talk-tiles { grid-template-columns: 1fr 1fr; }
+}
 @media (min-width: 1280px) {
   .talk-car { --car-gap: 20px; }
   .talk-car .car-slide { flex-basis: calc((100% - 2 * var(--car-gap)) / 3); }
