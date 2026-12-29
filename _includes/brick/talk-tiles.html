@@ -3,7 +3,7 @@ and on the home page as a carousel (include.carousel=true) with the same track, 
 A talk with embed: (the post's embed address) opens its link in the same pop-up; nothing loads from the other site until the click. {% endcomment %}
     {% assign talks = site.talks | sort: "order" %}
   {% if include.carousel %}<div class="carousel talk-car" role="region" aria-roledescription="carousel" aria-label="Talks">
-  <ul class="car-track" id="car-talks" tabindex="0" aria-label="Talks, use the arrow keys or swipe to see more">{% else %}<div class="alt-tiles">{% endif %}
+  <ul class="car-track" id="car-talks" tabindex="0" aria-label="Talks, use the arrow keys or swipe to see more">{% else %}<div class="alt-tiles talk-tiles">{% endif %}
     {% assign tile_colors = "red,blue,green,yellow" | split: "," %}
     {% for t in talks %}{% assign ci = forloop.index0 | modulo: 4 %}{% assign t_photo = site.static_files | where: "path", t.photo | first %}
     {% capture t_cover %}{% if t_photo %}<img src="{{ base_path }}{{ t.photo }}" alt="{{ t.photo_alt | escape }}" loading="lazy">{% endif %}{% endcapture %}
