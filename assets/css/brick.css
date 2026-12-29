@@ -1011,6 +1011,11 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .alt-notes strong { font-family: var(--display); display: block; margin-bottom: 4px; }
 .alt-notes p { margin: 0; line-height: 1.55; }
 @media (max-width: 900px) { .alt-groups { grid-template-columns: 1fr; } }
+/* Side by side, the cards share rows (name, person, text, label, links), so each part starts level across them. */
+@media (min-width: 901px) {
+  .alt-groups { row-gap: 0; }
+  .alt-group { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
+}
 @media (max-width: 640px) { .alt-notes { grid-template-columns: 1fr; gap: 14px; } }
 #leadership h2 { --stud: #F2CD37; }
 .alt-more { margin-top: 22px; }
