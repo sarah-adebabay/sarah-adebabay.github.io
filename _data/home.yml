@@ -7,14 +7,14 @@ hero_greetings:
     label: "Hello, I'm Sarah!"
   - kind: amharic
     text: "ሰላም፣ ሳራ ነኝ!"
-    label: "Selam, I'm Sarah!, in Amharic"
+    label: "Selam, Sarah negn, which means Hello, I'm Sarah in Amharic"
   - kind: asl
     letters: [h, e, l, l, o]
     after: ", I'm Sarah!"
     label: "H-E-L-L-O fingerspelled in ASL, I'm Sarah!"
   - kind: text
     text: "Hola, soy Sarah!"
-    label: "Hola, soy Sarah, in Spanish!"
+    label: "Hola, soy Sarah, which means Hello, I'm Sarah in Spanish"
 # Short tagline under your name, shown in small capitals with dots between the phrases.
 tagline:
   - Technologist
