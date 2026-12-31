@@ -20,6 +20,7 @@ honors:
     detail: "2021"
     about: "Sponsored by UC Berkeley EECS to attend the world’s largest conference of women in tech"
   - title: "Leadership Award, Black Engineering and Science Student Association"
+    top: true
     detail: "2021"
     about: "Honored by peers for contributions across three years of leadership and service to the association"
   - title: "Third Place, a16z x MLT Pitch Competition (Software Engineering Track)"
@@ -35,10 +36,8 @@ honors:
     detail: "2017"
     about: "Recognized for aspirations in computing, demonstrated through computing experience, leadership, and persistence; also named Los Angeles and Orange County affiliate winner"
   - title: "SWENext Award, Society of Women Engineers"
-    top: true
     detail: "2016"
     about: "One of five national recipients in the award’s inaugural year, recognizing exceptional work in building a community for students to explore engineering and STEM; invited to join the SWENext National Youth Advisory Board"
-    about_short: "One of five national recipients in the award’s first year, for building a community for students to explore STEM"
 fellowships:
   - title: "Accel Scholar, UC Berkeley EECS"
     top: true
