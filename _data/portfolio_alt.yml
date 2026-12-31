@@ -37,19 +37,19 @@ groups:
     name: "Personal Robots"
     pi: "Dr. Cynthia Breazeal"
     color: yellow
-    fit: "These projects cover K-12 data science and machine learning education, an LLM feature at LinkedIn, early childhood learning games, and user research with teachers and students."
+    fit: "I hope to explore how AI can support young learners' critical thinking and agency, especially in K-12 STEM education."
     work: [data-science-day, resume-to-profile, fundamentals, stem-edtech-hesitancy, keats-redesign]
   - id: social-algorithms
     name: "Social Algorithms"
     pi: "Dr. Karrie Karahalios"
     color: red
-    fit: "These projects cover auditing who algorithms leave out, building LinkedIn features members use to represent themselves, co-designing with communities, and bringing an online design community together."
+    fit: "I envision conducting algorithmic audits of AI and other emerging technologies that influence youth AI safety and media protections."
     work: [name-recognition-audit, resume-to-profile, third-party-profile-integration, data-science-day, camp-figma]
   - id: cyborg-psychology
     name: "Cyborg Psychology"
     pi: "Dr. Pat Pataranutaporn"
     color: blue
-    fit: "I'm interested in how AI affects learning and independent thinking. These projects cover technology that describes people, translates between them, or gets their names wrong, teaching students to question it, and designing learning tools from student feedback."
+    fit: "I want to explore how AI can augment K-12 learning environments and expand critical consciousness in youth."
     work: [resume-to-profile, penpal, name-recognition-audit, data-science-day, keats-redesign]
 
 # Featured work, in the order it appears. slug matches an entry in _data/projects.yml.
