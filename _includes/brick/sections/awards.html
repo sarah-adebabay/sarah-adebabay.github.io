@@ -1,11 +1,11 @@
 <h3 class="sub"{% if include.full %} id="awards-and-honors"{% endif %}>Awards and Honors</h3>
-<ul class="plain two-col">
+<ul class="plain two-col{% unless include.full %} color-shadow{% endunless %}">
   {% for r in site.data.awards.honors %}{% if include.full or r.top %}<li>{% if include.full %}<strong>{{ r.title }}</strong>{% else %}{% assign name = r.title | split: ", " | first %}{% assign lead = name | append: ", " %}<strong>{{ name }}</strong>{% if r.title contains ", " %}<small class="li-org">{{ r.title | remove_first: lead }}</small>{% endif %}{% endif %}{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}{% assign about = r.about %}{% unless include.full %}{% assign about = r.about_short | default: r.about %}{% endunless %}{% if about %}<p class="li-about">{{ about }}</p>{% endif %}</li>
   {% endif %}{% endfor %}
 </ul>
 {% include brick/see-more.html full=include.full anchor="awards-and-honors" count=site.data.awards.honors.size noun="awards" %}
 <h3 class="sub"{% if include.full %} id="fellowships"{% endif %}>Fellowships</h3>
-<ul class="plain two-col">
+<ul class="plain two-col{% unless include.full %} color-shadow from-yellow{% endunless %}">
   {% for r in site.data.awards.fellowships %}{% if include.full or r.top %}<li>{% if include.full %}<strong>{{ r.title }}</strong>{% else %}{% assign name = r.title | split: ", " | first %}{% assign lead = name | append: ", " %}<strong>{{ name }}</strong>{% if r.title contains ", " %}<small class="li-org">{{ r.title | remove_first: lead }}</small>{% endif %}{% endif %}{% if r.detail != "" %}<small>{{ r.detail }}</small>{% endif %}{% assign about = r.about %}{% unless include.full %}{% assign about = r.about_short | default: r.about %}{% endunless %}{% if about %}<p class="li-about">{{ about }}</p>{% endif %}</li>
   {% endif %}{% endfor %}
 </ul>

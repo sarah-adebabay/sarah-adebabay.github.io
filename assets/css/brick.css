@@ -451,6 +451,13 @@ p { margin: 0 0 16px; }
 }
 .plain strong { font-family: var(--display); font-weight: 700; font-size: 1.05rem; display: block; line-height: 1.35; }
 .plain small { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
+/* Home page award cards: the shadow cycles red, yellow, green, blue so neighbors never match; the second list starts elsewhere */
+.color-shadow > li { --shade: #C91A09; box-shadow: 6px 6px 0 var(--shade); }
+.color-shadow > li:nth-child(4n+2) { --shade: #F2CD37; }
+.color-shadow > li:nth-child(4n+3) { --shade: #237841; }
+.color-shadow > li:nth-child(4n) { --shade: #0055BF; }
+.color-shadow.from-yellow > li:nth-child(4n+1) { --shade: #F2CD37; }
+.color-shadow.from-yellow > li:nth-child(4n+2) { --shade: #C91A09; }
 .plain .li-org { color: var(--ink); font-weight: 600; }
 .plain .li-about { margin: 6px 0 0; font-size: 0.95rem; line-height: 1.5; }
 /* Education: school and dates share a line from 768px, degree below; CV entries add a coursework line */
