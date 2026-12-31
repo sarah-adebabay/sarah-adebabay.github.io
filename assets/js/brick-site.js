@@ -225,6 +225,22 @@
   }
 })();
 
+// Inner pages on phones and tablets: the Menu button opens and closes the site links.
+(function () {
+  var bar = document.querySelector('.site-bar');
+  var btn = bar && bar.querySelector('.menu-btn');
+  if (!btn) return;
+  function setOpen(open) { bar.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); }
+  btn.addEventListener('click', function () { setOpen(!bar.classList.contains('open')); });
+  document.addEventListener('click', function (e) { if (!bar.contains(e.target)) setOpen(false); });
+  bar.addEventListener('focusout', function (e) { if (e.relatedTarget && !bar.contains(e.relatedTarget)) setOpen(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && bar.classList.contains('open')) { setOpen(false); btn.focus(); }
+  });
+  // Coming back with the browser's Back button shouldn't show the menu still open.
+  window.addEventListener('pagehide', function () { setOpen(false); });
+})();
+
 // ----- Project carousels -----
 // The track scrolls natively (swipe, trackpad, keyboard). This adds prev/next buttons that move one view at a time,
 // arrow keys on the focused track, and dots that show which cards are in view.

@@ -10,10 +10,12 @@
 <a class="skip" href="#main">Skip to content</a>
 
 {% unless page.hero %}{% comment %} hero pages open with the hero, like the home page {% endcomment %}
-<header class="topbar">
+<header class="topbar site-bar">
+  <script>document.currentScript.parentNode.classList.add('has-menu');</script>{% comment %} without scripts the links simply stay visible {% endcomment %}
   <div class="topbar-inner">
     <a class="brand" href="{{ base_path }}/">Sarah Adebabay</a>
-    <nav class="sectionnav" aria-label="Site">
+    <button class="nav-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1.5 1.5 6 6l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <nav class="sectionnav" id="site-menu" aria-label="Site">
       {% capture root %}{{ base_path }}/{% endcapture %}{% include brick/section-nav.html prefix=root %}
     </nav>
   </div>

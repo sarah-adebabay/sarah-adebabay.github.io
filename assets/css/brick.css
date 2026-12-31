@@ -765,6 +765,28 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
 .topbar .sectionnav { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; }
 .topbar .sectionnav .tabs { display: flex; flex-wrap: wrap; gap: 2px; }
 
+/* Inner pages on phones, tablets and narrow windows, where the links don't fit on one line: just the name and a Menu button.
+   The button opens the same links in a panel over the page. */
+.menu-btn { display: none; cursor: pointer; align-items: center; gap: 8px; min-height: 44px; }
+.menu-btn svg { width: 12px; height: 8px; transition: transform .2s ease; }
+.menu-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+@media (max-width: 1079px) {
+  .site-bar.has-menu { position: relative; z-index: 20; }
+  .site-bar.has-menu .topbar-inner { flex-wrap: nowrap; }
+  .site-bar.has-menu .brand { white-space: nowrap; }
+  .site-bar.has-menu .menu-btn { display: inline-flex; flex: none; }
+  .site-bar.has-menu .sectionnav {
+    display: none; position: absolute; top: calc(100% - 4px); right: var(--gutter); width: min(300px, calc(100% - 2 * var(--gutter)));
+    padding: 10px; background: var(--surface); border: 3px solid var(--line); border-radius: 14px; box-shadow: 5px 5px 0 var(--line);
+  }
+  .site-bar.has-menu.open .sectionnav { display: block; }
+  .site-bar.has-menu .sectionnav .tabs { display: block; }
+  .site-bar.has-menu .sectionnav .tabs a { display: block; padding: 10px 12px; font-size: 1.05rem; color: var(--ink); border-radius: 8px; }
+  .site-bar.has-menu .sectionnav .tabs a:hover { color: #05131D; transform: none; }
+  .site-bar.has-menu .nav-buttons { margin-top: 8px; padding: 14px 8px 8px; border-top: 2.5px solid var(--soft); gap: 12px; }
+  .site-bar.has-menu .nav-buttons .nav-btn { flex: 1; text-align: center; padding-top: 8px; padding-bottom: 8px; }
+}
+
 @media (max-width: 900px) {
   nav.side { position: static; padding-top: 28px; }
   nav.side .tabs { display: flex; flex-wrap: wrap; gap: 4px; }
