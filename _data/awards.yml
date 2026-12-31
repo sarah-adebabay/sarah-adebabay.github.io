@@ -40,17 +40,17 @@ honors:
     about: "One of five national recipients in the award’s inaugural year, recognizing exceptional work in building a community for students to explore engineering and STEM; invited to join the SWENext National Youth Advisory Board"
     about_short: "One of five national recipients in the award’s first year, for building a community for students to explore STEM"
 fellowships:
+  - title: "Accel Scholar, UC Berkeley EECS"
+    top: true
+    detail: "2019 - 2022"
+    about: "One of 30 selected from 500+ applicants for EECS’s program with venture capital firm Accel, offering mentorship from startup leaders and training in engineering careers and startups"
+    about_short: "One of 30 selected from 500+ applicants for a startup and engineering careers program with venture firm Accel"
   - title: "Career Prep Fellow - Software Engineering Track, Management Leadership for Tomorrow"
     title_short: "Career Prep Fellow, Management Leadership for Tomorrow"
     top: true
     detail: "2020 - 2022"
     about: "Selected for a career development program for Black, Latinx, and Indigenous student leaders, building skills in user needs analysis, application development, and project management"
     about_short: "Career development program for Black, Latinx, and Indigenous student leaders in software engineering"
-  - title: "Accel Scholar, UC Berkeley EECS"
-    top: true
-    detail: "2019 - 2022"
-    about: "One of 30 selected from 500+ applicants for EECS’s program with venture capital firm Accel, offering mentorship from startup leaders and training in engineering careers and startups"
-    about_short: "One of 30 selected from 500+ applicants for a startup and engineering careers program with venture firm Accel"
   - title: "Computer Science Scholar, UC Berkeley EECS Center for Student Affairs"
     detail: "2018 - 2022"
     about: "Selected for a cohort program supporting students from under-resourced and low-opportunity communities in computer science"
