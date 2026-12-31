@@ -1,5 +1,5 @@
 # Awards and fellowships, newest first. Shown in the Awards section of the
-# home page and on the CV. detail = dates, about = one-line description (about_short, if set, replaces it on the home page).
+# home page and on the CV. detail = dates, about = one-line description (title_short and about_short, if set, replace them on the home page).
 # Entries marked "top: true" show on the home page (up to 6 per section); every entry is on the CV page.
 honors:
   - title: "Regents’ and Chancellor’s Scholar, University of California, Berkeley"
@@ -7,6 +7,7 @@ honors:
     detail: "2017 - 2022"
     about: "Most prestigious merit award, given to approximately the top 2% of incoming undergraduates, covering full need"
   - title: "The Achievement Award Program (TAAP) Scholar, Cal Alumni Association"
+    title_short: "TAAP Scholar, The Achievement Award Program, Cal Alumni Association"
     top: true
     detail: "2017 - 2022"
     about: "One of 25 high-achieving, community-minded students from low-income and first-generation backgrounds selected"
@@ -40,6 +41,7 @@ honors:
     about_short: "One of five national recipients in the award’s first year, for building a community for students to explore STEM"
 fellowships:
   - title: "Career Prep Fellow - Software Engineering Track, Management Leadership for Tomorrow"
+    title_short: "Career Prep Fellow, Management Leadership for Tomorrow"
     top: true
     detail: "2020 - 2022"
     about: "Selected for a career development program for Black, Latinx, and Indigenous student leaders, building skills in user needs analysis, application development, and project management"
