@@ -10,6 +10,7 @@ honors:
     top: true
     detail: "2017 - 2022"
     about: "One of 25 high-achieving, community-minded students from low-income and first-generation backgrounds selected"
+    about_short: "One of 25 high-achieving, community-minded students from low-income and first-generation backgrounds"
   - title: "Benjamin A. Gilman International Scholar, U.S. Department of State"
     top: true
     detail: "2021"
@@ -36,7 +37,7 @@ honors:
     top: true
     detail: "2016"
     about: "One of five national recipients in the award’s inaugural year, recognizing exceptional work in building a community for students to explore engineering and STEM; invited to join the SWENext National Youth Advisory Board"
-    about_short: "One of five national recipients in the award’s inaugural year, for building a community for students to explore STEM"
+    about_short: "One of five national recipients in the award’s first year, for building a community for students to explore STEM"
 fellowships:
   - title: "Career Prep Fellow - Software Engineering Track, Management Leadership for Tomorrow"
     top: true
@@ -47,7 +48,7 @@ fellowships:
     top: true
     detail: "2019 - 2022"
     about: "One of 30 selected from 500+ applicants for EECS’s program with venture capital firm Accel, offering mentorship from startup leaders and training in engineering careers and startups"
-    about_short: "One of 30 selected from 500+ applicants for EECS’s startup and engineering careers program with venture capital firm Accel"
+    about_short: "One of 30 selected from 500+ applicants for a startup and engineering careers program with venture firm Accel"
   - title: "Computer Science Scholar, UC Berkeley EECS Center for Student Affairs"
     detail: "2018 - 2022"
     about: "Selected for a cohort program supporting students from under-resourced and low-opportunity communities in computer science"
