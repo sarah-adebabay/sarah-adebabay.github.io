@@ -451,6 +451,22 @@ p { margin: 0 0 16px; }
 }
 .plain strong { font-family: var(--display); font-weight: 700; font-size: 1.05rem; display: block; line-height: 1.35; }
 .plain small { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
+/* Home page award cards: the shadow cycles red, yellow, green, blue so neighbors never match; the second list starts elsewhere */
+.color-shadow > li { --shade: #C91A09; box-shadow: 6px 6px 0 var(--shade); }
+.color-shadow > li:nth-child(4n+2) { --shade: #F2CD37; }
+.color-shadow > li:nth-child(4n+3) { --shade: #237841; }
+.color-shadow > li:nth-child(4n) { --shade: #0055BF; }
+.color-shadow.from-yellow > li:nth-child(4n+1) { --shade: #F2CD37; }
+.color-shadow.from-yellow > li:nth-child(4n+2) { --shade: #C91A09; }
+.plain .li-org { font-style: italic; } /* the awarding body, in grey italics (Sarah) */
+.color-shadow strong { font-size: 1rem; }
+.color-shadow small, .color-shadow .li-about { font-size: 0.9rem; }
+/* From 768px the dates sit on the right of the award name's line; phones keep them under the awarding body */
+@media (min-width: 768px) {
+  .color-shadow > li { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; align-content: start; align-items: baseline; }
+  .color-shadow .li-when { grid-column: 2; grid-row: 1; margin-top: 0; white-space: nowrap; }
+  .color-shadow .li-org, .color-shadow .li-about { grid-column: 1 / -1; }
+}
 .plain .li-about { margin: 6px 0 0; font-size: 0.95rem; line-height: 1.5; }
 /* Education: school and dates share a line from 768px, degree below; CV entries add a coursework line */
 /* From 768px the dates sit right-aligned on the school's line; phones stack school, degree, dates (like role entries) */

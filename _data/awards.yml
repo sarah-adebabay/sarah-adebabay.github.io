@@ -1,5 +1,5 @@
 # Awards and fellowships, newest first. Shown in the Awards section of the
-# home page and on the CV. detail = dates, about = one-line description.
+# home page and on the CV. detail = dates, about = one-line description (title_short and about_short, if set, replace them on the home page).
 # Entries marked "top: true" show on the home page (up to 6 per section); every entry is on the CV page.
 honors:
   - title: "Regents’ and Chancellor’s Scholar, University of California, Berkeley"
@@ -7,9 +7,11 @@ honors:
     detail: "2017 - 2022"
     about: "Most prestigious merit award, given to approximately the top 2% of incoming undergraduates, covering full need"
   - title: "The Achievement Award Program (TAAP) Scholar, Cal Alumni Association"
+    title_short: "TAAP Scholar, The Achievement Award Program, Cal Alumni Association"
     top: true
     detail: "2017 - 2022"
     about: "One of 25 high-achieving, community-minded students from low-income and first-generation backgrounds selected"
+    about_short: "One of 25 high-achieving, community-minded students from low-income and first-generation backgrounds"
   - title: "Benjamin A. Gilman International Scholar, U.S. Department of State"
     top: true
     detail: "2021"
@@ -18,6 +20,7 @@ honors:
     detail: "2021"
     about: "Sponsored by UC Berkeley EECS to attend the world’s largest conference of women in tech"
   - title: "Leadership Award, Black Engineering and Science Student Association"
+    top: true
     detail: "2021"
     about: "Honored by peers for contributions across three years of leadership and service to the association"
   - title: "Third Place, a16z x MLT Pitch Competition (Software Engineering Track)"
@@ -33,18 +36,20 @@ honors:
     detail: "2017"
     about: "Recognized for aspirations in computing, demonstrated through computing experience, leadership, and persistence; also named Los Angeles and Orange County affiliate winner"
   - title: "SWENext Award, Society of Women Engineers"
-    top: true
     detail: "2016"
     about: "One of five national recipients in the award’s inaugural year, recognizing exceptional work in building a community for students to explore engineering and STEM; invited to join the SWENext National Youth Advisory Board"
 fellowships:
-  - title: "Career Prep Fellow - Software Engineering Track, Management Leadership for Tomorrow"
-    top: true
-    detail: "2020 - 2022"
-    about: "Selected for a career development program for Black, Latinx, and Indigenous student leaders, building skills in user needs analysis, application development, and project management"
   - title: "Accel Scholar, UC Berkeley EECS"
     top: true
     detail: "2019 - 2022"
     about: "One of 30 selected from 500+ applicants for EECS’s program with venture capital firm Accel, offering mentorship from startup leaders and training in engineering careers and startups"
+    about_short: "One of 30 selected from 500+ applicants for a startup and engineering careers program with venture firm Accel"
+  - title: "Career Prep Fellow - Software Engineering Track, Management Leadership for Tomorrow"
+    title_short: "Career Prep Fellow, Management Leadership for Tomorrow"
+    top: true
+    detail: "2020 - 2022"
+    about: "Selected for a career development program for Black, Latinx, and Indigenous student leaders, building skills in user needs analysis, application development, and project management"
+    about_short: "Career development program for Black, Latinx, and Indigenous student leaders in software engineering"
   - title: "Computer Science Scholar, UC Berkeley EECS Center for Student Affairs"
     detail: "2018 - 2022"
     about: "Selected for a cohort program supporting students from under-resourced and low-opportunity communities in computer science"
