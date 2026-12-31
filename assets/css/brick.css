@@ -921,7 +921,7 @@ nav.side .nav-buttons { flex-direction: column; align-items: flex-start; gap: 12
   .car-slide > .card .stickers li:nth-child(n+3) { order: 2; }
 }
 .car-slide > .card .card-summary, .projects > .card h3 + .meta, a.alt-tile-title ~ .alt-tile-meta { line-height: 1.45; } /* descriptions on project cards: lines closer together (Sarah) */
-.nb { white-space: nowrap; } /* keeps "K-12" on one line in project titles */
+.nb { white-space: nowrap; } /* keeps "K-12" on one line; added by _plugins/keep_together.rb */
 .card-note { display: block; margin-top: 4px; font: italic 400 1rem/1.3 var(--body); } /* title_note: on home and CV cards, inside the room kept for a second title line */
 /* Side by side, project cards keep each part at the same height (Sarah): every title gets room for two lines, so the text under it starts level, and tags sit at the bottom of the card. */
 @media screen and (min-width: 768px) {
