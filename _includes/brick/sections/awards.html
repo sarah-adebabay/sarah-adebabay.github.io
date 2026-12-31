@@ -1,12 +1,12 @@
 <h3 class="sub"{% if include.full %} id="awards-and-honors"{% endif %}>Awards and Honors</h3>
-<ul class="plain two-col color-edge">
-  {% for r in site.data.awards.honors %}{% if include.full or r.top %}{% assign name = r.title %}{% assign org = r.org %}{% assign about = r.about %}{% unless include.full %}{% assign name = r.title_short | default: name %}{% assign org = r.org_short | default: org %}{% assign about = r.about_short | default: about %}{% endunless %}<li><strong>{{ name }}</strong>{% if org %}<small class="li-org">{{ org }}</small>{% endif %}{% if r.detail != "" %}<small class="li-when">{{ r.detail }}</small>{% endif %}{% if about %}<p class="li-about">{{ about }}</p>{% endif %}</li>
+<ul class="plain color-edge">
+  {% for r in site.data.awards.honors %}{% if include.full or r.top %}{% assign about = r.about %}{% unless include.full %}{% assign about = r.about_short | default: about %}{% endunless %}<li><strong>{{ r.title }}</strong>{% if r.org %}<small class="li-org">{{ r.org }}</small>{% endif %}{% if r.detail != "" %}<small class="li-when">{{ r.detail }}</small>{% endif %}{% if about %}<p class="li-about">{{ about }}</p>{% endif %}</li>
   {% endif %}{% endfor %}
 </ul>
 {% include brick/see-more.html full=include.full anchor="awards-and-honors" count=site.data.awards.honors.size noun="awards" %}
 <h3 class="sub"{% if include.full %} id="fellowships"{% endif %}>Fellowships</h3>
-<ul class="plain two-col color-edge from-yellow">
-  {% for r in site.data.awards.fellowships %}{% if include.full or r.top %}{% assign name = r.title %}{% assign org = r.org %}{% assign about = r.about %}{% unless include.full %}{% assign name = r.title_short | default: name %}{% assign org = r.org_short | default: org %}{% assign about = r.about_short | default: about %}{% endunless %}<li><strong>{{ name }}</strong>{% if org %}<small class="li-org">{{ org }}</small>{% endif %}{% if r.detail != "" %}<small class="li-when">{{ r.detail }}</small>{% endif %}{% if about %}<p class="li-about">{{ about }}</p>{% endif %}</li>
+<ul class="plain color-edge from-yellow">
+  {% for r in site.data.awards.fellowships %}{% if include.full or r.top %}{% assign about = r.about %}{% unless include.full %}{% assign about = r.about_short | default: about %}{% endunless %}<li><strong>{{ r.title }}</strong>{% if r.org %}<small class="li-org">{{ r.org }}</small>{% endif %}{% if r.detail != "" %}<small class="li-when">{{ r.detail }}</small>{% endif %}{% if about %}<p class="li-about">{{ about }}</p>{% endif %}</li>
   {% endif %}{% endfor %}
 </ul>
 {% include brick/see-more.html full=include.full anchor="fellowships" count=site.data.awards.fellowships.size noun="fellowships" %}

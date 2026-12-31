@@ -451,7 +451,7 @@ p { margin: 0 0 16px; }
 }
 .plain strong { font-family: var(--display); font-weight: 700; font-size: 1.05rem; display: block; line-height: 1.35; }
 .plain small { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
-/* Award cards (home page and CV): a strip down the left edge cycles red, yellow, green, blue so neighbors never match; the second list starts elsewhere */
+/* Award cards (home page and CV): a strip down the left edge cycles red, yellow, green, blue so neighbors never match; one card per row */
 .color-edge > li { --shade: #C91A09; position: relative; padding-left: 28px; }
 .color-edge > li::before {
   content: ""; position: absolute; inset: 0 auto 0 0; width: 10px;
